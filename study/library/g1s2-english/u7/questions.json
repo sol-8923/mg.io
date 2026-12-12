@@ -1565,6 +1565,542 @@
    "fixedOrder": true
   },
   {
+   "id": "u7-Q17-a",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "비교급 단서로 관계 추론(논리 퀴즈)",
+   "source": "교과서 p.137 (새로 쓴 글)",
+   "question": "윗글의 단서만으로 반드시 옳다고 할 수 있는 것을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "ⓐ, ⓑ",
+    "ⓐ, ⓒ",
+    "ⓐ, ⓓ",
+    "ⓐ, ⓒ, ⓓ",
+    "ⓑ, ⓒ, ⓔ"
+   ],
+   "answer": 3,
+   "explanation": "달리기 단서를 이으면 Dami가 Gyu보다 느리고(ⓐ), 키 단서에서 Eun은 Dami와 Gyu보다 작으므로(ⓓ) ⓐ와 ⓓ만 반드시 옳아요.",
+   "choiceExplanations": [
+    "ⓐ는 옳지만 ⓑ는 단서와 반대예요. Eun is slower than Gyu라고 했으니 더 느린 쪽은 Eun이고, Gyu가 Eun보다 느리다는 말은 틀려요.",
+    "ⓒ Dami is shorter than Gyu.는 단서에서 정해지지 않아요. 키 단서는 Eun이 Dami와 Gyu보다 작다는 것뿐이라 Dami와 Gyu 중 누가 더 작은지는 알 수 없고, 옳은 ⓓ도 빠졌어요.",
+    "정답. 달리기 단서를 이으면 Dami가 Gyu보다 느리고(ⓐ), 키 단서에서 Eun은 Dami와 Gyu보다 작으므로(ⓓ) ⓐ와 ⓓ만 반드시 옳아요.",
+    "ⓐ와 ⓓ는 옳지만 ⓒ까지 넣으면 안 돼요. 두 키 단서 모두 Eun을 기준으로 한 비교여서 Dami와 Gyu의 키는 견줄 수 없어요.",
+    "ⓑ와 ⓔ는 달리기 단서와 반대로 쓴 문장이고 ⓒ는 알 수 없는 문장이라 세 문장 모두 반드시 옳다고 할 수 없어요."
+   ],
+   "detail": "·p.137의 논리 퀴즈처럼 'A is older than B' 같은 비교급 문장은 두 대상을 견주는 단서라서, 단서 두 개를 이으면 직접 쓰이지 않은 관계도 알아낼 수 있어요(p.137).\n·달리기 단서에서 Dami는 Eun보다, Eun은 Gyu보다 느리므로 Dami가 Gyu보다 느리다는 ⓐ가 옳아요.\n·키 단서는 Eun이 Dami보다 작고 Gyu보다도 작다는 것뿐이라서 ⓓ는 옳지만, Dami와 Gyu 중 누가 더 작은지는 알 수 없으므로 ⓒ는 반드시 옳다고 할 수 없어요.\n·ⓑ는 Gyu가 Eun보다 느리다고 해서 단서와 반대이고, ⓔ는 Eun이 Dami보다 느리다고 해서 앞부분이 단서와 반대예요(뒷부분만 맞아도 문장 전체는 틀려요).",
+   "tip": "단서를 두 개씩 이어 새로 알 수 있는 관계와 단서만으로는 정할 수 없는 관계를 나누어 확인해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "비교급 문장으로 두 대상 비교하기(p.137)",
+     "head": [
+      "문장",
+      "알 수 있는 것"
+     ],
+     "rows": [
+      [
+       "The koala is older than the monkey.",
+       "koala가 monkey보다 나이가 많다"
+      ],
+      [
+       "The monkey is shorter than the koala.",
+       "monkey가 koala보다 키가 작다"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "단서 (새로 쓴 글)",
+   "passage": "Dami, Eun, and Gyu ran in the school race. Read the clues.\n• Dami is slower than Eun.\n• Eun is slower than Gyu.\n• Eun is shorter than Dami.\n• Eun is shorter than Gyu.\n\n〈보기〉\nⓐ Dami is slower than Gyu.\nⓑ Gyu is slower than Eun.\nⓒ Dami is shorter than Gyu.\nⓓ Eun is shorter than Dami and Gyu.\nⓔ Eun is slower than Dami, but Eun is shorter than Gyu.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u7-Q17-b",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "비교급 단서로 관계 추론(논리 퀴즈)",
+   "source": "교과서 p.137 (새로 쓴 글)",
+   "question": "윗글의 단서만으로 반드시 옳다고 할 수 있는 것을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "ⓐ, ⓓ",
+    "ⓐ, ⓒ, ⓓ",
+    "ⓑ, ⓒ",
+    "ⓑ, ⓓ, ⓔ",
+    "ⓐ, ⓓ, ⓔ"
+   ],
+   "answer": 5,
+   "explanation": "어둡기는 A > B > C 순이라 ⓐ가 옳고, B와 C는 모두 A보다 작아 ⓓ와 ⓔ도 옳아요. ⓑ와 ⓒ는 옳지 않아요.",
+   "choiceExplanations": [
+    "ⓐ와 ⓓ는 옳지만 ⓔ도 옳아요. Picture A is darker than Picture B는 단서 그대로이고, B가 A보다 작으니 A는 B보다 작지 않으므로 ⓔ를 빼면 있는 대로 고른 것이 아니에요.",
+    "ⓒ Picture C is smaller than Picture B.는 알 수 없는 문장이에요. B와 C는 모두 A보다 작다는 것만 나와 있어서 둘끼리의 크기는 견줄 수 없고, 옳은 ⓔ도 빠졌어요.",
+    "ⓑ는 Picture B is darker than Picture C라는 단서와 반대이고 ⓒ는 단서로 정해지지 않아서 둘 다 반드시 옳은 문장이 아니에요.",
+    "ⓓ와 ⓔ는 옳지만 ⓑ는 C가 B보다 어둡다고 해서 단서와 반대예요. 두 단서를 이으면 옳은 ⓐ도 빠졌어요.",
+    "정답. 어둡기는 A > B > C 순이라 ⓐ가 옳고, B와 C는 모두 A보다 작아 ⓓ와 ⓔ도 옳아요. ⓑ와 ⓒ는 옳지 않아요."
+   ],
+   "detail": "·p.137의 논리 퀴즈는 비교급 문장 몇 개를 이어 각 대상의 순서(나이·키·몸무게)를 알아내는 활동이에요(p.137).\n·어둡기 단서는 A가 B보다, B가 C보다 어두워서 A가 C보다 어둡다는 ⓐ가 옳아요.\n·크기 단서는 B와 C가 각각 A보다 작다는 것뿐이므로 ⓓ는 옳고, A가 B보다 작지 않다는 ⓔ의 뒷부분도 옳으며, B와 C 중 누가 더 작은지는 알 수 없어서 ⓒ는 반드시 옳다고 할 수 없어요.\n·ⓑ는 C가 B보다 어둡다고 해서 단서와 반대예요.",
+   "tip": "'not smaller than'처럼 부정이 든 문장은 반대 관계로 바꿔 보면 판단하기 쉬워요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "비교급 문장으로 두 대상 비교하기(p.137)",
+     "head": [
+      "문장",
+      "알 수 있는 것"
+     ],
+     "rows": [
+      [
+       "The koala is older than the monkey.",
+       "koala가 monkey보다 나이가 많다"
+      ],
+      [
+       "The monkey is shorter than the koala.",
+       "monkey가 koala보다 키가 작다"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "단서 (새로 쓴 글)",
+   "passage": "Picture A, Picture B, and Picture C hang in the art room. Read the clues.\n• Picture A is darker than Picture B.\n• Picture B is darker than Picture C.\n• Picture B is smaller than Picture A.\n• Picture C is smaller than Picture A.\n\n〈보기〉\nⓐ Picture A is darker than Picture C.\nⓑ Picture C is darker than Picture B.\nⓒ Picture C is smaller than Picture B.\nⓓ Picture B and Picture C are smaller than Picture A.\nⓔ Picture A is darker than Picture B, and Picture A is not smaller than Picture B.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u7-Q18-a",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "독해 문장 삽입(글의 흐름)",
+   "source": "교과서 p.124~125 (새로 쓴 글)",
+   "question": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "choices": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)",
+    "(E)"
+   ],
+   "answer": 4,
+   "explanation": "Yeji의 조언을 듣고 Taeho가 그림을 다시 본 뒤에 마침내 두 얼굴을 보게 되고, 그다음에 둘이 함께 웃는 흐름이 자연스러워요.",
+   "choiceExplanations": [
+    "첫 문장 바로 뒤에는 주어진 문장의 them이 가리킬 복수 대상(두 얼굴)이 아직 나오지 않았고, At last를 쓸 만큼 애쓴 장면도 없어요.",
+    "Yeji가 두 얼굴이 보인다고 말한 바로 뒤에 넣으면, 곧이어 Taeho가 꽃병만 보았다는 문장과 부딪혀요. At last를 쓸 만큼 애쓴 장면도 아직 없어요.",
+    "Taeho가 꽃병만 보았다는 문장 바로 뒤에 넣으면, 뒤에서 Yeji가 조언하고 Taeho가 그림을 다시 본다는 내용이 이미 얼굴을 본 다음에 나오게 되어 순서가 맞지 않아요.",
+    "정답. Yeji의 조언을 듣고 Taeho가 그림을 다시 본 뒤에 마침내 두 얼굴을 보게 되고, 그다음에 둘이 함께 웃는 흐름이 자연스러워요.",
+    "둘이 함께 웃는 문장보다 뒤에 넣으면 Taeho가 이미 얼굴을 본 뒤인데 또 At last로 말하게 되어 시간 순서가 거꾸로 돼요."
+   ],
+   "detail": "·주어진 문장의 At last는 애쓴 끝에 마침내 일어난 일을 말할 때 쓰고, he는 앞에 나온 Taeho, them은 앞에서 말한 두 얼굴(어두운 부분)을 가리켜요(p.124~125에서 같은 그림도 사람마다 다르게 본다는 것을 다뤄요).\n·글에서는 Taeho가 꽃병만 보다가(p.125의 I think it's a flower pot.처럼 보이는 것을 말하는 활동과 같은 소재) Yeji의 조언을 듣고 그림을 다시 보는 순서로 이야기가 흘러요.\n·그래서 그림을 다시 보았다는 문장 뒤, 둘이 함께 웃는 문장 앞에 넣어야 앞뒤 문장이 모두 자연스럽게 이어져요.",
+   "tip": "he·them 같은 대명사와 At last·After that 같은 연결어가 가리키는 앞 문장을 먼저 찾고, 뒤 문장과도 이어 읽어 봐요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "Different Looks(p.124~125)",
+     "text": "같은 그림을 보고도 사람마다 다른 것을 볼 수 있어요. 교과서 p.125에서도 그림의 일부를 보고 I think it's a flower pot.처럼 보이는 것을 추측해 말해요."
+    }
+   ],
+   "passageTitle": "글 (새로 쓴 글)",
+   "passage": "〈주어진 문장〉\nAt last, he could see them, too.\n\n〈글〉\nYeji and Taeho looked at a picture in the school hall. (A) Yeji said, \"I see two faces.\" (B) Taeho looked at it, but he saw only a flower pot. (C) Yeji said to him, \"Don't look at the white part. Look at the dark parts.\" Taeho looked at the picture again. (D) Both of them smiled at the picture. (E)",
+   "fixedOrder": true
+  },
+  {
+   "id": "u7-Q18-b",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "독해 문장 삽입(글의 흐름)",
+   "source": "교과서 p.122~123 (새로 쓴 글)",
+   "question": "글의 흐름으로 보아, 주어진 문장이 들어가기에 가장 적절한 곳은?",
+   "choices": [
+    "(A)",
+    "(B)",
+    "(C)",
+    "(D)",
+    "(E)"
+   ],
+   "answer": 3,
+   "explanation": "전시를 보고 오래 머문 일 다음에 After that으로 공연을 보러 갔고, 그 공연의 dancers와 their costumes를 이야기하는 문장이 이어져요.",
+   "choiceExplanations": [
+    "축제가 열렸다는 첫 문장 바로 뒤에는 After that으로 이어질 앞선 일이 없어요. 바로 뒤 문장도 photo exhibition을 first로 방문했다고 해서 순서가 맞지 않아요.",
+    "전시를 먼저 봤다는 문장 바로 뒤에 넣으면 그다음 문장의 The pictures와 there가 다시 전시를 가리켜서, 체육관으로 간 뒤에 전시 이야기가 나오는 꼴이 돼요.",
+    "정답. 전시를 보고 오래 머문 일 다음에 After that으로 공연을 보러 갔고, 그 공연의 dancers와 their costumes를 이야기하는 문장이 이어져요.",
+    "I think the dancers were great에서 dancers를 이미 말한 뒤인데, 그 공연을 보러 갔다는 문장이 그 뒤에 오면 공연을 보기 전에 감상을 먼저 말한 셈이 돼요.",
+    "축제가 끝났다는 마지막 문장 뒤에 넣으면 끝난 뒤에 공연을 보러 갔다는 말이 되어 시간 순서가 맞지 않아요."
+   ],
+   "detail": "·주어진 문장의 After that은 바로 앞의 일을 마친 다음 일어난 일을 말하고, 뒤 문장의 the dancers와 their는 그 공연을 본 뒤에야 쓸 수 있어요(p.122~123의 학교 행사 소재).\n·글은 전시를 먼저 보고 오래 머물렀다는 내용 다음에 체육관의 공연을 본 일이 오고, 그 공연에 대한 의견(I think ~)이 이어지는 순서예요.\n·그래서 전시를 본 이야기와 공연에 대한 의견 사이에 넣어야 시간 순서와 대명사 연결이 모두 맞아요.",
+   "tip": "After that 앞에는 먼저 일어난 일이, 뒤에는 그다음 일이 오는지 시간 순서를 따라가 봐요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "의견 말하기(p.122~123)",
+     "text": "학교 행사에 대한 의견은 What do you think about ~?로 묻고 I think ~.로 말해요. 글에서는 행사를 본 순서와 느낌이 After that·When ~ 같은 말로 이어져요."
+    }
+   ],
+   "passageTitle": "글 (새로 쓴 글)",
+   "passage": "〈주어진 문장〉\nAfter that, I went to the gym to watch the dance show.\n\n〈글〉\nLast Friday, our school had a festival. (A) I visited the photo exhibition first. (B) The pictures were wonderful, so I stayed there for a long time. (C) I think the dancers were great, and their costumes were colorful. (D) When the festival ended, I was tired but happy. (E)",
+   "fixedOrder": true
+  },
+  {
+   "id": "u7-Q19-a",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "어법 올바른/틀린 것 조합(불규칙 과거·to부정사·감각 동사·전치사·부정문·than)",
+   "source": "교과서 p.129~130, p.136 문법 항목 (새로 쓴 문장)",
+   "question": "다음 문장의 [ ]로 표시한 부분 중 어법상 올바른 것만을 있는 대로 고른 것은?",
+   "choices": [
+    "ⓐ, ⓑ",
+    "ⓐ, ⓓ",
+    "ⓑ, ⓒ",
+    "ⓐ, ⓓ, ⓔ",
+    "ⓑ, ⓒ, ⓔ"
+   ],
+   "answer": 2,
+   "explanation": "ⓐ taught와 ⓓ smells good이 올바르고, ⓑ gived·ⓒ needs buy·ⓔ then은 틀려요.",
+   "choiceExplanations": [
+    "ⓐ는 올바르지만 ⓑ의 gived는 틀려요. give는 불규칙 동사라서 과거형은 gived가 아니라 gave예요.",
+    "정답. ⓐ taught와 ⓓ smells good이 올바르고, ⓑ gived·ⓒ needs buy·ⓔ then은 틀려요.",
+    "ⓑ와 ⓒ는 둘 다 틀린 부분이에요. 틀린 두 곳만 묶었을 뿐, 올바른 ⓐ와 ⓓ가 들어 있지 않아요.",
+    "ⓐ와 ⓓ는 올바르지만 ⓔ는 비교하는 대상 앞에 then을 써서 틀렸어요. '~보다 더 …한'은 than으로 이어요.",
+    "세 부분 모두 틀렸어요. gived는 gave로, needs buy는 needs to buy로, wider then은 wider than으로 고쳐야 해요."
+   ],
+   "detail": "·teach의 과거형은 불규칙형 taught라서 ⓐ가 맞아요(p.130의 became·thought처럼 불규칙 과거형은 외워 두어요).\n·smell 뒤에는 부사가 아니라 형용사를 써서 ⓓ smells good이 맞아요(u6 p.111 'Tom yum goong smells good.'처럼 감각 동사 뒤에는 형용사).\n·ⓑ give의 과거형은 gave이고, ⓒ need 뒤에는 p.129의 'wanted to paint'처럼 to부정사(to buy)를 써야 해요.\n·ⓔ 두 대상을 견줄 때는 wider than처럼 than을 써요(p.136 'faster than a car').",
+   "tip": "불규칙 과거형·to부정사·형용사 보어·than을 하나씩 떠올려 [ ] 안을 점검해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "어법 점검 포인트",
+     "head": [
+      "항목",
+      "바른 형태"
+     ],
+     "rows": [
+      [
+       "불규칙 과거형(p.130의 became·thought처럼)",
+       "teach → taught, give → gave"
+      ],
+      [
+       "need/want + to + 동사원형(p.129 wanted to paint)",
+       "needs to buy"
+      ],
+      [
+       "감각 동사 + 형용사(u6 p.111 smells good)",
+       "smells good"
+      ],
+      [
+       "비교하는 대상 앞의 than(p.136)",
+       "wider than"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "문장 (새로 쓴 글)",
+   "passage": "ⓐ Mr. Kim [taught] us English last year.\nⓑ Sena [gived] her bag to me.\nⓒ My sister [needs buy] a new bag.\nⓓ The soup [smells good].\nⓔ This road is [wider then] that one.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u7-Q19-b",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "어법 올바른/틀린 것 조합(불규칙 과거·to부정사·감각 동사·전치사·부정문·than)",
+   "source": "교과서 p.129~130, p.136 문법 항목 (새로 쓴 문장)",
+   "question": "다음 문장의 [ ]로 표시한 부분 중 어법상 틀린 것만을 있는 대로 고른 것은?",
+   "choices": [
+    "ⓑ, ⓒ, ⓔ",
+    "ⓐ, ⓒ, ⓔ",
+    "ⓑ, ⓒ",
+    "ⓑ, ⓓ, ⓔ",
+    "ⓐ, ⓓ"
+   ],
+   "answer": 1,
+   "explanation": "ⓑ catched는 caught로, ⓒ listen the music은 listen to the music으로, ⓔ doesn't has는 doesn't have로 고쳐야 해서 세 곳이 틀려요.",
+   "choiceExplanations": [
+    "정답. ⓑ catched는 caught로, ⓒ listen the music은 listen to the music으로, ⓔ doesn't has는 doesn't have로 고쳐야 해서 세 곳이 틀려요.",
+    "ⓒ와 ⓔ는 틀렸지만 ⓐ는 올바른 표현이에요. want 뒤에는 to부정사를 쓰므로(p.129 wanted to paint) wants to cook은 맞아요.",
+    "ⓑ와 ⓒ는 틀렸지만 ⓔ도 틀린 부분이에요. 부정문에서는 does not 뒤에 동사원형을 써서 doesn't have여야 하므로 ⓔ를 빼면 있는 대로 고른 것이 아니에요.",
+    "ⓓ colder than은 cold에 -er을 붙인 올바른 비교 표현이에요(p.136 'faster than a car'와 같은 방식). 대신 listen 뒤에 the music을 바로 쓴 ⓒ가 틀린 곳인데 빠졌어요.",
+    "ⓐ wants to cook과 ⓓ colder than은 올바른 부분이라 이 조합은 틀린 것이 아니라 맞는 것끼리 묶은 거예요."
+   ],
+   "detail": "·catch의 과거형은 규칙형 catched가 아니라 불규칙형 caught예요(p.130의 became·thought처럼 불규칙 과거형은 외워 두어요).\n·들을 때는 'I listen to others well.'(p.133)처럼 listen 뒤에 to가 필요해서 listen to the music이라고 써요.\n·부정문은 'I don't have money for a model.'(p.127)처럼 do/does not 뒤에 동사원형을 쓰므로 doesn't has는 틀리고 doesn't have가 맞아요.\n·ⓐ wants to cook(p.129 'wanted to paint'와 같은 방식)과 ⓓ colder than(p.136 'faster than a car'처럼 -er + than)은 올바른 문장이에요.",
+   "tip": "과거형·동사와 전치사의 짝·부정문의 동사 모양까지 [ ] 안을 하나씩 확인해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "어법 점검 포인트",
+     "head": [
+      "항목",
+      "바른 형태"
+     ],
+     "rows": [
+      [
+       "want + to + 동사원형(p.129 wanted to paint)",
+       "wants to cook"
+      ],
+      [
+       "불규칙 과거형(p.130의 became·thought처럼)",
+       "catch → caught"
+      ],
+      [
+       "동사 + 전치사(p.133 I listen to others well.)",
+       "listen to the music"
+      ],
+      [
+       "부정문은 do/does not + 동사원형(p.127 I don't have money for a model.)",
+       "doesn't have a bike"
+      ],
+      [
+       "짧은 형용사 + -er + than(p.136 faster than)",
+       "colder than"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "문장 (새로 쓴 글)",
+   "passage": "ⓐ Minjae [wants to cook] dinner at six.\nⓑ We [catched] a big fish yesterday.\nⓒ Please [listen the music] carefully.\nⓓ The lake is [colder than] the river.\nⓔ Jaemin [doesn't has] a bike.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u7-Q20-a",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "의견 대답 I think it's ~의 it이 가리키는 것",
+   "source": "교과서 p.123 (새로 쓴 대화)",
+   "question": "다음 대화에서 [ ]로 표시한 it이 가리키는 것으로 알맞은 것은?",
+   "choices": [
+    "the field trip",
+    "the farm",
+    "a small robot",
+    "the farm and the science museum",
+    "the science museum"
+   ],
+   "answer": 5,
+   "explanation": "Woojin이 What do you think about the science museum?이라고 물었으므로 대답 I think it's cool.의 it은 the science museum이에요.",
+   "choiceExplanations": [
+    "현장학습 전체가 아니라 What do you think about the science museum?에서 의견을 물은 science museum이 it이에요.",
+    "농장은 둘이 방문한 곳 중 하나일 뿐이고 Woojin이 의견을 물은 대상이 아니에요.",
+    "작은 로봇은 it이 나온 뒤 문장에서 처음 나오는 말이라 앞에서 물은 의견의 대상이 될 수 없어요.",
+    "의견을 물은 대상은 about 뒤의 하나(science museum)뿐이라서 농장까지 묶어서 가리키지 않아요.",
+    "정답. Woojin이 What do you think about the science museum?이라고 물었으므로 대답 I think it's cool.의 it은 the science museum이에요."
+   ],
+   "detail": "·의견을 묻는 What do you think about ~?에서 about 뒤의 말이 의견의 대상이고, 대답 I think it's ~.의 it은 그 대상을 가리켜요(p.123).\n·이 대화에서는 about 뒤에 the science museum이 나오므로 Dami의 대답에 쓰인 it은 the science museum이에요.\n·농장이나 현장학습 전체는 의견을 물은 대상이 아니고, 작은 로봇은 it 뒤에서야 처음 나와요.",
+   "tip": "I think it's ~.의 it은 바로 앞 What do you think about ~?의 about 뒤에 나온 대상이에요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "의견 묻기와 말하기(p.123)",
+     "head": [
+      "기능",
+      "표현"
+     ],
+     "rows": [
+      [
+       "의견 묻기",
+       "What do you think about the board game? (about 뒤가 의견의 대상)"
+      ],
+      [
+       "의견 말하기",
+       "I think it's fun. (it = 의견의 대상)"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "대화 (새로 쓴 글)",
+   "passage": "Woojin: Did you enjoy the field trip?\nDami: Yes! We visited a farm and a science museum.\nWoojin: What do you think about the science museum?\nDami: I think [it]'s cool. We made a small robot there.\nWoojin: I feel the same."
+  },
+  {
+   "id": "u7-Q20-b",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "의견 대답 I think it's ~의 it이 가리키는 것",
+   "source": "교과서 p.123 (새로 쓴 대화)",
+   "question": "다음 대화에서 [ ]로 표시한 it이 가리키는 것으로 알맞은 것은?",
+   "choices": [
+    "the movie",
+    "the comic book and the movie",
+    "Dojin's question",
+    "the comic book",
+    "yesterday"
+   ],
+   "answer": 4,
+   "explanation": "Dojin이 What do you think about the comic book?이라고 물었으므로 I think it's funny.의 it은 the comic book이에요.",
+   "choiceExplanations": [
+    "영화는 But 뒤에서 따로 의견을 말한 대상이에요. Dojin이 about 뒤에 물은 것은 the comic book이에요.",
+    "Dojin은 두 가지가 아니라 the comic book 하나에 대해서만 의견을 물었어요.",
+    "it은 질문 자체가 아니라 질문에서 about 뒤에 나온 대상을 가리켜요.",
+    "정답. Dojin이 What do you think about the comic book?이라고 물었으므로 I think it's funny.의 it은 the comic book이에요.",
+    "yesterday는 때를 나타내는 말이라 의견을 말하는 대상이 아니에요."
+   ],
+   "detail": "·What do you think about ~?로 의견을 물으면 about 뒤의 대상에 대해 I think it's ~.로 답해요(p.123).\n·이 대화에서 Dojin은 about 뒤에 the comic book을 말했으므로 Bora의 첫 대답 it은 the comic book이에요.\n·But 뒤의 the movie는 Bora가 덧붙여 말한 다른 대상이라서 it과는 달라요.",
+   "tip": "대화에 대상이 둘이어도 의견을 물은 about 뒤의 대상이 it이에요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "의견 묻기와 말하기(p.123)",
+     "head": [
+      "기능",
+      "표현"
+     ],
+     "rows": [
+      [
+       "의견 묻기",
+       "What do you think about the board game? (about 뒤가 의견의 대상)"
+      ],
+      [
+       "의견 말하기",
+       "I think it's fun. (it = 의견의 대상)"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "대화 (새로 쓴 글)",
+   "passage": "Bora: I read a comic book and watched a movie yesterday.\nDojin: What do you think about the comic book?\nBora: I think [it]'s funny. But I think the movie is sad."
+  },
+  {
+   "id": "u7-Q21-a",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "세계의 미술관(자료 해석)",
+   "source": "교과서 p.133, p.174",
+   "question": "위 자료의 내용과 일치하는 것은?",
+   "choices": [
+    "Kahlo's paintings can be seen in two of the cities.",
+    "Van Gogh's paintings can be seen in only one city.",
+    "The National Gallery has paintings by both artists.",
+    "You can see Van Gogh's paintings at the Frida Kahlo Museum.",
+    "Paris has a museum for Kahlo's paintings."
+   ],
+   "answer": 1,
+   "explanation": "Kahlo의 그림은 New York과 Mexico City 두 도시에서 볼 수 있어요.",
+   "choiceExplanations": [
+    "정답. Kahlo의 그림은 New York과 Mexico City 두 도시에서 볼 수 있어요.",
+    "Van Gogh의 그림은 New York·London·Paris·Amsterdam의 네 도시에서 볼 수 있어서 한 도시뿐이라는 말은 틀려요.",
+    "London의 The National Gallery에서는 Van Gogh의 그림만 볼 수 있고 Kahlo의 그림은 없어요.",
+    "Mexico City의 Frida Kahlo Museum에서는 Kahlo의 그림만 볼 수 있어요.",
+    "Paris의 Orsay Museum에서는 Van Gogh의 그림만 볼 수 있어서 Kahlo의 그림은 볼 수 없어요."
+   ],
+   "detail": "·Meet the World(p.133)는 두 화가의 그림을 볼 수 있는 미술관을 찾아 연결하는 활동이고, 정답은 Van Gogh = New York·London·Paris·Amsterdam, Kahlo = New York·Mexico City예요(p.174).\n·자료에서 Kahlo가 적힌 줄은 New York의 The Museum of Modern Art와 Mexico City의 Frida Kahlo Museum 두 곳이라서 두 도시에서 볼 수 있어요.\n·Van Gogh가 적힌 줄은 네 곳이고, London·Paris·Amsterdam의 미술관에서는 Van Gogh의 그림만, Mexico City에서는 Kahlo의 그림만 볼 수 있어요.",
+   "tip": "표에서 화가 이름이 적힌 줄을 화가별로 세어 보면 선택지를 하나씩 확인하기 쉬워요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "세계의 미술관(p.133)",
+     "head": [
+      "도시",
+      "미술관",
+      "볼 수 있는 화가"
+     ],
+     "rows": [
+      [
+       "New York",
+       "The Museum of Modern Art",
+       "반 고흐, 칼로"
+      ],
+      [
+       "Mexico City",
+       "Frida Kahlo Museum",
+       "칼로"
+      ],
+      [
+       "London",
+       "The National Gallery",
+       "반 고흐"
+      ],
+      [
+       "Paris",
+       "Orsay Museum",
+       "반 고흐"
+      ],
+      [
+       "Amsterdam",
+       "Van Gogh Museum",
+       "반 고흐"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "자료 (교과서 p.133 바탕)",
+   "passage": "New York · The Museum of Modern Art : Van Gogh, Kahlo\nMexico City · Frida Kahlo Museum : Kahlo\nLondon · The National Gallery : Van Gogh\nParis · Orsay Museum : Van Gogh\nAmsterdam · Van Gogh Museum : Van Gogh"
+  },
+  {
+   "id": "u7-Q21-b",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "세계의 미술관(자료 해석)",
+   "source": "교과서 p.133, p.174",
+   "question": "Ian과 Hana가 함께 가기에 알맞은 도시는?",
+   "choices": [
+    "Mexico City",
+    "New York",
+    "London",
+    "Paris",
+    "Amsterdam"
+   ],
+   "answer": 2,
+   "explanation": "두 화가의 그림을 모두 볼 수 있는 곳은 New York의 The Museum of Modern Art뿐이에요.",
+   "choiceExplanations": [
+    "Mexico City의 Frida Kahlo Museum에서는 Kahlo의 그림만 볼 수 있어서 Van Gogh를 좋아하는 Ian이 볼 그림이 없어요.",
+    "정답. 두 화가의 그림을 모두 볼 수 있는 곳은 New York의 The Museum of Modern Art뿐이에요.",
+    "London의 The National Gallery에서는 Van Gogh의 그림만 볼 수 있어서 Kahlo를 좋아하는 Hana가 볼 그림이 없어요.",
+    "Paris의 Orsay Museum도 Van Gogh의 그림만 있어서 Hana는 Kahlo의 그림을 볼 수 없어요.",
+    "Amsterdam의 Van Gogh Museum은 이름 그대로 Van Gogh의 그림만 있어서 Hana가 볼 그림이 없어요."
+   ],
+   "detail": "·Meet the World(p.133)의 정답에서 Van Gogh와 Kahlo의 그림을 모두 볼 수 있는 곳은 New York 하나뿐이에요(p.174).\n·Ian은 Van Gogh를, Hana는 Kahlo를 좋아하므로 두 화가가 모두 적힌 줄을 찾아야 하고, 그 줄은 New York의 The Museum of Modern Art예요.\n·나머지 도시는 한 화가의 그림만 볼 수 있어서 두 사람 중 한 명은 좋아하는 화가의 그림을 볼 수 없어요.",
+   "tip": "두 사람의 조건을 모두 만족하는 줄이 표에 하나뿐인지 확인해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "세계의 미술관(p.133)",
+     "head": [
+      "도시",
+      "미술관",
+      "볼 수 있는 화가"
+     ],
+     "rows": [
+      [
+       "New York",
+       "The Museum of Modern Art",
+       "반 고흐, 칼로"
+      ],
+      [
+       "Mexico City",
+       "Frida Kahlo Museum",
+       "칼로"
+      ],
+      [
+       "London",
+       "The National Gallery",
+       "반 고흐"
+      ],
+      [
+       "Paris",
+       "Orsay Museum",
+       "반 고흐"
+      ],
+      [
+       "Amsterdam",
+       "Van Gogh Museum",
+       "반 고흐"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "글과 자료 (교과서 p.133 바탕)",
+   "passage": "Ian loves Van Gogh's paintings. His friend Hana loves Kahlo's paintings. They want to go to one city together, and both of them want to see their favorite artist's paintings there.\n\nNew York · The Museum of Modern Art : Van Gogh, Kahlo\nMexico City · Frida Kahlo Museum : Kahlo\nLondon · The National Gallery : Van Gogh\nParis · Orsay Museum : Van Gogh\nAmsterdam · Van Gogh Museum : Van Gogh"
+  },
+  {
    "id": "u7-S01-a",
    "slot": "S01",
    "type": "essay",

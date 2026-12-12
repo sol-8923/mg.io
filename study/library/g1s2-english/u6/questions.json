@@ -1624,6 +1624,404 @@
    "passage": "Pho is a _____ food."
   },
   {
+   "id": "u6-Q17-a",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "어법 조합(희망 표현·권유·명령문)",
+   "source": "교과서 p.102·103·105·110",
+   "question": "다음 글의 ⓐ~ⓔ 중 어법상 올바른 것끼리 짝지어진 것은?",
+   "choices": [
+    "ⓐ, ⓑ",
+    "ⓐ, ⓓ",
+    "ⓑ, ⓒ",
+    "ⓒ, ⓔ",
+    "ⓓ, ⓔ"
+   ],
+   "answer": 2,
+   "explanation": "ⓐ는 I’d like to 뒤에 동사원형 taste가 오고 모음 소리로 시작하는 Italian 앞에 an을 써서 맞아요. ⓓ는 Let’s 뒤에 동사원형 enjoy와 take가 와서 맞아요.",
+   "choiceExplanations": [
+    "ⓐ I’d like to taste an Italian pizza는 맞지만 ⓑ가 틀려서 올바른 것끼리의 짝이 아니에요. Korean은 자음 소리로 시작하므로 an Korean이 아니라 a Korean hat으로 써야 해요(p.103).",
+    "정답. ⓐ는 I’d like to 뒤에 동사원형 taste가 오고 모음 소리로 시작하는 Italian 앞에 an을 써서 맞아요. ⓓ는 Let’s 뒤에 동사원형 enjoy와 take가 와서 맞아요.",
+    "둘 다 틀린 문장이에요. ⓑ는 an이 아니라 a Korean hat이어야 하고, ⓒ는 How about 뒤에 동사 wear가 아니라 명사(구)가 와야 해요(p.102). 올바른 것끼리 묶는 문제라서 오답이에요.",
+    "둘 다 틀린 문장이에요. ⓒ는 How about 뒤에 동사원형을 썼고, ⓔ는 I’d like 뒤에 having을 썼어요. I’d like to have처럼 to + 동사원형으로 써야 해요(p.105).",
+    "ⓓ Let’s enjoy the festival and take many pictures는 맞지만 ⓔ가 틀렸어요. I’d like 뒤에는 having이 아니라 to have를 써야 해요(p.105·106)."
+   ],
+   "detail": "·ⓐ I’d like to taste an Italian pizza는 원하는 것을 말하는 I’d like to + 동사원형 구조예요(‘I’d like to try a Korean hat’, p.102). Italian은 모음 소리로 시작해서 an을 쓰는 것도 맞아요(a/an 구분은 교과서 밖 일반 상식).\n·ⓑ an Korean hat은 틀렸어요. Korean은 자음 소리로 시작하므로 ‘a Korean hat’(p.103)처럼 a를 써요.\n·ⓒ How about 뒤에는 ‘How about this gat?’(p.102)처럼 명사(구)가 와요. wear 같은 동사원형을 바로 붙이면 틀려요.\n·ⓓ Let’s 뒤에는 동사원형이 와서 맞고(‘Now, let’s enjoy fondue’, p.110), ⓔ I’d like having은 I’d like to have로 고쳐야 해요. 그래서 올바른 것끼리는 ⓐ, ⓓ예요.",
+   "tip": "문장마다 I’d like to + 동사원형, How about + 명사, Let’s + 동사원형, a/an 네 가지를 차례로 점검하고, 맞는 문장에 먼저 표시해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "이 글에서 확인한 규칙",
+     "head": [
+      "규칙",
+      "맞는 예"
+     ],
+     "rows": [
+      [
+       "I’d like to + 동사원형",
+       "I’d like to try a Korean hat. (p.102)"
+      ],
+      [
+       "How about + 명사(구)",
+       "How about this gat? (p.102)"
+      ],
+      [
+       "Let’s + 동사원형",
+       "Let’s enjoy fondue. (p.110)"
+      ]
+     ]
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "새로 쓴 글",
+   "passage": "World Culture Fair Notes\nⓐ I’d like to taste an Italian pizza.\nⓑ It’s an Korean hat, and it looks lovely.\nⓒ How about wear this hanbok?\nⓓ Let’s enjoy the festival and take many pictures.\nⓔ I’d like having a cup of tea, please."
+  },
+  {
+   "id": "u6-Q17-b",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "어법 조합(희망 표현·권유·명령문)",
+   "source": "교과서 p.102·105·110·115",
+   "question": "다음 글의 ⓐ~ⓔ 중 어법상 올바르지 않은 것끼리 짝지어진 것은?",
+   "choices": [
+    "ⓐ, ⓑ",
+    "ⓑ, ⓒ",
+    "ⓒ, ⓓ",
+    "ⓑ, ⓔ",
+    "ⓓ, ⓔ"
+   ],
+   "answer": 4,
+   "explanation": "ⓑ는 명령문인데 동사에 -s를 붙인 opens와 takes가 틀렸고, ⓔ는 단수를 가리키는 this 뒤에 복수형 bananas를 써서 틀렸어요.",
+   "choiceExplanations": [
+    "ⓑ는 틀렸지만 ⓐ는 맞는 문장이라 두 문장이 모두 틀린 짝이 아니에요. First, wash your hands with soap은 동사원형 wash로 시작하는 명령문이에요(‘Fry bacon and onions in a pan’, p.115).",
+    "ⓑ는 틀렸지만 ⓒ는 맞아요. Pick up a long fork and eat some bread는 동사원형 Pick으로 시작하는 명령문이에요(‘Pick up a long fork’, p.110).",
+    "둘 다 맞는 문장이에요. ⓒ는 명령문이고, ⓓ는 I’d like to 뒤에 동사원형 order를 썼어요(p.105). 틀린 것끼리를 찾는 문제라서 오답이에요.",
+    "정답. ⓑ는 명령문인데 동사에 -s를 붙인 opens와 takes가 틀렸고, ⓔ는 단수를 가리키는 this 뒤에 복수형 bananas를 써서 틀렸어요.",
+    "ⓔ는 틀렸지만 ⓓ는 맞아요. I’d like to order two hot dogs는 I’d like to 뒤에 동사원형을 쓴 올바른 문장이에요(‘I’d like to have a hot dog’, p.105)."
+   ],
+   "detail": "·ⓐ First, wash your hands with soap과 ⓒ Pick up a long fork and eat some bread는 동사원형으로 시작하는 명령문이라 맞아요(‘Fry bacon and onions in a pan’, p.115 / ‘Pick up a long fork’, p.110).\n·ⓑ Next, opens the box and takes out the tteok은 명령문이므로 opens와 takes가 아니라 open과 take out을 써야 해서 틀렸어요(명령문은 동사원형으로 시작해요).\n·ⓓ I’d like to order two hot dogs, please는 I’d like to 뒤에 동사원형이 온 맞는 문장이에요(p.105).\n·ⓔ How about this bananas?는 단수를 가리키는 this와 복수 bananas가 어울리지 않아 틀려요. 교과서의 How about this gat?(p.102)처럼 단수 명사와 쓰거나 these bananas로 써야 해요(this·these 구분은 교과서 밖 일반 상식). 그래서 틀린 것끼리는 ⓑ, ⓔ예요.",
+   "tip": "먼저 확실히 맞는 문장부터 지우면 틀린 두 문장이 남아요. 명령문은 동사원형, How about 뒤는 명사(구)예요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "이 글에서 확인한 규칙",
+     "head": [
+      "규칙",
+      "맞는 예"
+     ],
+     "rows": [
+      [
+       "명령문 = 동사원형으로 시작",
+       "Fry bacon and onions in a pan. (p.115)"
+      ],
+      [
+       "I’d like to + 동사원형",
+       "I’d like to have a hot dog. (p.105)"
+      ],
+      [
+       "How about + 명사(구)",
+       "How about this gat? (p.102)"
+      ]
+     ]
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "새로 쓴 글",
+   "passage": "Recipe Club Notes\nⓐ First, wash your hands with soap.\nⓑ Next, opens the box and takes out the tteok.\nⓒ Pick up a long fork and eat some bread.\nⓓ I’d like to order two hot dogs, please.\nⓔ How about this bananas?"
+  },
+  {
+   "id": "u6-Q18-a",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "자료 해석(메뉴판·주문 대화 계산)",
+   "source": "교과서 p.105",
+   "question": "다음 메뉴판과 대화를 읽고, Sora가 내야 하는 돈을 구한 것은?",
+   "choices": [
+    "8 dollars",
+    "10 dollars",
+    "12 dollars",
+    "13 dollars",
+    "14 dollars"
+   ],
+   "answer": 3,
+   "explanation": "two pizzas는 4 × 2 = 8달러, a hot dog는 2달러, a lemon tea는 음료 할인으로 3 - 1 = 2달러라서 8 + 2 + 2 = 12달러예요.",
+   "choiceExplanations": [
+    "pizza를 two pizzas로 주문했는데 한 개 값만 더한 계산이에요(4 + 2 + 2). 개수를 나타내는 two를 놓치면 이런 값이 나와요.",
+    "two pizzas와 a hot dog 값(8 + 2)만 더했어요. 주문의 마지막에 말한 lemon tea를 빠뜨렸어요.",
+    "정답. two pizzas는 4 × 2 = 8달러, a hot dog는 2달러, a lemon tea는 음료 할인으로 3 - 1 = 2달러라서 8 + 2 + 2 = 12달러예요.",
+    "세 가지 주문을 모두 더했지만(8 + 2 + 3) 음료 할인 안내를 적용하지 않았어요. lemon tea는 3달러가 아니라 1달러를 깎은 2달러예요.",
+    "two를 hot dog에도 적용해 hot dog를 두 개로 계산했어요(8 + 4 + 2). Sora는 a hot dog, 즉 한 개만 주문했어요."
+   ],
+   "detail": "·메뉴판의 가격은 pizza 4달러, hot dog 2달러, lemon tea 3달러이고, 오늘만 모든 음료를 1달러 깎아 준다고 적혀 있어요.\n·Sora는 I’d like to have two pizzas, a hot dog, and a lemon tea라고 한 번에 주문했어요. 주문할 때는 음식 이름과 개수를 분명히 말한다는 p.105의 Speaking Tip처럼 two와 a를 구분해서 읽어야 해요.\n·음식은 pizza 두 개와 hot dog 한 개이고, lemon tea는 음료라서 3 - 1 = 2달러로 계산해요.\n·따라서 8 + 2 + 2 = 12달러예요. 이 글은 새로 쓴 글이에요.",
+   "tip": "주문 문장에서 이름과 개수를 먼저 하나씩 적고, 메뉴판의 조건(할인)을 마지막에 적용해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "계산 정리",
+     "head": [
+      "주문",
+      "계산"
+     ],
+     "rows": [
+      [
+       "two pizzas",
+       "4 × 2 = 8"
+      ],
+      [
+       "a hot dog",
+       "2"
+      ],
+      [
+       "a lemon tea (음료 1달러 할인)",
+       "3 - 1 = 2"
+      ],
+      [
+       "합계",
+       "8 + 2 + 2 = 12 dollars"
+      ]
+     ]
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "메뉴판과 대화 (새로 쓴 글)",
+   "passage": "ABC Food Truck Menu\nPizza – 4 dollars\nHot dog – 2 dollars\nLemon tea – 3 dollars\n(Today only: Every drink is 1 dollar off!)\n\nClerk: Hi! Can I help you?\nSora: Yes, please. I’d like to have two pizzas, a hot dog, and a lemon tea.\nClerk: No problem. Here you go."
+  },
+  {
+   "id": "u6-Q18-b",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "자료 해석(메뉴판·주문 대화 계산)",
+   "source": "교과서 p.105",
+   "question": "다음 메뉴판과 대화를 읽고, Dana가 내야 하는 돈을 구한 것은?",
+   "choices": [
+    "9 dollars",
+    "11 dollars",
+    "13 dollars",
+    "14 dollars",
+    "16 dollars"
+   ],
+   "answer": 2,
+   "explanation": "three cookies는 두 개 값 2 × 2 = 4달러(하나는 공짜), a muffin은 3달러, two orange juices는 2 × 2 = 4달러라서 4 + 3 + 4 = 11달러예요.",
+   "choiceExplanations": [
+    "orange juice를 한 병 값(2)만 더했어요(4 + 3 + 2). 주문은 two orange juices라서 4달러예요.",
+    "정답. three cookies는 두 개 값 2 × 2 = 4달러(하나는 공짜), a muffin은 3달러, two orange juices는 2 × 2 = 4달러라서 4 + 3 + 4 = 11달러예요.",
+    "쿠키 할인 안내를 적용하지 않고 세 개 값 6달러를 모두 더했어요(6 + 3 + 4). 두 개를 사면 한 개가 공짜라서 쿠키 값은 4달러예요.",
+    "two를 muffin에도 적용해 muffin을 두 개로 계산했어요(4 + 6 + 4). Dana는 a muffin, 즉 한 개만 주문했어요.",
+    "쿠키 할인을 적용하지 않았고(6) muffin도 두 개로 계산했어요(6 + 6 + 4). 두 가지 실수가 겹친 값이에요."
+   ],
+   "detail": "·메뉴판의 가격은 cookie 2달러, muffin 3달러, orange juice 2달러이고, 쿠키는 두 개를 사면 한 개가 공짜라고 적혀 있어요.\n·Dana는 I’d like to have three cookies, a muffin, and two orange juices라고 한 번에 주문했어요. 쿠키 세 개 중 하나는 공짜이므로 두 개 값인 4달러만 내요(p.105처럼 음식 이름과 개수를 정확히 읽어야 해요).\n·머핀은 한 개라서 3달러이고, orange juice는 두 병이라서 2 × 2 = 4달러예요.\n·따라서 4 + 3 + 4 = 11달러예요. 이 글은 새로 쓴 글이에요.",
+   "tip": "개수(three, a, two)를 먼저 표시하고, 두 개 사면 한 개 공짜 같은 조건은 해당 물건에만 적용해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "계산 정리",
+     "head": [
+      "주문",
+      "계산"
+     ],
+     "rows": [
+      [
+       "three cookies (두 개 사면 한 개 공짜)",
+       "2 × 2 = 4"
+      ],
+      [
+       "a muffin",
+       "3"
+      ],
+      [
+       "two orange juices",
+       "2 × 2 = 4"
+      ],
+      [
+       "합계",
+       "4 + 3 + 4 = 11 dollars"
+      ]
+     ]
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "메뉴판과 대화 (새로 쓴 글)",
+   "passage": "School Bake Sale Menu\nCookie – 2 dollars\nMuffin – 3 dollars\nOrange juice – 2 dollars\n(Buy two cookies, get one cookie free!)\n\nSeller: Hello! Are you ready to order?\nDana: Yes. I’d like to have three cookies, a muffin, and two orange juices, please.\nSeller: Sure. Here you are."
+  },
+  {
+   "id": "u6-Q19-a",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "낱말의 쓰임 구분(smell·like)",
+   "source": "교과서 p.111·116·119",
+   "question": "다음 문장의 [ ] 속 smell 중 쓰임이 나머지와 다른 것은?",
+   "choices": [
+    "These flowers [smell] sweet.",
+    "My old shoes [smell] bad.",
+    "Those fresh cookies [smell] great.",
+    "The spices in this pot [smell] strong.",
+    "I love the [smell] of this soup."
+   ],
+   "answer": 5,
+   "explanation": "I love the smell of this soup에서는 smell 앞에 the가 있고 love의 목적어 자리에 있어서 ‘냄새’라는 명사로 쓰였어요.",
+   "choiceExplanations": [
+    "These flowers 뒤의 smell은 ‘~한 냄새가 나다’라는 감각동사이고 뒤에 형용사 sweet가 왔어요. 동사 쓰임이라 나머지와 같아요(p.116).",
+    "My old shoes가 주어이고 smell 뒤에 형용사 bad가 와서 안 좋은 냄새가 나다라는 감각동사예요. 주어가 복수라 -s도 붙지 않았어요(p.116·118).",
+    "Those fresh cookies가 ‘~한 냄새가 나다’의 주어이고 great는 상태를 말하는 형용사 보어예요. 동사 쓰임이라 정답이 아니에요.",
+    "문장의 주어는 The spices이고 smell은 형용사 strong과 함께 쓰인 감각동사예요. in this pot은 spices를 꾸미는 말일 뿐이에요.",
+    "정답. I love the smell of this soup에서는 smell 앞에 the가 있고 love의 목적어 자리에 있어서 ‘냄새’라는 명사로 쓰였어요."
+   ],
+   "detail": "·smell은 ‘~한 냄새가 나다’라는 감각동사로도, ‘냄새’라는 명사로도 쓰여요.\n·These flowers smell sweet, My old shoes smell bad, Those fresh cookies smell great, The spices in this pot smell strong은 모두 주어 + smell + 형용사 꼴이라 감각동사예요(p.111·116).\n·I love the smell of this soup은 smell 앞에 the가 있고 love의 목적어 자리에 있어서 명사예요(‘I love this smell’, p.119).\n·따라서 쓰임이 나머지와 다른 것은 명사로 쓰인 문장이에요. 이 글은 새로 쓴 글이에요.",
+   "tip": "같은 낱말이라도 뒤에 형용사가 오면 감각동사, 앞에 the·this가 있고 목적어 자리에 있으면 명사예요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "smell의 두 가지 쓰임",
+     "head": [
+      "쓰임",
+      "예"
+     ],
+     "rows": [
+      [
+       "동사(~한 냄새가 나다)",
+       "주어 + smell + 형용사 (p.116)"
+      ],
+      [
+       "명사(냄새)",
+       "I love this smell. (p.119)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-Q19-b",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "낱말의 쓰임 구분(smell·like)",
+   "source": "교과서 p.113·116·117",
+   "question": "다음 문장의 [ ] 속 like 중 쓰임이 나머지와 다른 것은?",
+   "choices": [
+    "I [like] eating noodles in winter.",
+    "We [like] riding bikes on Sundays.",
+    "Do you [like] spicy food?",
+    "Many students [like] reading comic books.",
+    "These cookies smell [like] chocolate."
+   ],
+   "answer": 5,
+   "explanation": "smell like chocolate에서 like는 ‘~처럼’이라는 뜻의 전치사로 smell 뒤에서 초콜릿 같은 냄새가 나다를 만들어요.",
+   "choiceExplanations": [
+    "like 뒤에 동명사 eating이 와서 ~하는 것을 좋아하다라는 동사예요(‘I like playing baseball’, p.116). 동사 쓰임이라 나머지와 같아요.",
+    "We 다음의 like는 riding bikes를 목적어로 하는 동사 ‘좋아하다’예요. ‘I like listening to music’(p.117)과 같은 구조라 전치사가 아니에요.",
+    "Do you like ~?는 ‘~을 좋아하니?’라고 묻는 문장이라 like는 동사예요. spicy food는 좋아하는 대상, 즉 목적어예요.",
+    "주어 Many students 뒤의 like는 복수 주어라 -s 없이 쓰인 동사예요. 뒤의 reading comic books가 좋아하는 것이에요.",
+    "정답. smell like chocolate에서 like는 ‘~처럼’이라는 뜻의 전치사로 smell 뒤에서 초콜릿 같은 냄새가 나다를 만들어요."
+   ],
+   "detail": "·like는 ‘좋아하다’라는 동사로 가장 많이 쓰이지만 ‘~처럼’이라는 전치사로도 쓰여요.\n·I like eating noodles, We like riding bikes, Do you like spicy food?, Many students like reading comic books에서 like는 모두 ‘좋아하다’(동사)이고 뒤에 동명사나 명사 목적어가 와요(p.116·117).\n·These cookies smell like chocolate에서는 like가 ‘~처럼’이라는 뜻으로 쓰여 초콜릿 같은 냄새가 난다가 돼요(‘It smells like chocolate’, p.113).\n·따라서 쓰임이 나머지와 다른 것은 ‘~처럼’의 like예요. 이 글은 새로 쓴 글이에요.",
+   "tip": "like 앞에 감각동사(smell)가 있고 뒤에 명사만 오면 ‘~처럼’, 좋아하는 대상이 목적어로 오면 ‘좋아하다’예요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "like의 두 가지 쓰임",
+     "head": [
+      "쓰임",
+      "예"
+     ],
+     "rows": [
+      [
+       "동사(좋아하다)",
+       "I like playing baseball. (p.116)"
+      ],
+      [
+       "전치사(~처럼)",
+       "It smells like chocolate. (p.113)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u6-Q20-a",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "대화: 답할 수 없는 질문",
+   "source": "교과서 p.102·103·106 (대화 형식)",
+   "question": "다음 대화를 읽고 답할 수 없는 질문은?",
+   "choices": [
+    "How much is the blue skirt?",
+    "What would Hana like to learn?",
+    "What does the staff suggest to Hana?",
+    "What does Hana say about the skirt?",
+    "What does Hana want to do besides learning the dance?"
+   ],
+   "answer": 1,
+   "explanation": "대화에는 치마의 가격이 나오지 않아서 How much is the blue skirt?에는 답할 수 없어요.",
+   "choiceExplanations": [
+    "정답. 대화에는 치마의 가격이 나오지 않아서 How much is the blue skirt?에는 답할 수 없어요.",
+    "Hana가 I’d like to learn a Hawaiian dance라고 말했으니 하와이 춤이라고 답할 수 있어요.",
+    "직원이 How about this blue skirt?라고 권유했으므로 파란 치마라고 답할 수 있어요(권유하기, p.102·103).",
+    "Hana가 Okay. It looks great.라고 말했으니 근사해 보인다고 답할 수 있어요.",
+    "Hana가 Can I take a picture, too?라고 물었으니 사진을 찍고 싶어 한다고 답할 수 있어요."
+   ],
+   "detail": "·대화를 읽고 답할 수 없는 질문을 찾을 때는 선택지마다 대화에서 근거 문장을 찾아보는 것이 방법이에요(새로 쓴 글).\n·Hana가 배우고 싶은 것(a Hawaiian dance), 직원이 권유한 것(this blue skirt), 치마에 대한 Hana의 말(It looks great), Hana가 하고 싶은 일(take a picture)은 모두 대화에 나와요. 원하는 것을 말하고 권유를 받아들이는 흐름은 p.102·103의 대화와 같아요.\n·치마의 가격은 대화 어디에도 나오지 않아요. 따라서 How much is the blue skirt?가 답할 수 없는 질문이에요.",
+   "tip": "질문마다 근거가 되는 대화 문장에 밑줄을 그어 보고, 근거를 찾을 수 없는 질문을 골라요. 가격·시간 같은 정보는 대화에 없으면 알 수 없어요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "대화에서 알 수 있는 정보 (p.102·103)",
+     "text": "원하는 것(I’d like to ~), 권유(How about ~?), 권유에 대한 반응(It looks great)은 대화에 쓰여 있으면 답할 수 있지만, 쓰여 있지 않은 정보는 답할 수 없어요."
+    }
+   ],
+   "passageTitle": "대화 (새로 쓴 글)",
+   "passage": "Staff: Welcome to the Hawaii booth. What would you like to try?\nHana: I’d like to learn a Hawaiian dance.\nStaff: Great! How about this blue skirt? It looks pretty.\nHana: Okay. It looks great. Can I take a picture, too?\nStaff: Sure. Smile!"
+  },
+  {
+   "id": "u6-Q20-b",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "대화: 답할 수 없는 질문",
+   "source": "교과서 p.102·105",
+   "question": "다음 대화를 읽고 답할 수 없는 질문은?",
+   "choices": [
+    "What does Eun want to have?",
+    "What does Dan want to have?",
+    "Who will pay for the food?",
+    "What else will they get?",
+    "What does Dan say about the fried rice?"
+   ],
+   "answer": 3,
+   "explanation": "음식값을 누가 내는지는 대화에 나오지 않아서 Who will pay for the food?에는 답할 수 없어요.",
+   "choiceExplanations": [
+    "Eun이 I’d like to have some noodles라고 말했으니 국수라고 답할 수 있어요.",
+    "Dan이 I’d like to have some fried rice라고 말했으니 볶음밥이라고 답할 수 있어요.",
+    "정답. 음식값을 누가 내는지는 대화에 나오지 않아서 Who will pay for the food?에는 답할 수 없어요.",
+    "Eun이 Let’s get some fruit, too라고 제안했고 Dan이 좋다고 했으므로 과일이라고 답할 수 있어요.",
+    "Dan이 It looks tasty in this picture라고 했으니 사진 속 볶음밥이 맛있어 보인다고 답할 수 있어요."
+   ],
+   "detail": "·선택지의 질문마다 대화에서 근거가 되는 문장을 하나씩 찾아보면 쉬워요(새로 쓴 글).\n·Eun이 원하는 것(some noodles), Dan이 원하는 것(some fried rice), 더 먹기로 한 것(some fruit), 볶음밥에 대한 Dan의 말(It looks tasty)은 모두 대화에 나와요. 원하는 것을 묻고 말하는 흐름은 p.102·105의 대화와 같아요.\n·돈을 내는 사람은 대화 어디에도 나오지 않아요. 따라서 Who will pay for the food?가 답할 수 없는 질문이에요.",
+   "tip": "대화에 나온 사람·음식·말만 근거로 삼아요. 대화에 없는 정보(누가 내는지, 가격 등)는 상상해서 답하지 않아요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "대화에서 알 수 있는 정보 (p.102·105)",
+     "text": "무엇을 원하는지(I’d like to ~), 감각동사로 말한 느낌(It looks tasty)은 대화에 쓰여 있으면 답할 수 있어요. 쓰여 있지 않은 정보는 답할 수 없어요."
+    }
+   ],
+   "passageTitle": "대화 (새로 쓴 글)",
+   "passage": "Dan: I’m hungry. What would you like to have, Eun?\nEun: I’d like to have some noodles. How about you?\nDan: I’d like to have some fried rice. It looks tasty in this picture.\nEun: Okay. Let’s get some fruit, too.\nDan: Great. Let’s order."
+  },
+  {
    "id": "u6-S01-a",
    "slot": "S01",
    "type": "essay",
@@ -2080,6 +2478,134 @@
    ],
    "passageTitle": "새로 쓴 글",
    "passage": "Jeju is a place in Korea. The weather in Jeju is warm, so oranges grow well there. Many tourists enjoy picking oranges in winter. They also eat the oranges on the spot.\n\n[요약] The weather in Jeju is (A) _____ . Many tourists enjoy (B) _____ oranges."
+  },
+  {
+   "id": "u6-S05-a",
+   "slot": "S05",
+   "type": "essay",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "영작: 순서 표현이 있는 명령문",
+   "source": "교과서 p.108·110·111",
+   "question": "다음 우리말과 의미가 같도록 [조건]에 맞게 두 문장을 영작하시오.",
+   "answerHint": "(First,와 Next,로 시작하는 명령문 두 문장을 순서대로 쓸 것. 주어진 단어를 모두 사용하고, 필요하면 어형을 바꾸거나 단어를 추가할 것. 대소문자·철자·쉼표 오류 시 감점)",
+   "modelAnswer": "First, try this spicy soup. Next, enjoy it with rice.",
+   "explanation": "모범 답안: First, try this spicy soup. Next, enjoy it with rice. (근거: p.108·110·111)",
+   "rubric": [
+    {
+     "criterion": "첫 문장은 First,로, 둘째 문장은 Next,로 시작하고 각각 뒤에 쉼표를 씀",
+     "points": 1,
+     "tip": "순서를 나타내는 First와 Next 뒤에는 쉼표를 써요(‘Next, cut bread into small pieces’, p.110). 쉼표나 대문자를 빠뜨리면 이 항목은 점수를 받지 못해요."
+    },
+    {
+     "criterion": "try를 동사원형으로 시작하는 명령문으로 씀",
+     "points": 1,
+     "tip": "‘먹어 보세요’는 주어 없이 동사원형 try로 써요(‘Try it’, p.108). tries나 trying, You try로 쓰면 점수를 받지 못해요."
+    },
+    {
+     "criterion": "this spicy soup 순서로 ‘이 매운 수프’를 바르게 씀",
+     "points": 1,
+     "tip": "this(이)가 앞에 오고 spicy(매운)가 soup(수프)을 꾸며요. spicy this soup처럼 순서가 틀리거나 soups로 쓰면 점수를 받지 못해요(spicy는 p.106·111에 나오는 낱말)."
+    },
+    {
+     "criterion": "둘째 문장에서 enjoy를 동사원형으로 시작하는 명령문으로 씀",
+     "points": 1,
+     "tip": "‘즐기세요’는 동사원형 enjoy로 써요(‘Now, let’s enjoy fondue’, p.110). enjoys나 enjoying으로 쓰면 점수를 받지 못해요."
+    },
+    {
+     "criterion": "it with rice로 ‘그것을 밥과 함께’를 바르게 씀",
+     "points": 1,
+     "tip": "먹는 대상은 앞에서 말한 수프이므로 it으로 받고, ‘~와 함께’는 with예요(‘eating tom yum goong with rice’, p.111). them이나 to rice로 쓰면 점수를 받지 못해요."
+    }
+   ],
+   "detail": "·조리·식사 순서는 순서 표현(First, Next)과 동사원형으로 시작하는 명령문으로 써요(p.110).\n·‘이 매운 수프를 먹어 보세요’는 Try this spicy soup으로 써요. try는 주어 없이 동사원형으로 시작하고, this가 맨 앞에 와서 spicy soup을 가리켜요(‘Try it’, p.108).\n·‘그것을 밥과 함께 즐기세요’는 enjoy it with rice예요. 앞에서 말한 단수 수프는 it으로 받고 ‘~와 함께’는 with를 써요(p.111).\n·조건 낱말(주어진 단어)을 모두 쓰고 First와 Next 뒤에 쉼표를 쓴 문장만 해당 항목 점수를 받아요. 허용 답안: Next, enjoy it with some rice. (단어 추가) 인정하지 않는 답: First, tries this spicy soup. Next, enjoy them with rice.",
+   "tip": "순서 표현 뒤에는 쉼표, 명령문은 동사원형이에요. 앞에서 말한 단수는 it으로 받아요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "명령문과 순서 표현",
+     "head": [
+      "표현",
+      "예"
+     ],
+     "rows": [
+      [
+       "순서 표현 + 쉼표",
+       "Next, cut bread into small pieces. (p.110)"
+      ],
+      [
+       "동사원형으로 시작",
+       "Try it. (p.108)"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "우리말",
+   "passage": "먼저, 이 매운 수프를 먹어 보세요. 그다음, 그것을 밥과 함께 즐기세요.\n[조건]\n1. 첫 문장은 First로, 둘째 문장은 Next로 시작할 것\n2. 두 문장 모두 명령문으로 쓸 것\n3. 아래 주어진 단어를 모두 사용하고 필요하면 단어를 추가할 것\n( try / spicy / this / soup )\n( enjoy / it / rice / with )"
+  },
+  {
+   "id": "u6-S05-b",
+   "slot": "S05",
+   "type": "essay",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "영작: 순서 표현이 있는 명령문",
+   "source": "교과서 p.102·103·110",
+   "question": "다음 우리말과 의미가 같도록 [조건]에 맞게 두 문장을 영작하시오.",
+   "answerHint": "(First,와 Next,로 시작하는 명령문 두 문장을 순서대로 쓸 것. 주어진 단어를 모두 사용하고, 필요하면 어형을 바꾸거나 단어를 추가할 것. 대소문자·철자·쉼표 오류 시 감점)",
+   "modelAnswer": "First, wear this hat. Next, look in the mirror.",
+   "explanation": "모범 답안: First, wear this hat. Next, look in the mirror. (근거: p.102·103·110)",
+   "rubric": [
+    {
+     "criterion": "첫 문장은 First,로, 둘째 문장은 Next,로 시작하고 각각 뒤에 쉼표를 씀",
+     "points": 1,
+     "tip": "순서를 나타내는 First와 Next 뒤에는 쉼표를 써요(‘Next, cut bread into small pieces’, p.110). 쉼표나 대문자를 빠뜨리면 이 항목은 점수를 받지 못해요."
+    },
+    {
+     "criterion": "wear를 동사원형으로 시작하는 명령문으로 씀",
+     "points": 1,
+     "tip": "‘써 보세요’는 주어 없이 동사원형 wear로 써요. wears나 wearing, You wear로 쓰면 점수를 받지 못해요."
+    },
+    {
+     "criterion": "this hat으로 ‘이 모자를’을 바르게 씀",
+     "points": 1,
+     "tip": "this 뒤에는 단수 명사 hat을 써요(How about this gat?, p.102처럼 this 뒤에 단수 명사). these hat이나 this hats로 쓰면 점수를 받지 못해요."
+    },
+    {
+     "criterion": "둘째 문장에서 look을 동사원형으로 시작하는 명령문으로 씀",
+     "points": 1,
+     "tip": "‘보세요’는 동사원형 look으로 써요. looks나 looking으로 쓰면 점수를 받지 못해요."
+    },
+    {
+     "criterion": "look in the mirror로 ‘거울을 보다’를 바르게 씀",
+     "points": 1,
+     "tip": "‘거울을 들여다보다’는 look in the mirror라서 in을 빠뜨리면 안 되고, mirror 앞에는 the(또는 a)를 추가해요(교과서 밖 일반 상식). 어순이 틀리면 점수를 받지 못해요."
+    }
+   ],
+   "detail": "·식사·체험 순서도 순서 표현(First, Next)과 동사원형으로 시작하는 명령문으로 써요(p.110).\n·‘이 모자를 써 보세요’는 Wear this hat으로 써요. wear는 주어 없이 동사원형으로 시작하고, this 뒤에는 단수 명사 hat이 와요(How about this gat?, p.102처럼 this 뒤에 단수 명사).\n·‘거울을 보세요’는 look in the mirror예요. 거울 속을 볼 때는 전치사 in을 쓰고, 주어진 단어에 없는 the를 추가해야 해요(look in은 교과서 밖 일반 상식).\n·조건 낱말(주어진 단어)을 모두 쓰고 First와 Next 뒤에 쉼표를 쓴 문장만 해당 항목 점수를 받아요. 허용 답안: Next, look in a mirror. (관사만 다름) 인정하지 않는 답: First, wears this hat. Next, look mirror.",
+   "tip": "순서 표현 뒤에는 쉼표, 명령문은 동사원형이에요. 거울 속을 볼 때는 look in the mirror로 쓰므로 in과 추가해야 하는 the를 확인해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "명령문과 순서 표현",
+     "head": [
+      "표현",
+      "예"
+     ],
+     "rows": [
+      [
+       "순서 표현 + 쉼표",
+       "Next, cut bread into small pieces. (p.110)"
+      ],
+      [
+       "동사원형으로 시작",
+       "Try it. (p.108)"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "우리말",
+   "passage": "먼저, 이 모자를 써 보세요. 그다음, 거울을 보세요.\n[조건]\n1. 첫 문장은 First로, 둘째 문장은 Next로 시작할 것\n2. 두 문장 모두 명령문으로 쓸 것\n3. 아래 주어진 단어를 모두 사용하고 필요하면 단어를 추가할 것\n( wear / this / hat )\n( look / in / mirror )"
   }
  ]
 }

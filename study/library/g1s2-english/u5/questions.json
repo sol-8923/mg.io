@@ -2119,6 +2119,600 @@
    "fixedOrder": true
   },
   {
+   "id": "u5-Q18-a",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "어법: 시제 단서와 be going to — ⓐ~ⓔ 문장 올바른/올바르지 않은 것끼리 짝짓기",
+   "source": "교과서 p.84, p.90 (새로 쓴 문장)",
+   "question": "다음 문장 중 어법상 올바른 것끼리 짝지어진 것은?",
+   "choices": [
+    "ⓐ, ⓑ, ⓒ",
+    "ⓐ, ⓑ, ⓓ",
+    "ⓐ, ⓑ, ⓔ",
+    "ⓐ, ⓒ, ⓔ",
+    "ⓑ, ⓒ, ⓓ"
+   ],
+   "answer": 4,
+   "explanation": "ⓐ·ⓒ·ⓔ는 시간을 나타내는 말과 동사의 형태가 맞아요. ⓑ는 to 뒤에 visits를 썼고, ⓓ는 과거를 나타내는 last Saturday에 미래 계획의 are going to를 써서 틀려요.",
+   "choiceExplanations": [
+    "ⓑ는 to 뒤에는 주어가 3인칭 단수여도 동사원형 visit이 와야 하는데 visits라고 써서 올바르지 않은 문장이에요. ⓑ가 섞이고 ⓔ가 빠져 있어서 올바른 문장끼리의 짝이 되지 못해요.",
+    "ⓑ는 to 뒤에는 주어가 3인칭 단수여도 동사원형 visit이 와야 하는데 visits라고 써서 올바르지 않은 문장이에요. ⓓ는 지난 토요일을 뜻하는 last Saturday는 과거 표현인데 앞으로의 계획을 말하는 are going to를 함께 써서 올바르지 않은 문장이에요. ⓑ·ⓓ가 섞이고 ⓒ·ⓔ가 빠져 있어서 올바른 문장끼리의 짝이 되지 못해요.",
+    "ⓑ는 to 뒤에는 주어가 3인칭 단수여도 동사원형 visit이 와야 하는데 visits라고 써서 올바르지 않은 문장이에요. ⓑ가 섞이고 ⓒ가 빠져 있어서 올바른 문장끼리의 짝이 되지 못해요.",
+    "정답. ⓐ·ⓒ·ⓔ는 시간을 나타내는 말과 동사의 형태가 맞아요. ⓑ는 to 뒤에 visits를 썼고, ⓓ는 과거를 나타내는 last Saturday에 미래 계획의 are going to를 써서 틀려요.",
+    "ⓑ는 to 뒤에는 주어가 3인칭 단수여도 동사원형 visit이 와야 하는데 visits라고 써서 올바르지 않은 문장이에요. ⓓ는 지난 토요일을 뜻하는 last Saturday는 과거 표현인데 앞으로의 계획을 말하는 are going to를 함께 써서 올바르지 않은 문장이에요. ⓑ·ⓓ가 섞이고 ⓐ·ⓔ가 빠져 있어서 올바른 문장끼리의 짝이 되지 못해요."
+   ],
+   "detail": "먼저 문장마다 시간을 나타내는 말(this Sunday, tomorrow, last Sunday, last Saturday, yesterday evening)을 찾아 지난 일인지 앞으로의 일인지 정해요. 앞으로의 계획은 'be going to + 동사원형'으로 말하고, to 뒤에는 주어가 달라져도 동사원형을 쓰므로 is going to visits는 틀리고 is going to visit이어야 해요(교과서 p.84). 반대로 지난 일은 과거형으로 써야 하므로 last Sunday의 went와 yesterday evening의 watched는 맞지만, 과거 표현 last Saturday에는 are going to를 함께 쓸 수 없어요(교과서 p.90의 Last week, she went to Sokcho). 한편 is going to go hiking처럼 go가 두 번 나와도 be going to 뒤에 동사원형 go가 온 것이므로 올바른 문장이에요(교과서 p.84).",
+   "tip": "문장마다 시간을 나타내는 말부터! last·yesterday는 과거형, tomorrow·this Sunday는 be going to + 동사원형.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "시간 단서와 동사의 형태",
+     "head": [
+      "시간을 나타내는 말",
+      "때",
+      "알맞은 동사 형태",
+      "교과서 쪽"
+     ],
+     "rows": [
+      [
+       "last week, yesterday",
+       "지난 일",
+       "went처럼 과거형",
+       "p.90"
+      ],
+      [
+       "tomorrow, this weekend",
+       "앞으로의 계획",
+       "be going to + 동사원형",
+       "p.82, p.90"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "문장",
+   "passage": "ⓐ Oliver is going to go hiking this Sunday.\nⓑ Eunseo is going to visits her grandparents tomorrow.\nⓒ Last Sunday, Kate and her family went to Busan by train.\nⓓ We are going to play badminton in the park last Saturday.\nⓔ Doyun and I watched a movie yesterday evening.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u5-Q18-b",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "어법: 시제 단서와 be going to — ⓐ~ⓔ 문장 올바른/올바르지 않은 것끼리 짝짓기",
+   "source": "교과서 p.84, p.90 (새로 쓴 문장)",
+   "question": "다음 문장 중 어법상 올바르지 않은 것끼리 짝지어진 것은?",
+   "choices": [
+    "ⓐ, ⓑ, ⓒ",
+    "ⓐ, ⓑ, ⓓ",
+    "ⓐ, ⓑ, ⓔ",
+    "ⓐ, ⓒ, ⓓ",
+    "ⓑ, ⓒ, ⓓ"
+   ],
+   "answer": 2,
+   "explanation": "ⓐ는 과거 표현에 현재형 go를, ⓑ는 be going to에서 to를 빠뜨렸고, ⓓ는 과거 표현 last month에 is going to를 써서 틀려요. 나머지 ⓒ·ⓔ는 올바른 문장이에요.",
+   "choiceExplanations": [
+    "ⓒ는 앞으로의 계획을 말하면서 be going to 뒤에 동사원형 take를 써서 올바른 문장이에요. ⓒ가 섞이고 ⓓ가 빠져 있어서 올바르지 않은 문장끼리의 짝이 되지 못해요.",
+    "정답. ⓐ는 과거 표현에 현재형 go를, ⓑ는 be going to에서 to를 빠뜨렸고, ⓓ는 과거 표현 last month에 is going to를 써서 틀려요. 나머지 ⓒ·ⓔ는 올바른 문장이에요.",
+    "ⓔ는 어제를 뜻하는 yesterday가 과거 표현이라 과거형 rode를 쓴 올바른 문장이에요. ⓔ가 섞이고 ⓓ가 빠져 있어서 올바르지 않은 문장끼리의 짝이 되지 못해요.",
+    "ⓒ는 앞으로의 계획을 말하면서 be going to 뒤에 동사원형 take를 써서 올바른 문장이에요. ⓒ가 섞이고 ⓑ가 빠져 있어서 올바르지 않은 문장끼리의 짝이 되지 못해요.",
+    "ⓒ는 앞으로의 계획을 말하면서 be going to 뒤에 동사원형 take를 써서 올바른 문장이에요. ⓒ가 섞이고 ⓐ가 빠져 있어서 올바르지 않은 문장끼리의 짝이 되지 못해요."
+   ],
+   "detail": "각 문장의 시간을 나타내는 말부터 확인해요. on Saturday와 be going to로 앞날을 말한 ⓒ, yesterday와 과거형 rode를 쓴 ⓔ는 맞아요(교과서 p.84, p.90). 반면 Last Saturday처럼 지난 때를 말하는 문장에는 과거형 went가 필요해서 현재형 go를 쓴 ⓐ는 틀려요(교과서 p.90의 Last week, she went to Sokcho). 또 앞날의 계획은 반드시 'be going to + 동사원형' 형태여야 하므로 to가 빠진 ⓑ, 그리고 과거 표현 last month와 is going to를 함께 쓴 ⓓ도 어법상 올바르지 않아요(교과서 p.82, p.84).",
+   "tip": "go 뒤에 to가 있는지, 시간을 나타내는 말이 지난 때인지 앞날인지 두 가지를 모두 확인해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "be going to 문장 점검",
+     "head": [
+      "확인할 것",
+      "올바른 형태",
+      "교과서 쪽"
+     ],
+     "rows": [
+      [
+       "be동사 + going + to",
+       "is/are going to + 동사원형",
+       "p.82, p.84"
+      ],
+      [
+       "지난 때를 말하는 표현",
+       "went, rode처럼 과거형",
+       "p.90"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "문장",
+   "passage": "ⓐ Last Saturday, Tony and Dami go to a museum together.\nⓑ Haneul is going watch a movie after school today.\nⓒ Sumin is going to take a bus tour on Saturday.\nⓓ My father is going to visit Gyeongju last month.\nⓔ Hyunwoo and his sister rode bikes in the park yesterday.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u5-Q19-a",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "독해: 주어진 문장이 들어갈 위치",
+   "source": "교과서 p.90~91, p.94 (새로 쓴 글)",
+   "question": "글의 흐름으로 보아, 주어진 문장이 들어갈 위치로 가장 알맞은 곳은?",
+   "choices": [
+    "㉠",
+    "㉡",
+    "㉢",
+    "㉣",
+    "㉤"
+   ],
+   "answer": 2,
+   "explanation": "주어진 문장 다음에 They were tasty가 이어져야 They가 rice balls를 가리키고, 아침 활동 뒤 점심 전이라는 시간 순서도 맞아요.",
+   "choiceExplanations": [
+    "㉠ 자리에 넣으면 점심을 먹는 때인 At noon이 아침에 강을 따라 달린 일(In the morning)보다 먼저 나와 하루의 시간 순서가 거꾸로 돼요.",
+    "정답. 주어진 문장 다음에 They were tasty가 이어져야 They가 rice balls를 가리키고, 아침 활동 뒤 점심 전이라는 시간 순서도 맞아요.",
+    "㉢ 자리에 넣으면 앞 문장의 They가 가리킬 말(rice balls)이 아직 나오지 않아서 They were tasty가 무엇을 가리키는지 알 수 없어요.",
+    "㉣ 자리에 넣으면 점심 뒤의 일을 말한 After lunch 문장 다음에 다시 At noon의 점심 장면이 나와 시간 순서가 맞지 않아요.",
+    "㉤ 자리에 넣으면 해가 진 뒤 집으로 돌아오는 장면 다음에 낮 12시의 점심이 나오게 되어 글의 흐름이 끊겨요."
+   ],
+   "detail": "주어진 문장은 At noon으로 시작하므로 점심 시간대의 일이고 rice balls라는 먹을 것이 처음 나와요. 한편 They were tasty, and my brother ate four of them의 They는 앞에 나온 복수 명사를 가리키는 대명사인데, 이 글에서 They가 가리킬 만한 말은 주어진 문장의 rice balls뿐이에요(교과서 p.91의 It was like a pancake에서 It이 앞에 나온 음식을 가리키는 것과 같은 방식이에요). 또 In the morning(아침) → At noon(점심) → After lunch(점심 후) → When the sun went down(해질녘)으로 시간이 흘러야 하므로 주어진 문장은 아침 활동 뒤와 They were tasty 사이에 들어가요(교과서 p.91의 After lunch 같은 순서 표현).",
+   "tip": "대명사(They·It)와 시간 순서 말(In the morning, At noon, After lunch)이 위치를 알려 주는 단서예요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "위치를 찾는 단서",
+     "head": [
+      "단서",
+      "이 글에서",
+      "교과서 쪽"
+     ],
+     "rows": [
+      [
+       "대명사 They",
+       "앞 문장에 가리킬 복수 명사가 있어야 한다",
+       "p.91"
+      ],
+      [
+       "시간 순서 표현",
+       "Next, After lunch처럼 일이 일어난 순서를 알려 줌",
+       "p.90~91"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "일기",
+   "passage": "〈주어진 문장〉\nAt noon, we sat under a big tree and ate rice balls.\n\n〈글〉\nSunday, June 8th\nMy family went to Riverside Park by bike today. ㉠ In the morning, we rode along the river for an hour. ㉡ They were tasty, and my brother ate four of them. ㉢ After lunch, we played catch on the grass. ㉣ When the sun went down, we rode home along the same road. ㉤ It was a great day.\n(이 글은 새로 쓴 글이에요.)",
+   "fixedOrder": true
+  },
+  {
+   "id": "u5-Q19-b",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "독해: 주어진 문장이 들어갈 위치",
+   "source": "교과서 p.90~91, p.94 (새로 쓴 글)",
+   "question": "글의 흐름으로 보아, 주어진 문장이 들어갈 위치로 가장 알맞은 곳은?",
+   "choices": [
+    "㉠",
+    "㉡",
+    "㉢",
+    "㉣",
+    "㉤"
+   ],
+   "answer": 5,
+   "explanation": "It opens early가 Hanbit Market을 가리키고, 시장이 재미있다는 문장 바로 다음에 채소를 살 수 있다는 설명이 이어져요.",
+   "choiceExplanations": [
+    "㉠ 자리에 넣으면 It이 가리킬 수 있는 말이 Hanbit Town뿐인데 마을은 '문을 열다(opens)'의 주어가 될 수 없고, 아직 시장이 나오지 않아 there가 가리킬 곳도 없어요.",
+    "㉡ 자리에 넣으면 앞 문장이 복수의 places를 말하고 있어서 단수 It이 가리킬 대상이 없고, opens early의 주어가 될 장소도 아직 나오지 않았어요.",
+    "㉢ 자리에 넣으면 It이 가리킬 수 있는 Hanbit Lake는 문을 여는 곳이 아니라서 opens early가 맞지 않고, 호수에서 채소를 산다는 말도 이어지지 않아요.",
+    "㉣ 자리에 넣으면 바로 앞 문장이 호수에서 배를 탄다는 내용이라 there가 호수를 가리키게 돼요. 호수에서는 채소를 살 수 없고 호수는 문을 여는(opens) 곳도 아니라서 맞지 않아요.",
+    "정답. It opens early가 Hanbit Market을 가리키고, 시장이 재미있다는 문장 바로 다음에 채소를 살 수 있다는 설명이 이어져요."
+   ],
+   "detail": "주어진 문장은 It으로 시작하고 '아침마다 일찍 문을 연다(opens early)'와 '채소를 살 수 있다(buy fresh vegetables)'를 말하므로 가게가 모인 한 장소를 설명하는 문장이에요. 이 글에서 문을 열고 채소를 살 수 있는 곳은 Hanbit Market뿐이므로 Hanbit Market is also fun 바로 다음에 들어가야 It이 시장을 가리키고 there도 시장이 돼요. 교과서 p.94의 소개 글에서도 장소를 소개한 뒤 'You can … there'로 그곳에서 할 수 있는 일을 덧붙이는데, there는 바로 앞 문장의 장소를 가리켜요(교과서 p.94). 마을·호수·복수의 장소 뒤에 넣으면 It이나 there가 가리킬 대상이 맞지 않아요.",
+   "tip": "It·there가 가리키는 장소가 문장 내용(opens, buy)과 맞는 곳인지 다섯 자리에 모두 넣어 읽어 봐요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "소개 글의 짜임",
+     "head": [
+      "문장",
+      "하는 일",
+      "교과서 쪽"
+     ],
+     "rows": [
+      [
+       "There are some cool places in …",
+       "마을의 멋진 장소가 있다고 알림",
+       "p.94"
+      ],
+      [
+       "… is very beautiful. / … is also fun.",
+       "장소를 하나씩 소개함",
+       "p.94"
+      ],
+      [
+       "You can … there.",
+       "그 장소에서 할 수 있는 일을 말함",
+       "p.94"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "소개 글",
+   "passage": "〈주어진 문장〉\nIt opens early every morning, and you can buy fresh vegetables there.\n\n〈글〉\nI live in Hanbit Town. ㉠ There are some cool places in my town. ㉡ Hanbit Lake is very beautiful. ㉢ You can ride a boat there. ㉣ Hanbit Market is also fun. ㉤ Come and visit my town. I hope to see you soon.\n(이 글은 새로 쓴 글이에요.)",
+   "fixedOrder": true
+  },
+  {
+   "id": "u5-Q20-a",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "독해: 표(계획표) 해석 후 문장 일치·불일치 짝짓기",
+   "source": "교과서 p.84~85, p.87, p.89, p.98 (새로 만든 표)",
+   "question": "위 표의 내용과 일치하는 것끼리 짝지어진 것은?",
+   "choices": [
+    "ⓐ, ⓑ, ⓒ",
+    "ⓐ, ⓑ, ⓓ",
+    "ⓐ, ⓑ, ⓔ",
+    "ⓐ, ⓒ, ⓓ",
+    "ⓑ, ⓒ, ⓓ"
+   ],
+   "answer": 1,
+   "explanation": "ⓐ·ⓑ·ⓒ가 표와 일치해요. ⓑ는 토요일 칸에서 쇼핑을 가는 사람이 Minseo뿐이고, ⓒ는 낚시가 Eunjin의 일요일 칸에만 있어서 맞아요. ⓓ는 두 사람의 하이킹 날이 다르고, ⓔ는 일요일에 책을 읽는 사람이 Minseo가 아니라 Jiho라서 표와 달라요.",
+   "choiceExplanations": [
+    "정답. ⓐ·ⓑ·ⓒ가 표와 일치해요. ⓑ는 토요일 칸에서 쇼핑을 가는 사람이 Minseo뿐이고, ⓒ는 낚시가 Eunjin의 일요일 칸에만 있어서 맞아요. ⓓ는 두 사람의 하이킹 날이 다르고, ⓔ는 일요일에 책을 읽는 사람이 Minseo가 아니라 Jiho라서 표와 달라요.",
+    "ⓓ는 Jiho의 하이킹은 토요일이고 Minseo의 하이킹은 일요일이라 같은 날이 아니어서 표와 일치하지 않아요. ⓓ가 섞이고 ⓒ가 빠져 있어서 표와 일치하는 문장끼리의 짝이 되지 못해요.",
+    "ⓔ는 일요일에 책을 읽는 사람은 Jiho이고 Minseo는 일요일에 하이킹을 가서 표와 일치하지 않아요. ⓔ가 섞이고 ⓒ가 빠져 있어서 표와 일치하는 문장끼리의 짝이 되지 못해요.",
+    "ⓓ는 Jiho의 하이킹은 토요일이고 Minseo의 하이킹은 일요일이라 같은 날이 아니어서 표와 일치하지 않아요. ⓓ가 섞이고 ⓑ가 빠져 있어서 표와 일치하는 문장끼리의 짝이 되지 못해요.",
+    "ⓓ는 Jiho의 하이킹은 토요일이고 Minseo의 하이킹은 일요일이라 같은 날이 아니어서 표와 일치하지 않아요. ⓓ가 섞이고 ⓐ가 빠져 있어서 표와 일치하는 문장끼리의 짝이 되지 못해요."
+   ],
+   "detail": "표를 사람별·요일별로 먼저 정리하면 Jiho는 토요일에 하이킹, 일요일에 독서이고, Minseo는 토요일에 쇼핑, 일요일에 하이킹이며, Eunjin은 토요일에 영화, 일요일에 낚시예요. 그다음 문장마다 사람과 요일을 표의 칸과 하나씩 맞춰 보아요. Only one person, Nobody 같은 말은 표의 한 줄만이 아니라 같은 요일 칸 전체를 훑어서 확인해야 해요. 계획은 'be going to + 동사원형'으로 말하고, go hiking·go fishing·read some books 같은 활동 표현은 교과서 p.84~85에 나와요.",
+   "tip": "Only one, Nobody가 나오면 같은 요일 칸의 모든 사람을 확인해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "계획표 정리",
+     "head": [
+      "이름",
+      "토요일",
+      "일요일"
+     ],
+     "rows": [
+      [
+       "Jiho",
+       "go hiking",
+       "read some books"
+      ],
+      [
+       "Minseo",
+       "go shopping",
+       "go hiking"
+      ],
+      [
+       "Eunjin",
+       "watch a movie",
+       "go fishing"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "계획표와 문장",
+   "passage": "세 친구의 주말 계획표\n이름 | 토요일 | 일요일\nJiho | go hiking | read some books\nMinseo | go shopping | go hiking\nEunjin | watch a movie | go fishing\n(이 표는 새로 만든 자료예요.)\n\nⓐ Eunjin is going to watch a movie on Saturday and go fishing on Sunday.\nⓑ Only one person is going to go shopping on Saturday.\nⓒ Nobody is going to go fishing on Saturday.\nⓓ Jiho and Minseo are going to go hiking on the same day.\nⓔ Minseo is going to read some books on Sunday.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u5-Q20-b",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "독해: 표(계획표) 해석 후 문장 일치·불일치 짝짓기",
+   "source": "교과서 p.84~85, p.87, p.89, p.98 (새로 만든 표)",
+   "question": "위 표의 내용과 일치하지 않는 것끼리 짝지어진 것은?",
+   "choices": [
+    "ⓐ, ⓑ",
+    "ⓐ, ⓒ",
+    "ⓐ, ⓓ",
+    "ⓑ, ⓒ",
+    "ⓑ, ⓓ"
+   ],
+   "answer": 4,
+   "explanation": "ⓑ와 ⓒ가 표와 달라요. Group 2의 오후 일정은 버스 투어이고, 오전에 어시장에 가는 모둠은 Group 2 하나뿐이에요.",
+   "choiceExplanations": [
+    "ⓐ는 세 모둠 모두 저녁 칸이 see the city at night이라 표와 일치해요. ⓐ가 섞이고 ⓒ가 빠져 있어서 표와 일치하지 않는 문장끼리의 짝이 되지 못해요.",
+    "ⓐ는 세 모둠 모두 저녁 칸이 see the city at night이라 표와 일치해요. ⓐ가 섞이고 ⓑ가 빠져 있어서 표와 일치하지 않는 문장끼리의 짝이 되지 못해요.",
+    "ⓐ는 세 모둠 모두 저녁 칸이 see the city at night이라 표와 일치해요. ⓓ는 오후에 Group 1은 beach, Group 2는 bus tour, Group 3은 fish market이라 모두 달라서 표와 일치해요. ⓐ·ⓓ가 섞이고 ⓑ·ⓒ가 빠져 있어서 표와 일치하지 않는 문장끼리의 짝이 되지 못해요.",
+    "정답. ⓑ와 ⓒ가 표와 달라요. Group 2의 오후 일정은 버스 투어이고, 오전에 어시장에 가는 모둠은 Group 2 하나뿐이에요.",
+    "ⓓ는 오후에 Group 1은 beach, Group 2는 bus tour, Group 3은 fish market이라 모두 달라서 표와 일치해요. ⓓ가 섞이고 ⓒ가 빠져 있어서 표와 일치하지 않는 문장끼리의 짝이 되지 못해요."
+   ],
+   "detail": "표를 모둠별로 읽으면 Group 1은 오전 bus tour, 오후 beach이고, Group 2는 오전 fish market, 오후 bus tour이며, Group 3은 오전 beach, 오후 fish market이에요. Group 2가 오후에 간다는 곳은 beach가 아니라 bus tour이므로 ⓑ는 틀리고, 오전 fish market은 Group 2 한 모둠뿐이므로 ⓒ도 틀려요. 반면 Every group, each group, first and later 같은 표현은 모든 칸을 확인하면 ⓐ·ⓓ·ⓔ가 모두 표와 일치한다는 것을 알 수 있어요. 일정을 말하는 문장은 'be going to + 동사원형'으로 쓰고 go to the beach·see the city at night는 교과서 p.87에, take a bus tour는 p.98에, fish market은 p.89에 나와요.",
+   "tip": "일치하지 않는 것을 찾을 때도 표를 칸마다 확인하고 each, every, only 같은 말을 놓치지 않아요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "일정표 정리",
+     "head": [
+      "모둠",
+      "오전",
+      "오후",
+      "저녁"
+     ],
+     "rows": [
+      [
+       "Group 1",
+       "take a bus tour",
+       "go to the beach",
+       "see the city at night"
+      ],
+      [
+       "Group 2",
+       "visit a fish market",
+       "take a bus tour",
+       "see the city at night"
+      ],
+      [
+       "Group 3",
+       "go to the beach",
+       "visit a fish market",
+       "see the city at night"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "일정표와 문장",
+   "passage": "우리 반 부산 현장학습 일정표\n모둠 | 오전 | 오후 | 저녁\nGroup 1 | take a bus tour | go to the beach | see the city at night\nGroup 2 | visit a fish market | take a bus tour | see the city at night\nGroup 3 | go to the beach | visit a fish market | see the city at night\n(이 표는 새로 만든 자료예요.)\n\nⓐ Every group is going to see the city at night.\nⓑ Group 2 is going to go to the beach in the afternoon.\nⓒ Group 1 and Group 3 are going to visit a fish market in the morning.\nⓓ In the afternoon, each group is going to do a different thing.\nⓔ Group 3 is going to go to the beach first and visit a fish market later.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u5-Q21-a",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "어휘: 낱말과 영영 풀이 연결",
+   "source": "교과서 p.87, p.90, p.91, p.94",
+   "question": "다음 단어와 영영 풀이가 알맞게 짝지어지지 않은 것은?",
+   "choices": [
+    "tired – feeling that you need to rest",
+    "delicious – tasting very good",
+    "wave – a line of water that moves across the sea",
+    "laugh – to make sounds with your voice when something is funny",
+    "enjoy – to not like something at all"
+   ],
+   "answer": 5,
+   "explanation": "enjoy는 '즐기다'라는 뜻인데 풀이는 '전혀 좋아하지 않다'라서 뜻이 반대로 짝지어졌어요.",
+   "choiceExplanations": [
+    "tired는 '피곤한'이고 쉬어야 한다고 느끼는 상태라는 풀이가 그 뜻을 잘 설명해서 알맞아요(교과서 p.91).",
+    "delicious는 '맛있는'이라는 뜻이고 tasting very good은 '아주 맛이 좋은'이라는 풀이라 알맞게 짝지어졌어요(교과서 p.90).",
+    "wave는 '파도'이고 바다 위를 줄지어 움직이는 물이라는 풀이와 뜻이 같아 알맞게 짝지어졌어요(교과서 p.90).",
+    "laugh는 '(소리 내어) 웃다'이고 재미있을 때 목소리로 소리를 낸다는 풀이가 그 뜻과 같아서 알맞아요(교과서 p.90).",
+    "정답. enjoy는 '즐기다'라는 뜻인데 풀이는 '전혀 좋아하지 않다'라서 뜻이 반대로 짝지어졌어요."
+   ],
+   "detail": "enjoy는 교과서 p.94의 소개 글에서 'You can enjoy delicious food there.'처럼 맛있는 음식을 즐긴다고 할 때 쓰는 '즐기다'라는 뜻의 동사예요. 그래서 알맞은 풀이는 to feel pleasure when you do something처럼 즐거움을 느낀다는 말이고, to not like something at all은 반대 뜻이에요. 나머지 delicious(맛있는), wave(파도), laugh(웃다), tired(피곤한)는 교과서 p.90~91의 낱말 뜻과 풀이가 서로 맞아요. 이 영영 풀이는 쉬운 영어로 새로 쓴 것이에요(교과서 밖 일반 풀이).",
+   "tip": "영영 풀이는 아는 우리말 뜻으로 바꿔 읽어 보고, 뜻이 반대로 된 풀이를 찾아요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "낱말의 뜻",
+     "head": [
+      "낱말",
+      "교과서의 뜻",
+      "교과서 쪽"
+     ],
+     "rows": [
+      [
+       "enjoy",
+       "즐기다",
+       "p.87, p.94"
+      ],
+      [
+       "delicious",
+       "맛있는",
+       "p.90"
+      ],
+      [
+       "wave",
+       "파도",
+       "p.90"
+      ],
+      [
+       "laugh",
+       "(소리 내어) 웃다",
+       "p.90"
+      ],
+      [
+       "tired",
+       "피곤한",
+       "p.91"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u5-Q21-b",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "어휘: 낱말과 영영 풀이 연결",
+   "source": "교과서 p.90, p.91, p.97",
+   "question": "다음 중 단어와 영영 풀이가 어울리지 않게 짝지어진 것은?",
+   "choices": [
+    "kangaroo – a large bird that lives in cold places and cannot fly",
+    "lighthouse – a tall building with a light that helps ships at night",
+    "shine – to give off light",
+    "ocean – a very large area of salt water",
+    "tent – a small shelter made of cloth that people use when they camp"
+   ],
+   "answer": 1,
+   "explanation": "kangaroo는 '캥거루'라는 동물인데 풀이는 추운 곳에 사는, 날지 못하는 큰 새를 설명해서 맞지 않아요.",
+   "choiceExplanations": [
+    "정답. kangaroo는 '캥거루'라는 동물인데 풀이는 추운 곳에 사는, 날지 못하는 큰 새를 설명해서 맞지 않아요.",
+    "lighthouse는 '등대'이고 밤에 배를 돕는 불빛이 있는 높은 건물이라는 풀이가 알맞아요(교과서 p.91).",
+    "shine은 '빛나다, 비추다'이고 빛을 낸다는 풀이가 그 뜻과 같아 알맞게 짝지어졌어요(교과서 p.91).",
+    "ocean은 '대양, 바다'이고 소금물로 된 아주 넓은 곳이라는 풀이가 알맞아요(교과서 p.91).",
+    "tent는 '텐트'이고 캠핑할 때 쓰는 천으로 만든 작은 쉼터라는 풀이가 알맞아요(교과서 p.90)."
+   ],
+   "detail": "kangaroo는 교과서 p.97에서 호주(Australia)를 소개할 때 나오는 '캥거루'라는 동물이에요. 풀이 a large bird that lives in cold places and cannot fly는 새를 설명하는 말이라 캥거루와 맞지 않아요. 나머지 lighthouse(등대), shine(빛나다), ocean(바다), tent(텐트)는 교과서 p.90~91의 낱말 뜻과 풀이가 서로 맞아요. 이 영영 풀이는 쉬운 영어로 새로 쓴 것이에요(교과서 밖 일반 풀이).",
+   "tip": "풀이를 읽고 어떤 낱말이 떠오르는지 생각해서 짝지어진 낱말과 비교해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "낱말의 뜻",
+     "head": [
+      "낱말",
+      "교과서의 뜻",
+      "교과서 쪽"
+     ],
+     "rows": [
+      [
+       "kangaroo",
+       "캥거루",
+       "p.97"
+      ],
+      [
+       "lighthouse",
+       "등대",
+       "p.91"
+      ],
+      [
+       "shine",
+       "빛나다, 비추다",
+       "p.91"
+      ],
+      [
+       "ocean",
+       "대양, 바다",
+       "p.91"
+      ],
+      [
+       "tent",
+       "텐트",
+       "p.90"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u5-Q22-a",
+   "slot": "Q22",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "대화: 대화를 읽고 답할 수 없는 질문",
+   "source": "교과서 p.84~87 (새로 쓴 글)",
+   "question": "위 대화를 읽고 답할 수 없는 질문은?",
+   "choices": [
+    "Where is Miso's family going to go this weekend?",
+    "Where is Miso's family going to go in Daejeon?",
+    "How long is Miso's family going to stay?",
+    "What is Miso also going to do there?",
+    "What is Seho going to do this weekend?"
+   ],
+   "answer": 3,
+   "explanation": "대화에는 대전에 간다는 말만 있고 얼마나 오래 머무는지는 나오지 않아서 답할 수 없는 질문이에요.",
+   "choiceExplanations": [
+    "My family is going to visit Daejeon이라는 말이 있어 대전에 간다고 답할 수 있어요.",
+    "We're going to go to an amusement park라는 말이 있어 놀이공원에 간다고 답할 수 있어요.",
+    "정답. 대화에는 대전에 간다는 말만 있고 얼마나 오래 머무는지는 나오지 않아서 답할 수 없는 질문이에요.",
+    "I'm also going to take many pictures라는 말이 있어 사진을 많이 찍는다고 답할 수 있어요.",
+    "Seho가 I'm going to visit my grandparents라고 말해 조부모님을 방문한다고 답할 수 있어요."
+   ],
+   "detail": "먼저 질문을 하나씩 읽고 대화에서 근거가 되는 문장을 찾아요. 대전에 간다(visit Daejeon), 놀이공원에 간다(go to an amusement park), 사진을 많이 찍는다(take many pictures), Seho는 조부모님을 방문한다(visit my grandparents)는 내용은 모두 대화에 그대로 나와요. 그러나 Miso의 가족이 얼마나 오래 머무는지는 어디에도 나오지 않아서 답할 수 없어요. 계획을 말하는 대화는 I'm going to ~. 형태로 이루어지고(교과서 p.84~85), amusement park는 교과서 p.86에, take pictures는 교과서 p.85에 나와요.",
+   "tip": "질문의 핵심 말(How long, What time 등)에 해당하는 정보가 대화에 있는지 찾아보고, 없으면 답할 수 없는 질문이에요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "대화에서 찾은 근거",
+     "head": [
+      "질문",
+      "대화의 근거"
+     ],
+     "rows": [
+      [
+       "어디에 가는가",
+       "visit Daejeon"
+      ],
+      [
+       "대전에서 어디에 가는가",
+       "go to an amusement park"
+      ],
+      [
+       "또 무엇을 하는가",
+       "take many pictures"
+      ],
+      [
+       "Seho의 계획",
+       "visit my grandparents"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "대화",
+   "passage": "Seho: Miso, are you free this weekend?\nMiso: Yes. My family is going to visit Daejeon.\nSeho: Sounds fun! Which places are you going to visit there?\nMiso: We're going to go to an amusement park. I'm also going to take many pictures.\nSeho: Enjoy your trip! My plan is simple. I'm going to visit my grandparents.\n(이 대화는 새로 쓴 글이에요.)"
+  },
+  {
+   "id": "u5-Q22-b",
+   "slot": "Q22",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 4,
+   "concept": "대화: 대화를 읽고 답할 수 없는 질문",
+   "source": "교과서 p.84~85 (새로 쓴 글)",
+   "question": "위 대화를 읽고 답할 수 없는 질문은?",
+   "choices": [
+    "What is Suho going to do this Sunday?",
+    "Who is going to ride a bike with Suho on Sunday?",
+    "What time is Suho going to leave home?",
+    "Where is Suho going to ride his bike?",
+    "What is Suho going to eat for lunch?"
+   ],
+   "answer": 3,
+   "explanation": "대화에는 언제 집을 떠나는지 시각이 나오지 않아서 답할 수 없는 질문이에요.",
+   "choiceExplanations": [
+    "Suho가 I'm going to ride my bike라고 말해서 자전거를 탄다고 답할 수 있어요.",
+    "with my brother라는 말이 있어 남자 형제(brother)와 함께 탄다고 답할 수 있어요.",
+    "정답. 대화에는 언제 집을 떠나는지 시각이 나오지 않아서 답할 수 없는 질문이에요.",
+    "at Green Park라는 말이 있어 그린 공원이라고 답할 수 있어요.",
+    "We're going to eat hamburgers on the grass라고 해서 햄버거를 먹는다고 답할 수 있어요(hamburger는 교과서 밖 일반 낱말)."
+   ],
+   "detail": "질문마다 대화에서 근거 문장을 찾아봐요. 자전거를 타는 것(ride my bike), 함께 가는 사람(my brother), 장소(Green Park), 점심 메뉴(hamburgers)는 모두 Suho의 말에 그대로 나와요. 하지만 몇 시에 집을 떠나는지는 대화에 한 번도 나오지 않아서 답할 수 없어요. 계획을 묻는 질문에는 'I'm going to + 동사원형'으로 답하는 흐름은 교과서 p.84~85의 대화와 같고, ride my bike는 교과서 p.82에 나와요.",
+   "tip": "대화에 없는 정보(시각, 걸리는 시간)를 묻는 질문이 답할 수 없는 질문이에요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "대화에서 찾은 근거",
+     "head": [
+      "질문",
+      "대화의 근거"
+     ],
+     "rows": [
+      [
+       "무엇을 하는가",
+       "ride my bike"
+      ],
+      [
+       "누구와 하는가",
+       "with my brother"
+      ],
+      [
+       "어디서 하는가",
+       "at Green Park"
+      ],
+      [
+       "점심 메뉴",
+       "eat hamburgers (교과서 밖 일반 낱말)"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "대화",
+   "passage": "Narae: Suho, are you going to be busy this Sunday?\nSuho: No. I'm going to ride my bike at Green Park with my brother.\nNarae: Sounds great! Are you going to eat lunch there?\nSuho: Yes. We're going to eat hamburgers on the grass.\nNarae: Enjoy your Sunday!\nSuho: Thanks. See you tomorrow.\n(이 대화는 새로 쓴 글이에요.)"
+  },
+  {
    "id": "u5-S01-a",
    "slot": "S01",
    "type": "essay",

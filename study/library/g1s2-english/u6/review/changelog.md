@@ -75,3 +75,8 @@
 - Q11-a: detail의 쪽 인용 정정(‘What would you like to have?’ p.106, ‘I’d like to try a Korean hat’ p.102, ‘How about a sombrero?’ p.103, ‘I’ll take it’ p.119), '가져갈게요'→'그걸로 할게요', 오답 해설의 '권유할 수 없어요'를 화자·흐름 근거로 교체, 지문 'It’s Italian food.'로 수정(새로 쓴 글).
 - Q15-a·b refs: '대명사 it'의 일반 설명을 p.111 근거에서 분리(예문만 p.111, 일반 설명은 교과서 밖).
 - 확산 점검(영작·단어 배열): 부사구를 문두에 둔 다른 답이 성립하는 서술형을 찾아 허용 답안과 채점 tip에 추가 — S02-a 'For the people here, I enjoy cooking.', S02-b 'With my friends, I enjoy listening to music.', S03-a 'Every day, Betty practices playing the guitar.', S03-b 'At night, Mina likes dancing.' (칸 수 그대로). 'I enjoy cooking here for the people.'은 here가 cooking을 꾸며 뜻이 달라져 인정하지 않음. 단어 배열·n번째 단어 문항은 이 단원에 없음. 글에서 찾는 S04는 지문 모든 낱말 대입 확인 완료(최종 확인 라운드).
+
+## 보충 발간 2026-12-12 (사용자 결정: 문제 수 보충·난이도 상향)
+- 새 슬롯 Q17, Q18, Q19, Q20, S05(상 3·중 2) × 변형 2 = 새 문항 10개 추가. 기존 문항·슬롯·notes·슬라이드는 그대로.
+- 예외 허락: 상 비율·상 배점 문항 수가 과목 md 0번 기출 배분보다 높음(사용자 결정 2026-12-12).
+- 검수: 새 문항만 내용(Opus)·해설·종합(Sonnet) 4라운드, 요약은 review/round-supp*.md.
