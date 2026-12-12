@@ -2066,6 +2066,475 @@
    }
   },
   {
+   "id": "u2-Q17-a",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "계절풍·벼농사·유목과 자연환경",
+   "source": "교과서 p.26~30",
+   "question": "표는 가상의 두 지역 (가), (나)를 조사한 자료이다. 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉢",
+    "㉠, ㉡",
+    "㉡, ㉣",
+    "㉢, ㉣",
+    "㉠, ㉣"
+   ],
+   "answer": 2,
+   "explanation": "㉠, ㉡이 옳다. (가)는 여름에 바다에서 육지로 부는 바람의 영향으로 비가 많이 내리고(㉠), (나)는 건조해서 농사가 어려워 유목을 한다(㉡).",
+   "choiceExplanations": [
+    "㉢은 옳지 않은 설명이에요. (나)는 연 강수량이 약 120mm이고 바람 방향도 거의 바뀌지 않아요. 풀이 잘 자랄 만큼 비가 와서가 아니라 농사가 어려워 유목을 하는 거예요. ㉡도 옳은 설명인데 빠졌어요. (나)는 연 강수량이 약 120mm로 매우 건조해요. 건조한 지역은 농사를 짓기 어려워 가축을 몰고 이동하는 유목 생활을 많이 해요. '㉠, ㉢' 중 옳은 설명은 1개뿐이에요.",
+    "정답. ㉠, ㉡이 옳다. (가)는 여름에 바다에서 육지로 부는 바람의 영향으로 비가 많이 내리고(㉠), (나)는 건조해서 농사가 어려워 유목을 한다(㉡).",
+    "㉣은 옳지 않은 설명이에요. (나)는 계절이 바뀌어도 바람 방향이 거의 같아서 계절풍의 영향을 받는 지역이 아니에요. 두 지역이 모두 계절풍 지역이라는 설명은 틀려요. ㉠도 옳은 설명인데 빠졌어요. (가)는 7월에 바다에서 육지로 바람이 부는 계절풍의 영향을 받는 지역이에요. 계절풍의 영향을 받는 지역은 여름에 덥고 비가 많이 내려요. '㉡, ㉣' 중 옳은 설명은 1개뿐이에요.",
+    "㉢, ㉣은 옳지 않은 설명이에요. (나)는 연 강수량이 약 120mm이고 바람 방향도 거의 바뀌지 않아요. 풀이 잘 자랄 만큼 비가 와서가 아니라 농사가 어려워 유목을 하는 거예요. (나)는 계절이 바뀌어도 바람 방향이 거의 같아서 계절풍의 영향을 받는 지역이 아니에요. 두 지역이 모두 계절풍 지역이라는 설명은 틀려요. ㉠, ㉡도 옳은 설명인데 빠졌어요. (가)는 7월에 바다에서 육지로 바람이 부는 계절풍의 영향을 받는 지역이에요. 계절풍의 영향을 받는 지역은 여름에 덥고 비가 많이 내려요. (나)는 연 강수량이 약 120mm로 매우 건조해요. 건조한 지역은 농사를 짓기 어려워 가축을 몰고 이동하는 유목 생활을 많이 해요. '㉢, ㉣'에는 옳은 설명이 하나도 들어 있지 않아요.",
+    "㉣은 옳지 않은 설명이에요. (나)는 계절이 바뀌어도 바람 방향이 거의 같아서 계절풍의 영향을 받는 지역이 아니에요. 두 지역이 모두 계절풍 지역이라는 설명은 틀려요. ㉡도 옳은 설명인데 빠졌어요. (나)는 연 강수량이 약 120mm로 매우 건조해요. 건조한 지역은 농사를 짓기 어려워 가축을 몰고 이동하는 유목 생활을 많이 해요. '㉠, ㉣' 중 옳은 설명은 1개뿐이에요."
+   ],
+   "detail": "표에서 (가)는 7월에는 바다에서 육지로, 1월에는 육지에서 바다로 바람 방향이 바뀌므로 계절풍의 영향을 받는 지역이에요. 계절풍의 영향을 받는 지역은 여름에 덥고 비가 많이 내리므로 7월 강수량이 많은 까닭을 설명할 수 있어요(교과서 p.30). (나)는 연 강수량이 약 120mm로 건조해서 농사를 짓기 어렵고, 그래서 가축을 몰고 이동하는 유목 생활이 나타나요(교과서 p.26). 따라서 ㉠, ㉡이 옳고, 유목의 까닭을 많은 비로 설명한 ㉢과 두 지역을 모두 계절풍 지역으로 본 ㉣은 표와 맞지 않아요.",
+   "tip": "바람 방향이 바뀌면 계절풍 → 여름 비, 건조하면 농사 곤란 → 유목.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "계절풍과 유목",
+     "text": "계절풍은 계절에 따라 바람의 방향이 달라지는 바람이에요. 여름에는 바다에서 육지 쪽으로, 겨울에는 육지에서 바다 쪽으로 불고, 계절풍의 영향을 받는 지역은 여름에 덥고 비가 많이 내려요(교과서 p.30). 건조 기후가 나타나는 중앙아시아와 주변 지역에서는 농사를 짓기 어려워 전통적으로 유목 생활을 많이 했어요(교과서 p.26)."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "자료",
+   "passage": "〈보기〉\n㉠ (가)는 여름에 바다에서 육지로 부는 바람의 영향으로 비가 많이 내린다.\n㉡ (나)에서 유목 생활이 나타난 것은 건조한 환경에서 농사를 짓기 어렵기 때문이다.\n㉢ (나)에서 유목 생활이 나타난 것은 계절풍의 영향으로 여름에 비가 많이 내려 풀이 잘 자라기 때문이다.\n㉣ (가)와 (나)는 모두 계절풍의 영향을 받아 여름에 덥고 비가 많이 내리는 지역이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 433 158' width='433' height='158' font-family='sans-serif'><rect width='433' height='158' fill='#fff'/><rect x='1' y='1' width='90' height='25' fill='#dfe8f1' stroke='#555'/><text x='46.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='91' y='1' width='170' height='25' fill='#dfe8f1' stroke='#555'/><text x='176.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(가) 지역</text><rect x='261' y='1' width='170' height='25' fill='#dfe8f1' stroke='#555'/><text x='346.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(나) 지역</text><rect x='1' y='26' width='90' height='40' fill='#f6f6f6' stroke='#555'/><text x='46.0' y='50.2' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>바람의 방향</text><rect x='91' y='26' width='170' height='40' fill='#fff' stroke='#555'/><text x='176.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>7월에는 바다에서 육지로</text><text x='176.0' y='57.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>1월에는 육지에서 바다로</text><rect x='261' y='26' width='170' height='40' fill='#fff' stroke='#555'/><text x='346.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>계절이 바뀌어도</text><text x='346.0' y='57.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>방향이 거의 같음</text><rect x='1' y='66' width='90' height='25' fill='#f6f6f6' stroke='#555'/><text x='46.0' y='82.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>7월 강수량</text><rect x='91' y='66' width='170' height='25' fill='#fff' stroke='#555'/><text x='176.0' y='82.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>약 400mm</text><rect x='261' y='66' width='170' height='25' fill='#fff' stroke='#555'/><text x='346.0' y='82.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>약 10mm</text><rect x='1' y='91' width='90' height='25' fill='#f6f6f6' stroke='#555'/><text x='46.0' y='107.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>연 강수량</text><rect x='91' y='91' width='170' height='25' fill='#fff' stroke='#555'/><text x='176.0' y='107.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>약 2,000mm</text><rect x='261' y='91' width='170' height='25' fill='#fff' stroke='#555'/><text x='346.0' y='107.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>약 120mm</text><rect x='1' y='116' width='90' height='40' fill='#f6f6f6' stroke='#555'/><text x='46.0' y='140.2' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>주민의 생활</text><rect x='91' y='116' width='170' height='40' fill='#fff' stroke='#555'/><text x='176.0' y='132.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>논에서 벼농사를</text><text x='176.0' y='147.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>짓는 농가가 많음</text><rect x='261' y='116' width='170' height='40' fill='#fff' stroke='#555'/><text x='346.0' y='132.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>가축을 몰고 풀을 찾아</text><text x='346.0' y='147.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>이동하며 생활함</text></svg>",
+    "caption": "가상의 두 지역 (가), (나)의 비교표(가상의 자료)"
+   }
+  },
+  {
+   "id": "u2-Q17-b",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "계절풍·벼농사·유목과 자연환경",
+   "source": "교과서 p.26~30",
+   "question": "표는 가상의 두 지역 (다), (라)를 조사한 자료이다. 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡, ㉣",
+    "㉡, ㉢, ㉣",
+    "㉠, ㉢",
+    "㉠, ㉡, ㉢",
+    "㉠, ㉢, ㉣"
+   ],
+   "answer": 4,
+   "explanation": "㉠, ㉡, ㉢이 옳다. (다)는 고온 다습해 벼농사가 일 년에 세 번까지 가능하고(㉠), 겨울에는 계절풍이 육지에서 바다로 불며(㉡), (라)는 건조 기후라 유목이 많았다(㉢).",
+   "choiceExplanations": [
+    "㉣은 옳지 않은 설명이에요. (라)는 계절풍의 영향이 거의 없고 비가 거의 내리지 않아 농사가 어려워요. 계절풍은 오히려 여름에 비를 많이 내리게 하는 바람이에요. ㉢도 옳은 설명인데 빠졌어요. (라)처럼 일 년 내내 비가 거의 내리지 않는 건조 기후 지역은 농사를 짓기 어려워 전통적으로 유목 생활을 많이 했어요. '㉠, ㉡, ㉣' 중 옳은 설명은 2개뿐이에요.",
+    "㉣은 옳지 않은 설명이에요. (라)는 계절풍의 영향이 거의 없고 비가 거의 내리지 않아 농사가 어려워요. 계절풍은 오히려 여름에 비를 많이 내리게 하는 바람이에요. ㉠도 옳은 설명인데 빠졌어요. (다)는 연중 기온이 높고 강수량이 풍부해서 벼농사를 일 년에 세 번까지 지을 수 있어요. 고온 다습한 환경이 벼농사에 유리하기 때문이에요. '㉡, ㉢, ㉣' 중 옳은 설명은 2개뿐이에요.",
+    "㉡도 옳은 설명인데 빠졌어요. 계절풍은 여름에 바다에서 육지로 불고, 겨울에는 방향이 바뀌어 육지에서 바다 쪽으로 불어요. 표에서 여름에 바다에서 육지로 분다고 했으므로 겨울에는 반대가 돼요. '㉠, ㉢' 중 옳은 설명은 2개뿐이에요.",
+    "정답. ㉠, ㉡, ㉢이 옳다. (다)는 고온 다습해 벼농사가 일 년에 세 번까지 가능하고(㉠), 겨울에는 계절풍이 육지에서 바다로 불며(㉡), (라)는 건조 기후라 유목이 많았다(㉢).",
+    "㉣은 옳지 않은 설명이에요. (라)는 계절풍의 영향이 거의 없고 비가 거의 내리지 않아 농사가 어려워요. 계절풍은 오히려 여름에 비를 많이 내리게 하는 바람이에요. ㉡도 옳은 설명인데 빠졌어요. 계절풍은 여름에 바다에서 육지로 불고, 겨울에는 방향이 바뀌어 육지에서 바다 쪽으로 불어요. 표에서 여름에 바다에서 육지로 분다고 했으므로 겨울에는 반대가 돼요. '㉠, ㉢, ㉣' 중 옳은 설명은 2개뿐이에요."
+   ],
+   "detail": "표에서 (다)는 연중 기온이 높고 강수량이 풍부하며 벼농사를 일 년에 세 번까지 지을 수 있다고 했어요. 기온이 높고 강수량이 풍부하면 벼농사가 발달한다는 내용과 이어져요(교과서 p.27). 또 (다)는 여름에 바다에서 육지로 바람이 부는 계절풍 지역이므로 겨울에는 방향이 바뀌어 육지에서 바다로 불어요(교과서 p.30). (라)는 일 년 내내 비가 거의 내리지 않아 농사가 어렵고 전통적으로 유목 생활이 발달했어요(교과서 p.26). 그래서 ㉠, ㉡, ㉢이 옳고, 건조의 까닭을 계절풍으로 돌린 ㉣만 틀려요.",
+   "tip": "벼농사는 고온 다습, 유목은 건조, 계절풍은 여름 비.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "벼농사와 건조 지역의 생활",
+     "text": "동남아시아는 기온이 높고 강수량이 풍부해 벼농사가 발달했고, 특히 베트남과 타이는 일 년에 벼농사를 세 번까지 지을 수 있어요(교과서 p.27). 계절풍은 여름에 바다에서 육지로, 겨울에 육지에서 바다로 불어요(교과서 p.30). 건조 기후가 나타나는 지역은 농사를 짓기 어려워 전통적으로 유목 생활을 많이 했어요(교과서 p.26)."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "자료",
+   "passage": "〈보기〉\n㉠ (다)에서 벼농사를 일 년에 세 번까지 지을 수 있는 것은 기온이 높고 강수량이 풍부하기 때문이다.\n㉡ (다)에서는 겨울이 되면 계절풍이 육지에서 바다 쪽으로 분다.\n㉢ (라)처럼 건조 기후가 나타나는 지역에서는 전통적으로 농사보다 유목 생활을 많이 하였다.\n㉣ (라)에서 농사를 짓기 어려운 것은 계절풍이 불어 여름에 비가 많이 내리기 때문이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 433 188' width='433' height='188' font-family='sans-serif'><rect width='433' height='188' fill='#fff'/><rect x='1' y='1' width='90' height='25' fill='#dfe8f1' stroke='#555'/><text x='46.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='91' y='1' width='170' height='25' fill='#dfe8f1' stroke='#555'/><text x='176.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(다) 지역</text><rect x='261' y='1' width='170' height='25' fill='#dfe8f1' stroke='#555'/><text x='346.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(라) 지역</text><rect x='1' y='26' width='90' height='40' fill='#f6f6f6' stroke='#555'/><text x='46.0' y='50.2' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>기후의 특징</text><rect x='91' y='26' width='170' height='40' fill='#fff' stroke='#555'/><text x='176.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>연중 기온이 높고</text><text x='176.0' y='57.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>강수량이 풍부함</text><rect x='261' y='26' width='170' height='40' fill='#fff' stroke='#555'/><text x='346.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>일 년 내내 비가</text><text x='346.0' y='57.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>거의 내리지 않음</text><rect x='1' y='66' width='90' height='40' fill='#f6f6f6' stroke='#555'/><text x='46.0' y='90.2' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>바람</text><rect x='91' y='66' width='170' height='40' fill='#fff' stroke='#555'/><text x='176.0' y='82.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>계절풍의 영향을 받음</text><text x='176.0' y='97.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>(여름: 바다에서 육지로)</text><rect x='261' y='66' width='170' height='40' fill='#fff' stroke='#555'/><text x='346.0' y='82.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>계절풍의 영향이</text><text x='346.0' y='97.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>거의 없음</text><rect x='1' y='106' width='90' height='40' fill='#f6f6f6' stroke='#555'/><text x='46.0' y='130.2' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>벼농사</text><rect x='91' y='106' width='170' height='40' fill='#fff' stroke='#555'/><text x='176.0' y='122.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>일 년에 세 번까지</text><text x='176.0' y='137.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>수확할 수 있음</text><rect x='261' y='106' width='170' height='40' fill='#fff' stroke='#555'/><text x='346.0' y='130.2' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>거의 짓지 못함</text><rect x='1' y='146' width='90' height='40' fill='#f6f6f6' stroke='#555'/><text x='46.0' y='170.2' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>전통 생활</text><rect x='91' y='146' width='170' height='40' fill='#fff' stroke='#555'/><text x='176.0' y='170.2' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>논농사 중심</text><rect x='261' y='146' width='170' height='40' fill='#fff' stroke='#555'/><text x='346.0' y='162.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>가축을 몰고</text><text x='346.0' y='177.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>이동하며 생활함</text></svg>",
+    "caption": "가상의 두 지역 (다), (라)의 비교표(가상의 자료)"
+   }
+  },
+  {
+   "id": "u2-Q18-a",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "성비의 정의와 정상 출생 성비 해석",
+   "source": "교과서 p.40",
+   "question": "표는 가상의 세 나라 (가)~(다)의 신생아 성비(여아 100명당 남아의 수)를 나타낸 것이다. 자료에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "(나)는 1990년과 2020년 모두 성비가 정상 범위를 벗어난 나라이다.",
+    "1990년에 성비가 정상 범위 안이었던 나라는 (나)뿐이고 나머지는 벗어났다.",
+    "(다)는 1990년보다 2020년에 성비 불균형이 줄어들어 정상 범위에 가까워졌다.",
+    "성비 수치가 높을수록 여성 인구가 남성 인구보다 더 많다는 뜻이다.",
+    "(가)는 2020년에 성비가 정상 범위 안으로 들어왔고 (다)는 벗어났다."
+   ],
+   "answer": 5,
+   "explanation": "(가)는 2020년 성비가 106명으로 정상 범위(103~107명)에 들어왔고, (다)는 113명으로 범위를 벗어났다.",
+   "choiceExplanations": [
+    "(나)의 성비는 1990년 105명, 2020년 106명으로 두 해 모두 정상 범위(103~107명) 안이에요. 벗어났다는 설명은 틀려요.",
+    "1990년에 (나)는 105명, (다)는 104명으로 둘 다 정상 범위 안이에요. (나)뿐이라는 설명은 틀려요.",
+    "(다)는 1990년 104명에서 2020년 113명으로 오히려 정상 범위를 벗어났어요. 불균형이 줄어든 것이 아니라 새로 나타난 거예요.",
+    "성비는 여성 100명당 남성의 수이므로 수치가 높을수록 남성이 더 많다는 뜻이에요. 여성이 더 많다는 설명은 반대예요.",
+    "정답. (가)는 2020년 성비가 106명으로 정상 범위(103~107명)에 들어왔고, (다)는 113명으로 범위를 벗어났다."
+   ],
+   "detail": "먼저 정상 출생 성비가 103~107명이라는 기준을 두고 표의 값을 하나씩 비교해요. (가)는 1990년 114명으로 범위를 벗어났지만 2020년에는 106명으로 범위 안이에요. (나)는 105명과 106명으로 두 해 모두 범위 안이고, (다)는 1990년 104명에서 2020년 113명으로 범위를 벗어났어요(교과서 p.40). 그래서 (가)는 불균형이 사라지고 (다)는 새로 나타났다는 설명만 옳아요. 성비가 여성 100명당 남성의 수라는 뜻을 거꾸로 읽지 않는 것도 중요해요.",
+   "tip": "범위 103~107 안이면 정상, 밖이면 불균형.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "성비",
+     "text": "성비는 여성 100명당 남성의 수를 뜻하고, 정상적인 출생 성비는 103~107명이에요(교과서 p.40 용어 설명). 출생 성비가 이 범위를 벗어나면 성비 불균형이 나타난다고 해요."
+    }
+   ],
+   "passageTitle": "자료",
+   "passage": "〈가상의 자료〉\n성비는 여성 100명당 남성의 수이고, 정상적인 출생 성비는 103~107명이다. 아래 표의 값은 가상의 수치이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 373 103' width='373' height='103' font-family='sans-serif'><rect width='373' height='103' fill='#fff'/><rect x='1' y='1' width='110' height='25' fill='#dfe8f1' stroke='#555'/><text x='56.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='111' y='1' width='130' height='25' fill='#dfe8f1' stroke='#555'/><text x='176.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>1990년</text><rect x='241' y='1' width='130' height='25' fill='#dfe8f1' stroke='#555'/><text x='306.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>2020년</text><rect x='1' y='26' width='110' height='25' fill='#f6f6f6' stroke='#555'/><text x='56.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(가)</text><rect x='111' y='26' width='130' height='25' fill='#fff' stroke='#555'/><text x='176.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>114명</text><rect x='241' y='26' width='130' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>106명</text><rect x='1' y='51' width='110' height='25' fill='#f6f6f6' stroke='#555'/><text x='56.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(나)</text><rect x='111' y='51' width='130' height='25' fill='#fff' stroke='#555'/><text x='176.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>105명</text><rect x='241' y='51' width='130' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>106명</text><rect x='1' y='76' width='110' height='25' fill='#f6f6f6' stroke='#555'/><text x='56.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(다)</text><rect x='111' y='76' width='130' height='25' fill='#fff' stroke='#555'/><text x='176.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>104명</text><rect x='241' y='76' width='130' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>113명</text></svg>",
+    "caption": "가상의 세 나라의 신생아 성비(여아 100명당 남아의 수, 가상의 자료)"
+   }
+  },
+  {
+   "id": "u2-Q18-b",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "성비의 정의와 정상 출생 성비 해석",
+   "source": "교과서 p.40",
+   "question": "표는 가상의 세 지역 (가)~(다)에서 1년 동안 태어난 아기 수이다. 성비가 정상 범위를 벗어난 지역만을 있는 대로 고른 것은?",
+   "choices": [
+    "(가), (다)",
+    "(가)",
+    "(다)",
+    "(나), (다)",
+    "(가), (나), (다)"
+   ],
+   "answer": 1,
+   "explanation": "(가)의 성비는 108명, (다)의 성비는 약 112명으로 정상 범위(103~107명)를 벗어났다.",
+   "choiceExplanations": [
+    "정답. (가)의 성비는 108명, (다)의 성비는 약 112명으로 정상 범위(103~107명)를 벗어났다.",
+    "(가)는 21,600÷20,000×100=108명으로 범위를 벗어나지만, (다)도 10,000÷8,900×100=약 112명으로 범위를 벗어나요. (다)가 빠졌어요.",
+    "(다)는 약 112명으로 범위를 벗어나지만, (가)도 108명으로 범위를 벗어나요. (가)가 빠졌어요.",
+    "(나)는 13,650÷13,000×100=105명으로 정상 범위 안이에요. 범위를 벗어난 (가)가 빠지고 (나)가 들어갔어요.",
+    "(나)는 105명으로 정상 범위 안이에요. 세 곳 모두 벗어난 것은 아니에요."
+   ],
+   "detail": "성비는 여성 100명당 남성의 수이므로 남아 수를 여아 수로 나눈 뒤 100을 곱해 구해요. (가)는 21,600÷20,000×100=108명, (나)는 13,650÷13,000×100=105명, (다)는 10,000÷8,900×100=약 112명이에요. 정상적인 출생 성비는 103~107명이므로(교과서 p.40) 108명인 (가)와 약 112명인 (다)가 범위를 벗어나고 (나)만 범위 안이에요. 남아 수가 가장 많은 곳이 불균형이 가장 큰 곳은 아니라는 점에도 주의해요.",
+   "tip": "성비 = 남아 수 ÷ 여아 수 × 100, 103~107이 정상.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "성비",
+     "text": "성비는 여성 100명당 남성의 수를 뜻하고, 정상적인 출생 성비는 103~107명이에요(교과서 p.40 용어 설명). 출생 성비가 이 범위를 벗어나면 성비 불균형이 나타난다고 해요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "자료",
+   "passage": "〈가상의 자료〉\n성비는 여성 100명당 남성의 수이고, 정상적인 출생 성비는 103~107명이다. 아래 표의 값은 가상의 수치이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 373 103' width='373' height='103' font-family='sans-serif'><rect width='373' height='103' fill='#fff'/><rect x='1' y='1' width='110' height='25' fill='#dfe8f1' stroke='#555'/><text x='56.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='111' y='1' width='130' height='25' fill='#dfe8f1' stroke='#555'/><text x='176.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>남아 수(명)</text><rect x='241' y='1' width='130' height='25' fill='#dfe8f1' stroke='#555'/><text x='306.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>여아 수(명)</text><rect x='1' y='26' width='110' height='25' fill='#f6f6f6' stroke='#555'/><text x='56.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(가)</text><rect x='111' y='26' width='130' height='25' fill='#fff' stroke='#555'/><text x='176.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>21,600</text><rect x='241' y='26' width='130' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>20,000</text><rect x='1' y='51' width='110' height='25' fill='#f6f6f6' stroke='#555'/><text x='56.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(나)</text><rect x='111' y='51' width='130' height='25' fill='#fff' stroke='#555'/><text x='176.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>13,650</text><rect x='241' y='51' width='130' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>13,000</text><rect x='1' y='76' width='110' height='25' fill='#f6f6f6' stroke='#555'/><text x='56.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>(다)</text><rect x='111' y='76' width='130' height='25' fill='#fff' stroke='#555'/><text x='176.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>10,000</text><rect x='241' y='76' width='130' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>8,900</text></svg>",
+    "caption": "가상의 세 지역에서 1년 동안 태어난 아기 수(가상의 자료)"
+   }
+  },
+  {
+   "id": "u2-Q19-a",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "저출산·고령화 자료 해석과 대책",
+   "source": "교과서 p.40",
+   "question": "표는 가상의 B국의 인구 구성과 기대 수명 변화이다. 자료를 분석하고 대책을 제시한 것으로 옳은 것은?",
+   "choices": [
+    "15~64세 비율이 높아지고 결혼·출산 가치관이 바뀌어 출산율이 낮아졌으므로 노인 돌봄 서비스 확대가 필요하다.",
+    "15세 미만 비율이 절반 아래로 줄고 기대 수명이 줄어 고령화가 나타났으므로 사회 보장 제도 마련이 필요하다.",
+    "65세 이상 비율이 약 3.9배가 되고 기대 수명이 늘어 고령화되었으므로 출산·육아 지원과 노인 복지가 필요하다.",
+    "15~64세 비율이 4%p 줄고 출산율이 낮아져 고령화가 나타났으므로 산아 제한 정책과 노인 복지가 필요하다.",
+    "65세 이상 비율이 5배 넘게 늘고 출산율이 낮아져 고령화가 나타났으므로 출산과 육아 지원 강화가 필요하다."
+   ],
+   "answer": 3,
+   "explanation": "65세 이상 비율이 7%에서 27%로 약 3.9배가 되고 기대 수명이 늘어 고령화되었으므로 출산·육아 지원과 노인 복지가 필요하다.",
+   "choiceExplanations": [
+    "15~64세 인구 비율은 1990년 65%에서 2020년 61%로 낮아졌어요. 높아졌다고 읽은 부분이 틀리고, 가치관 변화와 노인 돌봄 서비스 확대는 교과서와 맞아요.",
+    "기대 수명은 68세에서 83세로 늘었어요. 줄었다고 읽은 부분이 틀려요. 15세 미만 비율이 28%에서 12%로 절반 아래가 된 것과 사회 보장 제도 마련은 맞아요.",
+    "정답. 65세 이상 비율이 7%에서 27%로 약 3.9배가 되고 기대 수명이 늘어 고령화되었으므로 출산·육아 지원과 노인 복지가 필요하다.",
+    "15~64세 비율이 4%p 줄었다는 읽기는 맞지만 대책이 어긋나요. 출산율이 낮아진 나라에는 산아 제한이 아니라 출산과 육아에 대한 지원 강화가 알맞아요(교과서 p.40).",
+    "65세 이상 비율은 7%에서 27%로 약 3.9배가 되었어요. 5배가 넘는다는 계산이 틀리고, 출산율 하락과 출산·육아 지원 강화는 맞아요."
+   ],
+   "detail": "표에서 기대 수명은 68세에서 83세로 늘었고, 15세 미만 비율은 28%에서 12%로 줄었으며, 65세 이상 비율은 7%에서 27%로 높아졌어요. 생활 수준과 의료 기술 발달로 기대 수명이 늘고 출산율이 낮아지면 노년층 비율이 증가하는 저출산·고령화가 나타나요(교과서 p.40). 이런 나라는 출산과 육아에 대한 지원을 강화하고 노인 복지와 같은 사회 보장 제도를 마련해요. 15~64세 비율이 오히려 낮아졌다는 점, 65세 이상 비율이 5배에 못 미친다는 점을 계산으로 확인하면 나머지 설명이 틀린 까닭도 분명해져요.",
+   "tip": "기대 수명↑ + 출산율↓ → 노년층↑, 대책은 출산·육아 지원과 노인 복지.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "저출산·고령화와 대책",
+     "head": [
+      "구분",
+      "내용"
+     ],
+     "rows": [
+      [
+       "기대 수명",
+       "한 사람이 태어났을 때 앞으로 살아갈 것으로 기대되는 평균 생존 연수(p.40)"
+      ],
+      [
+       "생산 가능 인구",
+       "경제활동에 참여할 수 있는 15세부터 64세까지의 인구(p.40)"
+      ],
+      [
+       "원인(p.40)",
+       "결혼과 출산에 대한 가치관 변화로 출산율이 낮아지고, 생활 수준과 의료 기술 발달로 기대 수명이 늘어 노년층 비율이 증가"
+      ],
+      [
+       "대책(p.40)",
+       "출산과 육아에 대한 지원 강화, 노인 복지와 같은 사회 보장 제도"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "자료",
+   "passage": "〈가상의 자료〉\n아래 표는 가상의 B국의 연령별 인구 비율(전체 인구에 대한 %)과 기대 수명이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 363 128' width='363' height='128' font-family='sans-serif'><rect width='363' height='128' fill='#fff'/><rect x='1' y='1' width='140' height='25' fill='#dfe8f1' stroke='#555'/><text x='71.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='141' y='1' width='110' height='25' fill='#dfe8f1' stroke='#555'/><text x='196.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>1990년</text><rect x='251' y='1' width='110' height='25' fill='#dfe8f1' stroke='#555'/><text x='306.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>2020년</text><rect x='1' y='26' width='140' height='25' fill='#f6f6f6' stroke='#555'/><text x='71.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>15세 미만 비율</text><rect x='141' y='26' width='110' height='25' fill='#fff' stroke='#555'/><text x='196.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>28%</text><rect x='251' y='26' width='110' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>12%</text><rect x='1' y='51' width='140' height='25' fill='#f6f6f6' stroke='#555'/><text x='71.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>15~64세 비율</text><rect x='141' y='51' width='110' height='25' fill='#fff' stroke='#555'/><text x='196.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>65%</text><rect x='251' y='51' width='110' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>61%</text><rect x='1' y='76' width='140' height='25' fill='#f6f6f6' stroke='#555'/><text x='71.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>65세 이상 비율</text><rect x='141' y='76' width='110' height='25' fill='#fff' stroke='#555'/><text x='196.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>7%</text><rect x='251' y='76' width='110' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>27%</text><rect x='1' y='101' width='140' height='25' fill='#f6f6f6' stroke='#555'/><text x='71.0' y='117.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>기대 수명</text><rect x='141' y='101' width='110' height='25' fill='#fff' stroke='#555'/><text x='196.0' y='117.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>68세</text><rect x='251' y='101' width='110' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='117.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>83세</text></svg>",
+    "caption": "가상의 B국 인구 구성과 기대 수명의 변화(가상의 자료)"
+   }
+  },
+  {
+   "id": "u2-Q19-b",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "저출산·고령화 자료 해석과 대책",
+   "source": "교과서 p.40",
+   "question": "표는 가상의 C국의 인구 구성과 기대 수명 변화이다. 자료를 분석하고 대책을 제시한 것으로 옳은 것은?",
+   "choices": [
+    "15~64세 인구 비율이 5%p 넘게 줄어 경제활동에 참여할 사람이 줄어들었으므로 출산·육아 지원 강화가 필요하다.",
+    "기대 수명이 늘었어도 65세 이상 인구 비율은 1995년보다 오히려 낮아졌으므로 고령자 임대 주택 확대는 서두를 일이 아니다.",
+    "0~14세 인구 비율이 처음의 3분의 1 이하로 줄었으므로 출산과 육아를 돕는 지원은 우선순위가 낮다.",
+    "65세 이상 인구 비율이 1995년의 3배가 넘게 늘어 일본과 같은 초고령 사회에 들어섰으므로 노인 돌봄 서비스가 필요하다.",
+    "65세 이상 비율이 20%를 넘는 초고령 사회이므로 고령자 임대 주택·돌봄 서비스가 필요하다."
+   ],
+   "answer": 5,
+   "explanation": "C국은 65세 이상 인구 비율이 23%로 20%를 넘어 일본처럼 초고령 사회에 해당하므로 고령자 임대 주택과 노인 돌봄 서비스가 필요하다.",
+   "choiceExplanations": [
+    "15~64세 인구 비율은 68%에서 66%로 2%p 줄었을 뿐이에요. 5%p 넘게 줄었다는 계산이 틀려요.",
+    "기대 수명이 늘면 노년층 비율은 높아져요. 표에서도 65세 이상 비율이 8%에서 23%로 높아졌어요.",
+    "0~14세 비율은 24%에서 11%로 줄었지만 처음의 3분의 1(8%)보다는 커요. 비율이 줄었으므로 오히려 출산과 육아 지원이 필요해요.",
+    "65세 이상 비율은 8%에서 23%로 약 2.9배가 되었어요. 3배가 넘지 않아요.",
+    "정답. C국은 65세 이상 인구 비율이 23%로 20%를 넘어 일본처럼 초고령 사회에 해당하므로 고령자 임대 주택과 노인 돌봄 서비스가 필요하다."
+   ],
+   "detail": "표에서 C국의 65세 이상 인구 비율은 8%에서 23%로 높아졌고 기대 수명도 71세에서 84세로 늘었어요. 일본은 노인 인구 비율이 20%가 넘는 초고령 사회로 진입하여 고령자를 위한 임대 주택과 노인 돌봄 서비스를 운영하는데(교과서 p.40), C국도 20%를 넘었으므로 같은 대책이 필요해요. 15~64세 비율은 2%p만 줄었고, 65세 이상 비율은 약 2.9배로 3배에 못 미치며, 0~14세 비율(24%에서 11%)은 3분의 1보다 크게 남아 있다는 계산도 나머지 설명을 가르는 근거예요.",
+   "tip": "노인 비율 20% 넘으면 초고령 → 임대 주택·돌봄 서비스.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "저출산·고령화와 대책",
+     "head": [
+      "구분",
+      "내용"
+     ],
+     "rows": [
+      [
+       "기대 수명",
+       "한 사람이 태어났을 때 앞으로 살아갈 것으로 기대되는 평균 생존 연수(p.40)"
+      ],
+      [
+       "생산 가능 인구",
+       "경제활동에 참여할 수 있는 15세부터 64세까지의 인구(p.40)"
+      ],
+      [
+       "원인(p.40)",
+       "결혼과 출산에 대한 가치관 변화로 출산율이 낮아지고, 생활 수준과 의료 기술 발달로 기대 수명이 늘어 노년층 비율이 증가"
+      ],
+      [
+       "대책(p.40)",
+       "출산과 육아에 대한 지원 강화, 노인 복지와 같은 사회 보장 제도"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "자료",
+   "passage": "〈가상의 자료〉\n아래 표는 가상의 C국의 연령별 인구 비율(전체 인구에 대한 %)과 기대 수명이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 363 128' width='363' height='128' font-family='sans-serif'><rect width='363' height='128' fill='#fff'/><rect x='1' y='1' width='140' height='25' fill='#dfe8f1' stroke='#555'/><text x='71.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='141' y='1' width='110' height='25' fill='#dfe8f1' stroke='#555'/><text x='196.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>1995년</text><rect x='251' y='1' width='110' height='25' fill='#dfe8f1' stroke='#555'/><text x='306.0' y='17.700000000000003' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>2020년</text><rect x='1' y='26' width='140' height='25' fill='#f6f6f6' stroke='#555'/><text x='71.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>0~14세 비율</text><rect x='141' y='26' width='110' height='25' fill='#fff' stroke='#555'/><text x='196.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>24%</text><rect x='251' y='26' width='110' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='42.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>11%</text><rect x='1' y='51' width='140' height='25' fill='#f6f6f6' stroke='#555'/><text x='71.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>15~64세 비율</text><rect x='141' y='51' width='110' height='25' fill='#fff' stroke='#555'/><text x='196.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>68%</text><rect x='251' y='51' width='110' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='67.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>66%</text><rect x='1' y='76' width='140' height='25' fill='#f6f6f6' stroke='#555'/><text x='71.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>65세 이상 비율</text><rect x='141' y='76' width='110' height='25' fill='#fff' stroke='#555'/><text x='196.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>8%</text><rect x='251' y='76' width='110' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='92.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>23%</text><rect x='1' y='101' width='140' height='25' fill='#f6f6f6' stroke='#555'/><text x='71.0' y='117.7' font-size='11' text-anchor='middle' fill='#222' font-weight='bold'>기대 수명</text><rect x='141' y='101' width='110' height='25' fill='#fff' stroke='#555'/><text x='196.0' y='117.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>71세</text><rect x='251' y='101' width='110' height='25' fill='#fff' stroke='#555'/><text x='306.0' y='117.7' font-size='11' text-anchor='middle' fill='#222' font-weight='normal'>84세</text></svg>",
+    "caption": "가상의 C국 인구 구성과 기대 수명의 변화(가상의 자료)"
+   }
+  },
+  {
+   "id": "u2-Q20-a",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "인구 부양력과 아시아의 인구 밀집",
+   "source": "교과서 p.39",
+   "question": "다음 수업 대화를 읽고, 아시아의 인구 밀집을 인구 부양력으로 옳게 설명한 학생을 고르시오.",
+   "choices": [
+    "지수: 쌀은 인구 부양력이 높은 작물이라서, 쌀을 주로 재배한 지역에 일찍부터 인구가 밀집했어.",
+    "민호: 인구 부양력은 한 지역에 실제로 살고 있는 사람의 수를 뜻해서, 인구가 많은 곳일수록 높아.",
+    "서연: 쌀 대신 가축을 기르는 지역이 같은 땅에서 더 많은 사람을 부양해서 인구가 밀집했어.",
+    "하준: 한 지역의 인구가 늘면 주어진 자원도 함께 늘어서 인구 부양력도 함께 높아져.",
+    "다은: 인구 부양력은 어떤 작물을 재배하든 비슷해서 쌀 재배와 인구 밀집은 크게 관련이 없어."
+   ],
+   "answer": 1,
+   "explanation": "쌀은 인구 부양력이 높은 작물이어서 쌀을 주로 재배한 아시아에서는 오래전부터 인구가 밀집하였다.",
+   "choiceExplanations": [
+    "정답. 쌀은 인구 부양력이 높은 작물이어서 쌀을 주로 재배한 아시아에서는 오래전부터 인구가 밀집하였다.",
+    "인구 부양력은 실제 인구 수가 아니라 주어진 자원으로 인구를 부양할 수 있는 능력이에요. 뜻을 잘못 말했어요.",
+    "교과서는 인구 부양력이 높은 쌀을 주로 재배해 인구가 밀집했다고 설명해요. 쌀을 재배하는 지역과 반대로 말했어요.",
+    "인구 부양력은 주어진 자원을 이용해 부양할 수 있는 능력이에요. 인구가 늘어도 자원이 따라서 늘어나는 것은 아니에요.",
+    "교과서는 쌀이 인구 부양력이 높은 작물이어서 인구가 밀집했다고 말해요. 둘이 크게 관련이 없다는 말은 틀려요."
+   ],
+   "detail": "인구 부양력은 한 국가나 지역에서 주어진 자원을 이용하여 인구를 부양할 수 있는 능력이에요. 교과서는 아시아가 인구 부양력이 높은 쌀을 주로 재배하여 오래전부터 인구가 밀집했다고 설명해요(교과서 p.39). 그래서 쌀 재배 → 높은 인구 부양력 → 인구 밀집으로 연결한 발언이 옳아요. 부양력을 실제 인구 수와 헷갈리거나 자원이 늘지 않아도 함께 커진다고 보면 틀려요.",
+   "tip": "쌀 재배 → 인구 부양력 높음 → 인구 밀집.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "인구 부양력",
+     "text": "인구 부양력은 한 국가나 지역에서 주어진 자원을 이용하여 인구를 부양할 수 있는 능력을 말해요. 아시아는 인구 부양력이 높은 쌀을 주로 재배하여 오래전부터 인구가 밀집하였어요(교과서 p.39)."
+    }
+   ],
+   "passageTitle": "대화",
+   "passage": "〈수업 대화〉\n선생님: 인구 부양력은 한 국가나 지역에서 주어진 자원을 이용하여 인구를 부양할 수 있는 능력을 말해요. 아시아에서 오래전부터 인구가 밀집한 까닭을 인구 부양력과 관련지어 말해 볼까요?"
+  },
+  {
+   "id": "u2-Q20-b",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "인구 부양력과 아시아의 인구 밀집",
+   "source": "교과서 p.39",
+   "question": "다음 사례에서 쌀농사로 먹여 살릴 수 있는 사람의 수가 늘어난 것을 가리키는 말로 알맞은 것은?",
+   "choices": [
+    "산업 구조의 고도화",
+    "인구 이동",
+    "인구 부양력",
+    "저출산·고령화",
+    "가공 무역"
+   ],
+   "answer": 3,
+   "explanation": "주어진 자원으로 인구를 부양할 수 있는 능력이 높아졌으므로 인구 부양력에 해당한다.",
+   "choiceExplanations": [
+    "제조업과 서비스업의 비중이 높아지는 산업의 변화예요. 쌀농사로 부양할 수 있는 인구가 늘어난 사례와 관계가 없어요.",
+    "다른 곳이나 다른 국가로 사람이 옮겨 가는 현상이에요. 사례는 그 지역의 땅이 사람을 먹여 살릴 수 있는 능력을 말해요.",
+    "정답. 주어진 자원으로 인구를 부양할 수 있는 능력이 높아졌으므로 인구 부양력에 해당한다.",
+    "출산율이 낮아지고 노년층 비율이 높아지는 현상이에요. 사례에는 출산이나 노년층 이야기가 없어요.",
+    "원료를 사서 새 제품으로 만들어 다시 파는 무역 방식이에요. 농업으로 먹여 살릴 수 있는 사람 수와는 관계없어요."
+   ],
+   "detail": "사례에서 농민들은 논에서 쌀을 길러 같은 면적의 땅에서 먹여 살릴 수 있는 사람의 수를 늘렸어요. 한 지역에서 주어진 자원을 이용해 인구를 부양할 수 있는 능력을 인구 부양력이라고 해요(교과서 p.39). 교과서는 아시아가 인구 부양력이 높은 쌀을 주로 재배해 인구가 일찍부터 밀집했다고 설명해요. 사람이 모여든다는 말에 끌려 인구 이동으로 고르지 않도록, 사례가 땅이 사람을 먹여 살리는 능력을 말한다는 점에 주목해요.",
+   "tip": "먹여 살릴 수 있는 능력 = 인구 부양력.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "인구 부양력",
+     "text": "인구 부양력은 한 국가나 지역에서 주어진 자원을 이용하여 인구를 부양할 수 있는 능력을 말해요. 아시아는 인구 부양력이 높은 쌀을 주로 재배하여 오래전부터 인구가 밀집하였어요(교과서 p.39)."
+    }
+   ],
+   "passageTitle": "사례",
+   "passage": "〈사례〉\n한 지역의 농민들은 오래전부터 논에서 쌀을 길러 왔다. 쌀농사 덕분에 같은 면적의 땅에서 먹여 살릴 수 있는 사람의 수가 많아졌고, 이 지역에서는 오랜 세월에 걸쳐 인구가 크게 늘어 한곳에 모여 살게 되었다."
+  },
+  {
+   "id": "u2-Q21-a",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "냉대·한대 기후와 위도에 따른 기후 분포",
+   "source": "교과서 p.30",
+   "question": "다음은 아시아의 기후를 공부한 학생들의 발표 내용이다. 옳은 것은?",
+   "choices": [
+    "서아: 러시아의 고위도 지역과 북극해 주변에서는 냉대 기후가 나타나.",
+    "민준: 북쪽의 내륙 지방에서는 일 년 내내 기온이 높아 열대 기후가 나타나.",
+    "하린: 동아시아는 비슷한 위도의 유럽보다 여름이 시원하고 겨울이 따뜻해.",
+    "지호: 북쪽의 내륙 지방으로 갈수록 기온이 낮아져서 냉대 기후가 나타나.",
+    "유진: 아시아는 위도와 상관없이 대부분의 지역에서 한 가지 기후만 나타나."
+   ],
+   "answer": 4,
+   "explanation": "북쪽의 내륙 지방으로 갈수록 기온이 낮아져 냉대 기후가 나타난다.",
+   "choiceExplanations": [
+    "러시아의 고위도 지역과 북극해 주변에서는 냉대 기후가 아니라 한대 기후가 나타나요. 냉대 기후는 북쪽의 내륙 지방에서 나타나요.",
+    "북쪽의 내륙 지방은 갈수록 기온이 낮아지는 곳이에요. 연중 기온이 높은 열대 기후와 반대예요.",
+    "동아시아는 비슷한 위도의 유럽에 비해 여름이 덥고 겨울이 추워서 계절의 변화가 뚜렷해요. 반대로 말했어요.",
+    "정답. 북쪽의 내륙 지방으로 갈수록 기온이 낮아져 냉대 기후가 나타난다.",
+    "아시아는 지형과 위도에 따라 다양한 기후가 나타나요. 한 가지 기후만 나타난다는 말은 틀려요."
+   ],
+   "detail": "아시아는 지형과 위도에 따라 다양한 기후가 나타나요. 북쪽의 내륙 지방으로 갈수록 기온이 낮아져 냉대 기후가 나타나고, 러시아의 고위도 지역과 북극해 주변에서는 한대 기후가 나타나요(교과서 p.30). 그래서 두 기후가 나타나는 곳을 서로 바꾼 발언이나, 동아시아와 유럽의 여름·겨울 기온을 뒤바꾼 발언은 틀려요. 냉대와 한대를 '북쪽 내륙'과 '고위도·북극해'라는 위치와 함께 짝지어 기억해요.",
+   "tip": "북쪽 내륙 = 냉대, 고위도·북극해 = 한대.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "아시아 기후의 분포(일부)",
+     "head": [
+      "지역",
+      "기후"
+     ],
+     "rows": [
+      [
+       "북쪽의 내륙 지방",
+       "갈수록 기온이 낮아져 냉대 기후"
+      ],
+      [
+       "러시아의 고위도 지역·북극해 주변",
+       "한대 기후"
+      ],
+      [
+       "동아시아",
+       "비슷한 위도의 유럽에 비해 여름이 덥고 겨울이 추워 계절의 변화가 뚜렷함"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u2-Q21-b",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "냉대·한대 기후와 위도에 따른 기후 분포",
+   "source": "교과서 p.30",
+   "question": "다음은 학생들이 아시아의 기후를 정리하여 발표한 내용이다. 이 중 옳은 것을 고르시오.",
+   "choices": [
+    "서아: 북쪽의 내륙 지방으로 갈수록 기온이 낮아져서 한대 기후가 나타나.",
+    "지호: 러시아의 고위도 지역과 북극해 주변에서는 한대 기후가 나타나.",
+    "민준: 동아시아는 유럽보다 여름이 덥고 겨울이 추워서 계절의 변화가 뚜렷하지 않아.",
+    "하린: 북극해 주변에서는 온대 기후가 나타나 일 년 내내 따뜻해.",
+    "유진: 아시아에는 지형과 위도에 관계없이 열대 기후만 나타나."
+   ],
+   "answer": 2,
+   "explanation": "러시아의 고위도 지역과 북극해 주변에서는 한대 기후가 나타난다.",
+   "choiceExplanations": [
+    "북쪽의 내륙 지방에서는 한대가 아니라 냉대 기후가 나타나요. 한대 기후는 러시아의 고위도 지역과 북극해 주변에서 나타나요.",
+    "정답. 러시아의 고위도 지역과 북극해 주변에서는 한대 기후가 나타난다.",
+    "동아시아는 여름이 덥고 겨울이 추워 계절의 변화가 뚜렷해요. 뚜렷하지 않다는 끝부분이 틀려요.",
+    "북극해 주변은 온대가 아니라 기온이 매우 낮은 한대 기후가 나타나요.",
+    "아시아는 지형과 위도에 따라 다양한 기후가 나타나요. 열대 기후만 나타난다는 말은 틀려요."
+   ],
+   "detail": "러시아의 고위도 지역과 북극해 주변은 위도가 높아 기온이 매우 낮은 한대 기후가 나타나요(교과서 p.30). 북쪽의 내륙 지방에서는 갈수록 기온이 낮아져 냉대 기후가 나타나므로 이 지역을 한대로 말한 발언은 틀려요. 동아시아는 비슷한 위도의 유럽에 비해 여름이 덥고 겨울이 추워 계절의 변화가 뚜렷하고, 아시아는 지형과 위도에 따라 다양한 기후가 나타나요. 냉대와 한대를 위치와 함께 짝지어 구분해요.",
+   "tip": "고위도·북극해 = 한대, 북쪽 내륙 = 냉대.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "아시아 기후의 분포(일부)",
+     "head": [
+      "지역",
+      "기후"
+     ],
+     "rows": [
+      [
+       "북쪽의 내륙 지방",
+       "갈수록 기온이 낮아져 냉대 기후"
+      ],
+      [
+       "러시아의 고위도 지역·북극해 주변",
+       "한대 기후"
+      ],
+      [
+       "동아시아",
+       "비슷한 위도의 유럽에 비해 여름이 덥고 겨울이 추워 계절의 변화가 뚜렷함"
+      ]
+     ]
+    }
+   ]
+  },
+  {
    "id": "u2-S01-a",
    "slot": "S01",
    "type": "essay",

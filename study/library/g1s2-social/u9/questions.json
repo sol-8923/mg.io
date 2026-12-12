@@ -1521,6 +1521,464 @@
    "passage": "한 나라에서 일정한 수 이상의 유권자가 서명을 모아 국민 생활과 관련된 중요한 법안을 직접 제안했다."
   },
   {
+   "id": "u9-Q17-a",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "현대 민주주의의 과제(대표의 한계·참여의 자세)",
+   "source": "교과서 p.175",
+   "question": "(가)~(다)에 나타난 현대 민주주의의 과제를 바르게 연결한 것은?",
+   "choices": [
+    "(가) 다양한 이익 반영의 어려움 - (나) 대표의 전문성 확보 한계 - (다) 이익만 좇는 정치 참여",
+    "(가) 대표의 전문성 확보 한계 - (나) 다양한 이익 반영의 어려움 - (다) 이익만 좇는 정치 참여",
+    "(가) 대표의 전문성 확보 한계 - (나) 이익만 좇는 정치 참여 - (다) 다양한 이익 반영의 어려움",
+    "(가) 대표의 전문성 확보 한계 - (나) 다양한 이익 반영의 어려움 - (다) 정치적 무관심의 확산",
+    "(가) 정치적 무관심의 확산 - (나) 다양한 이익 반영의 어려움 - (다) 이익만 좇는 정치 참여"
+   ],
+   "answer": 2,
+   "explanation": "(가)는 전문성을 갖춘 대표를 뽑기 어려운 점, (나)는 대표가 다양한 이익을 반영하기 어려운 점, (다)는 자기 이익만을 위한 참여가 다른 사람의 권리를 해치는 점이에요.",
+   "choiceExplanations": [
+    "(가)는 후보가 내놓은 정책의 전문성을 가려내기 어려워 인지도로 뽑는 사례이고, (나)는 여러 집단의 요구를 대표가 파악하지 못한 사례라서 두 과제가 서로 바뀌었어요.",
+    "정답. (가)는 전문성을 갖춘 대표를 뽑기 어려운 점, (나)는 대표가 다양한 이익을 반영하기 어려운 점, (다)는 자기 이익만을 위한 참여가 다른 사람의 권리를 해치는 점이에요.",
+    "(나)는 일부 집단의 요구가 정책에서 빠진 대표의 반영 문제예요. 자기 이익을 얻으려고 다른 사람의 권리를 해치는 모습은 (다)에 나타나서 두 과제가 서로 바뀌었어요.",
+    "(다)에서는 단체가 자기 이익을 위해 의회를 압박해 다른 주민의 공원 이용 권리가 침해됐어요. 시민이 정치에 관심을 잃은 모습이 아니에요.",
+    "(가)에서 시민들은 투표에 참여했어요. 문제는 후보의 전문성을 따져 보기 어렵다는 점이고, 정치에 관심을 잃은 모습은 나타나지 않아요."
+   ],
+   "detail": "교과서 p.175는 현대 민주주의의 과제로 전문성을 갖춘 대표를 선거로 뽑기 쉽지 않다는 점, 다원화된 사회에서 대표가 시민의 다양한 가치와 이익을 파악하고 반영하기 어렵다는 점, 개인이나 집단이 자기 이익만을 위해 정치에 참여하면 다른 사람의 자유와 권리를 해친다는 점을 들어요. 각 사례에서 문제가 생긴 곳이 유권자의 선택인지, 대표의 파악 능력인지, 참여하는 집단의 목적인지를 가려 보면 과제가 구분돼요. 정치적 무관심은 시민의 의사가 제대로 반영되지 않았을 때 이어질 수 있는 결과로 교과서에 따로 나와요. (가)는 투표는 이루어졌지만 후보의 정책 전문성을 가려내기 어려운 사례이고, (나)는 대표가 집단별 요구를 파악하지 못한 사례, (다)는 한 단체가 자기 이익만을 얻으려다 다른 주민의 권리를 해친 사례예요.",
+   "tip": "유권자의 선택 어려움=전문성, 대표의 파악 부족=다양한 이익, 집단의 목적=이익만 좇는 참여!",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "현대 민주주의의 과제(p.175)",
+     "text": "대의 민주주의에서는 정책과 관련한 전문성을 갖춘 대표를 선거로 뽑기가 쉽지 않아요. 다원화된 현대 사회에서는 대표들이 시민들의 다양한 가치와 이익을 정확하게 파악하고 반영하기가 점차 어려워지고 있어요. 시민들의 의사가 제대로 반영되지 않으면 정치에 대한 불신이나 정치적 무관심으로 이어질 수 있어요. 또 개인이나 집단이 자신의 이익을 얻기 위해서만 정치에 참여하면 다른 사람의 자유와 권리를 해치고 민주주의의 발전을 가로막을 수 있어요."
+    }
+   ],
+   "passageTitle": "사례",
+   "passage": "〈사례〉 다음은 가상의 도시에서 나타난 일이다.\n(가) 시장 선거에서 후보들이 도시 재정과 교통 체계에 관한 복잡한 공약을 내놓았지만, 유권자들은 그 내용을 따져 볼 방법이 마땅치 않아 후보의 인지도만 보고 투표하는 경우가 많았다.\n(나) 청년, 노인, 상인, 이주민처럼 생활 방식과 요구가 서로 다른 집단이 늘었는데, 시의원들이 모든 집단의 요구를 정확히 파악하지 못해 일부 집단의 요구가 정책에서 빠졌다.\n(다) 한 단체가 자기 회원에게만 이익이 되는 조례를 만들도록 의회를 압박했고, 그 조례가 시행되자 다른 주민들은 이용하던 공원을 쓸 수 없게 되었다."
+  },
+  {
+   "id": "u9-Q17-b",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "현대 민주주의의 과제(대표의 한계·참여의 자세)",
+   "source": "교과서 p.175",
+   "question": "(가)~(다)는 현대 민주주의의 과제를 보여 주는 사례이다. 각 사례에 나타난 과제를 바르게 연결한 것은?",
+   "choices": [
+    "(가) 이익만 좇는 정치 참여 - (나) 다양한 이익 반영의 어려움 - (다) 대표의 전문성 확보 한계",
+    "(가) 대표의 전문성 확보 한계 - (나) 이익만 좇는 정치 참여 - (다) 다양한 이익 반영의 어려움",
+    "(가) 이익만 좇는 정치 참여 - (나) 정치적 무관심의 확산 - (다) 다양한 이익 반영의 어려움",
+    "(가) 정치적 무관심의 확산 - (나) 대표의 전문성 확보 한계 - (다) 다양한 이익 반영의 어려움",
+    "(가) 이익만 좇는 정치 참여 - (나) 대표의 전문성 확보 한계 - (다) 다양한 이익 반영의 어려움"
+   ],
+   "answer": 5,
+   "explanation": "(가)는 자기 이익만을 위한 참여가 다른 사람의 권리를 해치는 점, (나)는 전문성을 갖춘 대표를 뽑기 어려운 점, (다)는 대표가 다양한 이익을 반영하기 어려운 점이에요.",
+   "choiceExplanations": [
+    "(나)는 후보의 정책 이해도를 유권자가 판단하기 어려운 사례이고, (다)는 대표가 서로 다른 사람들의 요구를 고루 담지 못한 사례예요. 두 과제가 서로 바뀌었어요.",
+    "(가)는 한 모임이 자기 마을의 이익만을 위해 활동하다 이웃 주민에게 피해를 준 사례예요. 대표를 뽑는 과정의 전문성 문제는 (나)에 나타나서 두 과제가 서로 바뀌었어요.",
+    "(나)에서 유권자는 선거에 참여했지만 후보의 정책 이해도를 판단할 방법이 마땅치 않았어요. 정치에 관심을 잃은 모습이 아니에요.",
+    "(가)에서 한 모임은 집회와 서명 운동을 벌이며 적극적으로 정치에 참여했어요. 문제는 관심이 사라진 것이 아니라 참여의 목적이 자기 이익뿐이라는 점이에요.",
+    "정답. (가)는 자기 이익만을 위한 참여가 다른 사람의 권리를 해치는 점, (나)는 전문성을 갖춘 대표를 뽑기 어려운 점, (다)는 대표가 다양한 이익을 반영하기 어려운 점이에요."
+   ],
+   "detail": "교과서 p.175는 현대 민주주의의 과제로 전문성을 갖춘 대표를 선거로 뽑기 쉽지 않다는 점, 다원화된 사회에서 대표가 시민의 다양한 가치와 이익을 파악하고 반영하기 어렵다는 점, 개인이나 집단이 자기 이익만을 위해 정치에 참여하면 다른 사람의 자유와 권리를 해친다는 점을 들어요. 각 사례에서 문제가 생긴 곳이 유권자의 선택인지, 대표의 파악 능력인지, 참여하는 집단의 목적인지를 가려 보면 과제가 구분돼요. 정치적 무관심은 시민의 의사가 제대로 반영되지 않았을 때 이어질 수 있는 결과로 교과서에 따로 나와요. (가)는 활발한 참여가 오히려 이웃 주민의 안전과 생활 환경을 해친 사례이고, (나)는 선거에서 후보의 정책 이해도를 가려내기 어려운 사례, (다)는 서로 다른 생각을 가진 사람들의 요구를 대표가 고루 담지 못한 사례예요.",
+   "tip": "참여해서 남을 해침=이익만 좇는 참여, 뽑기 어려움=전문성, 요구가 빠짐=다양한 이익!",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "현대 민주주의의 과제(p.175)",
+     "text": "대의 민주주의에서는 정책과 관련한 전문성을 갖춘 대표를 선거로 뽑기가 쉽지 않아요. 다원화된 현대 사회에서는 대표들이 시민들의 다양한 가치와 이익을 정확하게 파악하고 반영하기가 점차 어려워지고 있어요. 시민들의 의사가 제대로 반영되지 않으면 정치에 대한 불신이나 정치적 무관심으로 이어질 수 있어요. 또 개인이나 집단이 자신의 이익을 얻기 위해서만 정치에 참여하면 다른 사람의 자유와 권리를 해치고 민주주의의 발전을 가로막을 수 있어요."
+    }
+   ],
+   "passageTitle": "사례",
+   "passage": "〈사례〉 다음은 가상의 군에서 나타난 일이다.\n(가) 한 모임이 자기 마을에만 이익이 되는 시설을 세우려고 집회와 서명 운동을 벌였고, 그 시설 때문에 이웃 마을 주민들은 소음과 안전 문제로 피해를 입었다.\n(나) 군의원 선거에서 환경·에너지처럼 전문 지식이 필요한 공약이 늘었지만, 유권자들이 후보의 정책 이해도를 판단할 방법이 마땅치 않아, 정책을 제대로 이해하지 못하는 후보가 당선되는 일이 되풀이되었다.\n(다) 농업, 관광업, 제조업에 종사하는 사람과 새로 이사 온 주민 등 서로 다른 생각을 가진 사람이 늘면서, 군수와 군의원이 어느 한쪽의 요구만 정책에 담는 일이 생겼다."
+  },
+  {
+   "id": "u9-Q18-a",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "민주주의 발전을 위한 노력(국민 동의 청원)",
+   "source": "교과서 p.176",
+   "question": "표와 〈보기〉에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡",
+    "㉠, ㉡, ㉢",
+    "㉠, ㉢",
+    "㉠, ㉢, ㉣",
+    "㉡, ㉢, ㉣"
+   ],
+   "answer": 4,
+   "explanation": "㉠㉢㉣이 옳아요. 1만 명 이상의 동의를 받은 (가)만 담당 위원회가 처리하고, 시민은 입법을 직접 결정하는 것이 아니라 영향력을 행사해요.",
+   "choiceExplanations": [
+    "㉡은 옳지 않은 내용이에요. 동의를 많이 받아도 청원을 처리하는 곳은 국회의 담당 위원회예요. 시민은 입법 과정에 영향력을 행사할 뿐 입법 여부를 직접 결정하지 않아요. ㉢, ㉣도 옳은 내용인데 빠졌어요. (나)는 7,300명, (다)는 9,800명이라 둘 다 1만 명에 못 미쳐요. 일정 수 이상의 동의를 받지 못하면 담당 위원회가 처리하는 대상이 되지 않아요. 시민들은 누리집에서 청원에 동의하는 방식으로 같은 생각을 하는 사람들을 직접 만나지 않고도 입법 과정에 함께 영향력을 행사할 수 있어요.",
+    "㉣도 옳은 내용인데 빠졌어요. 시민들은 누리집에서 청원에 동의하는 방식으로 같은 생각을 하는 사람들을 직접 만나지 않고도 입법 과정에 함께 영향력을 행사할 수 있어요. ㉡은 옳지 않은 내용이에요. 동의를 많이 받아도 청원을 처리하는 곳은 국회의 담당 위원회예요. 시민은 입법 과정에 영향력을 행사할 뿐 입법 여부를 직접 결정하지 않아요.",
+    "㉣도 옳은 내용인데 빠졌어요. 시민들은 누리집에서 청원에 동의하는 방식으로 같은 생각을 하는 사람들을 직접 만나지 않고도 입법 과정에 함께 영향력을 행사할 수 있어요.",
+    "정답. ㉠㉢㉣이 옳아요. 1만 명 이상의 동의를 받은 (가)만 담당 위원회가 처리하고, 시민은 입법을 직접 결정하는 것이 아니라 영향력을 행사해요.",
+    "㉡은 옳지 않은 내용이에요. 동의를 많이 받아도 청원을 처리하는 곳은 국회의 담당 위원회예요. 시민은 입법 과정에 영향력을 행사할 뿐 입법 여부를 직접 결정하지 않아요. ㉠도 옳은 내용인데 빠졌어요. (가)는 30일 동안 12,400명이 동의해 1만 명 기준을 넘었어요. 일정 기간 일정 수 이상의 동의를 받으면 담당 위원회가 청원을 처리해요."
+   ],
+   "detail": "교과서 p.176은 국회의 국민 동의 청원을 소개해요. 시민이 누리집에 청원서를 올리고 일정 기간 일정 수 이상의 동의를 받으면 국회의 담당 위원회가 청원을 처리하고, 시민들은 같은 생각을 하는 사람들을 직접 만나지 않고도 입법 과정에 영향력을 행사할 수 있다고 설명해요. 그래서 표에서는 동의 수와 기간이 규정을 채웠는지를 확인하고, 처리하는 곳이 시민이 아니라 담당 위원회라는 점도 함께 살펴야 해요. 이 표의 규정에서는 1만 명 이상이 동의한 (가)만 처리 대상이에요.",
+   "tip": "일정 기간·일정 수 동의 → 담당 위원회가 처리!",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "국회의 국민 동의 청원(p.176)",
+     "text": "우리나라 국회는 ‘국민 동의 청원’ 제도를 운영해요. 시민이 누리집에 청원서를 올리고 일정 기간 일정 수 이상의 동의를 받으면 국회의 담당 위원회에서 청원을 처리해요. 시민들은 같은 생각을 하는 사람들을 직접 만나지 않고도 입법 과정에 함께 영향력을 행사할 수 있어요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "자료와 〈보기〉",
+   "passage": "〈자료〉 표는 국회의 국민 동의 청원 제도를 본뜬 가상의 누리집에 올라온 청원 세 건의 현황(가상 자료)이다. 이 누리집은 ‘30일 안에 1만 명 이상이 동의하면 담당 위원회가 처리한다’는 규정을 따른다.\n\n〈보기〉\n㉠ (가)는 규정에서 정한 동의 수를 넘었으므로 담당 위원회가 청원을 처리하게 된다.\n㉡ (가)는 동의 수가 가장 많으므로 청원을 올린 시민이 입법 여부를 직접 결정한다.\n㉢ (나)와 (다)는 동의 수가 기준에 못 미쳐 담당 위원회의 처리 대상이 되지 않는다.\n㉣ 이 제도로 시민들은 같은 생각을 하는 사람들을 직접 만나지 않고도 입법 과정에 영향력을 행사할 수 있다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 418 182' width='418' height='182' font-family='sans-serif'><defs><marker id='ar' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><rect width='418' height='182' fill='#fff'/><rect x='6' y='8' width='100' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='56.0' y='25.9' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='110' y='8' width='98' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='159.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(가)</text><rect x='212' y='8' width='98' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='261.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(나)</text><rect x='314' y='8' width='98' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='363.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(다)</text><rect x='6' y='42' width='100' height='62' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='56.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>청원 내용</text><rect x='110' y='42' width='98' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='159.0' y='61.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>어린이 보호</text><text x='159.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>구역 확대</text><text x='159.0' y='93.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>법률 마련</text><rect x='212' y='42' width='98' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='261.0' y='61.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>도서관 휴관일</text><text x='261.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>조정 법률</text><text x='261.0' y='93.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>개정</text><rect x='314' y='42' width='98' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='363.0' y='61.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>공원 야간</text><text x='363.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>조명 기준</text><text x='363.0' y='93.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>법률 개정</text><rect x='6' y='110' width='100' height='62' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='56.0' y='129.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>동의 수</text><text x='56.0' y='145.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>(30일</text><text x='56.0' y='161.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>동안)</text><rect x='110' y='110' width='98' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='159.0' y='145.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>12,400명</text><rect x='212' y='110' width='98' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='261.0' y='145.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>7,300명</text><rect x='314' y='110' width='98' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='363.0' y='145.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>9,800명</text></svg>",
+    "caption": "가상 청원 현황(가상 자료)"
+   }
+  },
+  {
+   "id": "u9-Q18-b",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "민주주의 발전을 위한 노력(국민 동의 청원)",
+   "source": "교과서 p.176",
+   "question": "표와 〈보기〉에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉢",
+    "㉠, ㉢, ㉣",
+    "㉠, ㉣",
+    "㉡, ㉢",
+    "㉡, ㉢, ㉣"
+   ],
+   "answer": 1,
+   "explanation": "㉠㉢이 옳아요. 기간과 동의 수를 모두 채운 (가)만 처리 대상이고, (나)는 기간을, (다)는 인원을 채우지 못했어요.",
+   "choiceExplanations": [
+    "정답. ㉠㉢이 옳아요. 기간과 동의 수를 모두 채운 (가)만 처리 대상이고, (나)는 기간을, (다)는 인원을 채우지 못했어요.",
+    "㉣은 옳지 않은 내용이에요. (가)는 규정을 채웠지만 (나)는 5천 명에 이른 날이 20일을 넘었어요. 동의 수만 채우고 기간을 지키지 못해 (나)는 처리 대상이 되지 않아요.",
+    "㉣은 옳지 않은 내용이에요. (가)는 규정을 채웠지만 (나)는 5천 명에 이른 날이 20일을 넘었어요. 동의 수만 채우고 기간을 지키지 못해 (나)는 처리 대상이 되지 않아요. ㉢도 옳은 내용인데 빠졌어요. (다)는 최종 동의가 3,900명으로 5천 명에 이르지 못했어요. 일정 수 이상의 동의가 있어야 담당 위원회가 처리해요.",
+    "㉡은 옳지 않은 내용이에요. (나)는 최종 5,400명이 동의해 수는 넘었지만 5천 명에 이른 날이 26일째라 20일이라는 기간을 넘었어요. 기준은 일정 기간 안에 일정 수 이상의 동의를 받는 것이라 기간 조건도 채워야 해요. ㉠도 옳은 내용인데 빠졌어요. (가)는 12일째에 동의가 5천 명에 이르렀고 최종 6,200명이 동의해, 20일 안에 5천 명 이상이라는 규정을 채웠어요. 일정 기간 일정 수 이상의 동의를 받으면 담당 위원회가 처리해요.",
+    "㉡, ㉣은 옳지 않은 내용이에요. (나)는 최종 5,400명이 동의해 수는 넘었지만 5천 명에 이른 날이 26일째라 20일이라는 기간을 넘었어요. 기준은 일정 기간 안에 일정 수 이상의 동의를 받는 것이라 기간 조건도 채워야 해요. (가)는 규정을 채웠지만 (나)는 5천 명에 이른 날이 20일을 넘었어요. 동의 수만 채우고 기간을 지키지 못해 (나)는 처리 대상이 되지 않아요. ㉠도 옳은 내용인데 빠졌어요. (가)는 12일째에 동의가 5천 명에 이르렀고 최종 6,200명이 동의해, 20일 안에 5천 명 이상이라는 규정을 채웠어요. 일정 기간 일정 수 이상의 동의를 받으면 담당 위원회가 처리해요."
+   ],
+   "detail": "교과서 p.176은 국회의 국민 동의 청원을 소개해요. 시민이 누리집에 청원서를 올리고 일정 기간 일정 수 이상의 동의를 받으면 국회의 담당 위원회가 청원을 처리하고, 시민들은 같은 생각을 하는 사람들을 직접 만나지 않고도 입법 과정에 영향력을 행사할 수 있다고 설명해요. 그래서 표에서는 동의 수와 기간이 규정을 채웠는지를 확인하고, 처리하는 곳이 시민이 아니라 담당 위원회라는 점도 함께 살펴야 해요. 이 표의 규정에서는 기간과 동의 수를 모두 채운 (가)만 처리 대상이에요. (나)는 수만 채웠고 (다)는 인원이 모자라요.",
+   "tip": "기간과 동의 수를 둘 다 확인!",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "국회의 국민 동의 청원(p.176)",
+     "text": "우리나라 국회는 ‘국민 동의 청원’ 제도를 운영해요. 시민이 누리집에 청원서를 올리고 일정 기간 일정 수 이상의 동의를 받으면 국회의 담당 위원회에서 청원을 처리해요. 시민들은 같은 생각을 하는 사람들을 직접 만나지 않고도 입법 과정에 함께 영향력을 행사할 수 있어요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "자료와 〈보기〉",
+   "passage": "〈자료〉 표는 국회의 국민 동의 청원 제도를 본뜬 가상의 누리집에 올라온 청원 세 건의 현황(가상 자료)이다. 이 누리집은 ‘20일 안에 5천 명 이상이 동의하면 담당 위원회가 처리한다’는 규정을 따른다.\n\n〈보기〉\n㉠ (가)는 정해진 기간 안에 기준 수 이상의 동의를 받아 담당 위원회가 청원을 처리하게 된다.\n㉡ (나)는 동의 수가 5천 명을 넘었으므로 규정을 채워 담당 위원회가 청원을 처리하게 된다.\n㉢ (다)는 5천 명 이상의 동의를 받지 못했으므로 담당 위원회의 처리 대상이 되지 않는다.\n㉣ (가)와 (나)는 모두 5천 명 이상의 동의를 받았으므로 담당 위원회가 청원을 처리하게 된다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 418 202' width='418' height='202' font-family='sans-serif'><defs><marker id='ar' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><rect width='418' height='202' fill='#fff'/><rect x='6' y='8' width='100' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='56.0' y='25.9' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='110' y='8' width='98' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='159.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(가)</text><rect x='212' y='8' width='98' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='261.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(나)</text><rect x='314' y='8' width='98' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='363.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(다)</text><rect x='6' y='42' width='100' height='62' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='56.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>청원 내용</text><rect x='110' y='42' width='98' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='159.0' y='61.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>등하굣길 안전</text><text x='159.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>시설 법률</text><text x='159.0' y='93.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>제정</text><rect x='212' y='42' width='98' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='261.0' y='61.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>학교 급식</text><text x='261.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>지원 법률</text><text x='261.0' y='93.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>개정</text><rect x='314' y='42' width='98' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='363.0' y='61.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>청소년 문화</text><text x='363.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>시설 법률</text><text x='363.0' y='93.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>마련</text><rect x='6' y='110' width='100' height='30' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='56.0' y='129.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>최종 동의 수</text><rect x='110' y='110' width='98' height='30' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='159.0' y='129.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>6,200명</text><rect x='212' y='110' width='98' height='30' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='261.0' y='129.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>5,400명</text><rect x='314' y='110' width='98' height='30' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='363.0' y='129.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>3,900명</text><rect x='6' y='146' width='100' height='46' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='56.0' y='165.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>5천 명에</text><text x='56.0' y='181.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>이른 날</text><rect x='110' y='146' width='98' height='46' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='159.0' y='173.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>12일째</text><rect x='212' y='146' width='98' height='46' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='261.0' y='173.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>26일째</text><rect x='314' y='146' width='98' height='46' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='363.0' y='173.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>이르지 못함</text></svg>",
+    "caption": "가상 청원 현황(가상 자료)"
+   }
+  },
+  {
+   "id": "u9-Q19-a",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "민주주의 기본 원리의 실현과 그 목적",
+   "source": "교과서 p.173",
+   "question": "표에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡, ㉣",
+    "㉠, ㉢",
+    "㉠, ㉢, ㉣",
+    "㉠, ㉣",
+    "㉡, ㉢, ㉣"
+   ],
+   "answer": 1,
+   "explanation": "㉠㉡㉣이 옳아요. 권력을 나누어 맡지 않는 (가)는 권력 분립이, 헌법에 따라 운영되지 않는 (나)는 입헌주의가 실현되었다고 보기 어렵고, (나)와 (다)는 권력을 나누어 맡아 남용을 방지할 수 있어요.",
+   "choiceExplanations": [
+    "정답. ㉠㉡㉣이 옳아요. 권력을 나누어 맡지 않는 (가)는 권력 분립이, 헌법에 따라 운영되지 않는 (나)는 입헌주의가 실현되었다고 보기 어렵고, (나)와 (다)는 권력을 나누어 맡아 남용을 방지할 수 있어요.",
+    "㉢은 옳지 않은 내용이에요. (가)는 국민이 투표해 대표자를 정하는 제도가 ○예요. 국민 주권은 국가 권력이 국민의 동의와 지지를 바탕으로 한다는 원리라서 이 제도가 있으면 실현되지 않았다고 볼 수 없어요. (가)에 없는 것은 권력을 나누어 맡는 제도로, 권력 분립의 문제예요. ㉡, ㉣도 옳은 내용인데 빠졌어요. (나)는 헌법이 정한 범위 안에서 국가기관을 운영하는 제도가 없어요. 입헌주의는 헌법에 따라 국가기관을 구성하고 운영하는 원리라서 실현되었다고 보기 어려워요. (나)와 (다)는 법을 만드는 곳, 집행하는 곳, 재판하는 곳이 따로 있어요. 권력 분립은 기관 간 견제와 균형으로 권력의 남용을 방지하는 원리예요.",
+    "㉢은 옳지 않은 내용이에요. (가)는 국민이 투표해 대표자를 정하는 제도가 ○예요. 국민 주권은 국가 권력이 국민의 동의와 지지를 바탕으로 한다는 원리라서 이 제도가 있으면 실현되지 않았다고 볼 수 없어요. (가)에 없는 것은 권력을 나누어 맡는 제도로, 권력 분립의 문제예요. ㉡도 옳은 내용인데 빠졌어요. (나)는 헌법이 정한 범위 안에서 국가기관을 운영하는 제도가 없어요. 입헌주의는 헌법에 따라 국가기관을 구성하고 운영하는 원리라서 실현되었다고 보기 어려워요.",
+    "㉡도 옳은 내용인데 빠졌어요. (나)는 헌법이 정한 범위 안에서 국가기관을 운영하는 제도가 없어요. 입헌주의는 헌법에 따라 국가기관을 구성하고 운영하는 원리라서 실현되었다고 보기 어려워요.",
+    "㉢은 옳지 않은 내용이에요. (가)는 국민이 투표해 대표자를 정하는 제도가 ○예요. 국민 주권은 국가 권력이 국민의 동의와 지지를 바탕으로 한다는 원리라서 이 제도가 있으면 실현되지 않았다고 볼 수 없어요. (가)에 없는 것은 권력을 나누어 맡는 제도로, 권력 분립의 문제예요. ㉠도 옳은 내용인데 빠졌어요. (가)는 법을 만드는 곳, 집행하는 곳, 재판하는 곳이 따로 있는 제도가 없어요. 권력 분립은 독립된 기관이 권력을 나누어 맡는 원리라서 실현되었다고 보기 어려워요."
+   ],
+   "detail": "표를 (가)부터 열별로 읽어요. (가)는 대표자 선출·헌법에 따른 운영·찬반 투표가 ○이고 권력을 따로 맡기는 제도만 ×라서 권력 분립의 원리가 실현되었다고 보기 어려워 ㉠이 옳아요. 같은 (가)에 대해 국민 주권이 실현되지 않았다고 한 ㉢은, 대표자를 투표로 정하는 제도가 ○이므로 틀려요. (나)는 헌법에 따른 운영과 찬반 투표가 ×이고 대표자 선출과 권력 분립은 ○예요. 헌법에 따른 운영이 ×이므로 입헌주의 원리가 실현되었다고 보기 어려워 ㉡이 옳아요. (다)는 대표자 선출만 ×이고 헌법에 따른 운영·권력 분립·찬반 투표는 ○예요. (나)와 (다)는 둘 다 권력을 나누어 맡는 제도가 ○이므로 교과서 p.173의 설명대로 견제와 균형으로 권력의 남용을 방지할 수 있어 ㉣이 옳아요.",
+   "tip": "표의 제도 하나하나를 원리와 목적에 연결!",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "민주주의의 기본 원리(p.173)",
+     "head": [
+      "원리",
+      "뜻과 목적"
+     ],
+     "rows": [
+      [
+       "국민 주권의 원리",
+       "주권이 국민에게 있으므로 모든 국가 권력은 국민의 동의와 지지를 바탕으로 형성되고 행사되어야 한다"
+      ],
+      [
+       "입헌주의 원리",
+       "헌법에 따라 국가기관을 구성하고 국가를 운영하여 국가 권력의 남용을 방지함으로써 국민의 자유와 권리를 보장한다"
+      ],
+      [
+       "권력 분립의 원리",
+       "국가 권력을 서로 독립된 기관이 나누어 맡게 하여 견제와 균형으로 권력의 남용을 방지하고 국민의 자유와 권리를 보장한다"
+      ]
+     ]
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "자료와 〈보기〉",
+   "passage": "〈자료〉 표는 가상의 세 나라가 실시하는 제도를 나타낸 것이다. (○: 실시한다, ×: 실시하지 않는다)\n\n〈보기〉\n㉠ (가)는 국가 권력을 독립된 기관이 나누어 맡지 않으므로 권력 분립의 원리가 실현되었다고 보기 어렵다.\n㉡ (나)는 헌법에 따라 국가기관을 운영하지 않으므로 입헌주의 원리가 실현되었다고 보기 어렵다.\n㉢ (가)는 국민이 대표자를 투표로 정하지 않으므로 국민 주권의 원리가 실현되었다고 보기 어렵다.\n㉣ (나)와 (다)는 국가 권력을 독립된 기관이 나누어 맡으므로 견제와 균형으로 권력의 남용을 방지할 수 있다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 412 302' width='412' height='302' font-family='sans-serif'><defs><marker id='ar' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><rect width='412' height='302' fill='#fff'/><rect x='6' y='8' width='220' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='116.0' y='25.9' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>제도</text><rect x='230' y='8' width='56' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='258.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(가)</text><rect x='290' y='8' width='56' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='318.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(나)</text><rect x='350' y='8' width='56' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='378.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(다)</text><rect x='6' y='42' width='220' height='62' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='116.0' y='61.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>국민이 투표해 의원이나</text><text x='116.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>대통령 같은 대표자를</text><text x='116.0' y='93.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>정한다.</text><rect x='230' y='42' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='258.0' y='81.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='290' y='42' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='318.0' y='81.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='350' y='42' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='378.0' y='81.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='6' y='110' width='220' height='62' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='116.0' y='129.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>헌법이 정한 절차와 범위</text><text x='116.0' y='145.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>안에서 국가기관을 만들고</text><text x='116.0' y='161.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>움직인다.</text><rect x='230' y='110' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='258.0' y='149.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='290' y='110' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='318.0' y='149.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='350' y='110' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='378.0' y='149.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='6' y='178' width='220' height='62' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='116.0' y='197.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>법을 만드는 곳, 집행하는</text><text x='116.0' y='213.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>곳, 재판하는 곳이 따로</text><text x='116.0' y='229.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>있다.</text><rect x='230' y='178' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='258.0' y='217.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='290' y='178' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='318.0' y='217.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='350' y='178' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='378.0' y='217.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='6' y='246' width='220' height='46' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='116.0' y='265.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>나라의 큰일을 두고 국민이</text><text x='116.0' y='281.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>직접 찬반 투표를 한다.</text><rect x='230' y='246' width='56' height='46' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='258.0' y='277.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='290' y='246' width='56' height='46' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='318.0' y='277.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='350' y='246' width='56' height='46' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='378.0' y='277.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text></svg>",
+    "caption": "세 나라의 제도 비교(가상 자료)"
+   }
+  },
+  {
+   "id": "u9-Q19-b",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "민주주의 기본 원리의 실현과 그 목적",
+   "source": "교과서 p.173",
+   "question": "표에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡",
+    "㉠, ㉡, ㉢",
+    "㉠, ㉢",
+    "㉡, ㉢, ㉣",
+    "㉢, ㉣"
+   ],
+   "answer": 3,
+   "explanation": "㉠㉢이 옳아요. 대표자를 투표로 정하지 않는 (가)는 국민의 동의와 지지가 바탕이라 보기 어렵고, 헌법에 따른 운영과 권력 분립을 함께 갖춘 (나)는 남용 방지와 권리 보장에 유리해요.",
+   "choiceExplanations": [
+    "㉡은 옳지 않은 내용이에요. 찬반 투표는 국민이 직접 의사 결정에 참여하는 제도예요. 입헌주의는 헌법에 따라 국가기관을 구성하고 운영하는 원리라서, 헌법에 따른 운영이 없으면 실현되었다고 볼 수 없어요. ㉢도 옳은 내용인데 빠졌어요. (나)는 헌법이 정한 범위 안에서 국가기관을 운영하고 권력도 나누어 맡아요. 입헌주의와 권력 분립은 둘 다 권력의 남용을 방지해 국민의 자유와 권리를 보장하려는 원리예요.",
+    "㉡은 옳지 않은 내용이에요. 찬반 투표는 국민이 직접 의사 결정에 참여하는 제도예요. 입헌주의는 헌법에 따라 국가기관을 구성하고 운영하는 원리라서, 헌법에 따른 운영이 없으면 실현되었다고 볼 수 없어요.",
+    "정답. ㉠㉢이 옳아요. 대표자를 투표로 정하지 않는 (가)는 국민의 동의와 지지가 바탕이라 보기 어렵고, 헌법에 따른 운영과 권력 분립을 함께 갖춘 (나)는 남용 방지와 권리 보장에 유리해요.",
+    "㉡, ㉣은 옳지 않은 내용이에요. 찬반 투표는 국민이 직접 의사 결정에 참여하는 제도예요. 입헌주의는 헌법에 따라 국가기관을 구성하고 운영하는 원리라서, 헌법에 따른 운영이 없으면 실현되었다고 볼 수 없어요. 헌법에 따른 운영과 권력을 나누어 맡는 일은 서로 다른 제도예요. (가)는 헌법에 따라 운영되지만 법을 만드는 곳, 집행하는 곳, 재판하는 곳이 따로 있지는 않아요. ㉠도 옳은 내용인데 빠졌어요. (가)는 국민이 투표해 대표자를 정하는 제도가 없어요. 국민 주권은 모든 국가 권력이 국민의 동의와 지지를 바탕으로 형성되고 행사되어야 한다는 원리라서 실현되었다고 보기 어려워요.",
+    "㉠도 옳은 내용인데 빠졌어요. (가)는 국민이 투표해 대표자를 정하는 제도가 없어요. 국민 주권은 모든 국가 권력이 국민의 동의와 지지를 바탕으로 형성되고 행사되어야 한다는 원리라서 실현되었다고 보기 어려워요. ㉣은 옳지 않은 내용이에요. 헌법에 따른 운영과 권력을 나누어 맡는 일은 서로 다른 제도예요. (가)는 헌법에 따라 운영되지만 법을 만드는 곳, 집행하는 곳, 재판하는 곳이 따로 있지는 않아요."
+   ],
+   "detail": "표를 (가)부터 열별로 읽어요. (가)는 헌법에 따른 운영만 ○이고 대표자 선출이 ×라서, 국가 권력이 국민의 동의와 지지를 바탕으로 한다고 보기 어려워 ㉠이 옳아요. 그리고 (가)는 권력을 나누어 맡는 제도가 ×이므로 헌법에 따른 운영이 있다고 권력 분립까지 실현되는 것은 아니어서 ㉣은 틀려요. (나)는 대표자 선출·헌법에 따른 운영·권력 분립이 모두 ○이므로 교과서 p.173에서 입헌주의와 권력 분립이 설명하는 권력 남용 방지와 자유와 권리의 보장에 유리해 ㉢이 옳아요. (다)는 찬반 투표와 대표자 선출이 ○이지만 헌법에 따른 운영이 ×이므로 찬반 투표가 있어도 입헌주의가 실현되었다고 할 수 없어 ㉡이 틀려요.",
+   "tip": "제도 이름과 원리를 서로 바꿔 읽지 말기!",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "민주주의의 기본 원리(p.173)",
+     "head": [
+      "원리",
+      "뜻과 목적"
+     ],
+     "rows": [
+      [
+       "국민 주권의 원리",
+       "주권이 국민에게 있으므로 모든 국가 권력은 국민의 동의와 지지를 바탕으로 형성되고 행사되어야 한다"
+      ],
+      [
+       "입헌주의 원리",
+       "헌법에 따라 국가기관을 구성하고 국가를 운영하여 국가 권력의 남용을 방지함으로써 국민의 자유와 권리를 보장한다"
+      ],
+      [
+       "권력 분립의 원리",
+       "국가 권력을 서로 독립된 기관이 나누어 맡게 하여 견제와 균형으로 권력의 남용을 방지하고 국민의 자유와 권리를 보장한다"
+      ]
+     ]
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "자료와 〈보기〉",
+   "passage": "〈자료〉 표는 가상의 세 나라가 실시하는 제도를 나타낸 것이다. (○: 실시한다, ×: 실시하지 않는다)\n\n〈보기〉\n㉠ (가)는 국민이 대표자를 투표로 정하지 않으므로 국가 권력이 국민의 동의와 지지를 바탕으로 형성되고 행사된다고 보기 어렵다.\n㉡ (다)는 국민이 찬반 투표로 큰일을 결정하므로 헌법에 따라 국가기관을 운영하지 않아도 입헌주의 원리가 실현된다.\n㉢ (나)는 헌법에 따른 운영과 권력 분립이 함께 이루어지므로 권력의 남용을 방지하고 국민의 자유와 권리를 보장하기에 유리하다.\n㉣ (가)는 헌법에 따라 국가기관을 운영하므로 국가 권력을 나누어 맡는 권력 분립의 원리도 함께 실현된다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 412 302' width='412' height='302' font-family='sans-serif'><defs><marker id='ar' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><rect width='412' height='302' fill='#fff'/><rect x='6' y='8' width='220' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='116.0' y='25.9' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>제도</text><rect x='230' y='8' width='56' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='258.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(가)</text><rect x='290' y='8' width='56' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='318.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(나)</text><rect x='350' y='8' width='56' height='28' rx='6' fill='#e8eef7' stroke='#445' stroke-width='1.4'/><text x='378.0' y='26.225' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>(다)</text><rect x='6' y='42' width='220' height='62' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='116.0' y='61.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>국민이 투표해 의원이나</text><text x='116.0' y='77.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>대통령 같은 대표자를</text><text x='116.0' y='93.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>정한다.</text><rect x='230' y='42' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='258.0' y='81.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='290' y='42' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='318.0' y='81.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='350' y='42' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='378.0' y='81.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='6' y='110' width='220' height='62' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='116.0' y='129.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>헌법이 정한 절차와 범위</text><text x='116.0' y='145.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>안에서 국가기관을 만들고</text><text x='116.0' y='161.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>움직인다.</text><rect x='230' y='110' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='258.0' y='149.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='290' y='110' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='318.0' y='149.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='350' y='110' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='378.0' y='149.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='6' y='178' width='220' height='62' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='116.0' y='197.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>법을 만드는 곳, 집행하는</text><text x='116.0' y='213.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>곳, 재판하는 곳이 따로</text><text x='116.0' y='229.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>있다.</text><rect x='230' y='178' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='258.0' y='217.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='290' y='178' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='318.0' y='217.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text><rect x='350' y='178' width='56' height='62' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='378.0' y='217.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='6' y='246' width='220' height='46' rx='6' fill='#f3f3f3' stroke='#445' stroke-width='1.4'/><text x='116.0' y='265.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>나라의 큰일을 두고 국민이</text><text x='116.0' y='281.0' font-size='12' text-anchor='middle' fill='#222' font-weight='normal'>직접 찬반 투표를 한다.</text><rect x='230' y='246' width='56' height='46' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='258.0' y='277.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='290' y='246' width='56' height='46' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='318.0' y='277.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>×</text><rect x='350' y='246' width='56' height='46' rx='6' fill='#fff' stroke='#667' stroke-width='1.4'/><text x='378.0' y='277.0' font-size='16' text-anchor='middle' fill='#222' font-weight='normal'>○</text></svg>",
+    "caption": "세 나라의 제도 비교(가상 자료)"
+   }
+  },
+  {
+   "id": "u9-Q20-a",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "시민의 노력으로 확대된 자유와 권리",
+   "source": "교과서 p.170",
+   "question": "이 사례를 통해 알 수 있는 민주주의의 발전 과정에 대한 설명으로 알맞은 것은?",
+   "choices": [
+    "자유와 권리는 대표들이 먼저 제안한 법으로 확대되어 왔다.",
+    "자유와 권리는 근대 시민 혁명을 계기로 한 차례 확대되어 왔다.",
+    "자유와 권리는 경제가 성장하면서 자연스럽게 확대되어 왔다.",
+    "자유와 권리는 국제 사회의 권고를 받아들이면서 확대되어 왔다.",
+    "자유와 권리는 시민들의 요구와 활동으로 확대되어 왔다."
+   ],
+   "answer": 5,
+   "explanation": "여성 단체들이 행진과 토론회로 투표권을 요구한 뒤 법이 바뀌어 선거권을 얻었으므로, 자유와 권리는 시민들의 요구와 활동으로 확대되어 왔다고 볼 수 있어요.",
+   "choiceExplanations": [
+    "사례에서는 대표의 제안이 아니라 여성 단체들의 행진과 토론회, 곧 시민들의 요구가 먼저 나왔고 그 뒤에 법이 바뀌었어요. 교과서도 확대를 시민들의 노력의 결과로 설명해요.",
+    "교과서는 근대 시민 혁명 이후에도 여성, 노동자, 농민 등이 참정권을 얻으려고 꾸준히 투쟁했다고 해요. 사례의 여성 선거권도 그 뒤의 별개 변화라서 한 차례의 확대로 설명할 수 없어요.",
+    "사례에는 경제 성장이 원인으로 나오지 않고, 단체들의 요구가 법 개정으로 이어졌어요. 교과서도 시민 혁명과 참정권 운동 같은 시민들의 노력으로 확대되었다고 설명해요.",
+    "사례에서 법 개정을 이끈 것은 국제 사회의 권고가 아니라 투표권을 달라는 여성들의 요구예요. 교과서에도 국제 사회의 권고로 권리가 확대되었다는 설명은 없어요.",
+    "정답. 여성 단체들이 행진과 토론회로 투표권을 요구한 뒤 법이 바뀌어 선거권을 얻었으므로, 자유와 권리는 시민들의 요구와 활동으로 확대되어 왔다고 볼 수 있어요."
+   ],
+   "detail": "교과서 p.170은 민주주의의 역사를 시민들이 평등하게 누려야 할 자유와 권리가 확대되어 온 과정이라고 설명해요. 이러한 확대는 근대 시민 혁명, 여성 참정권 운동, 흑인 참정권 운동 등 시민들의 노력으로 이루어졌어요. 사례에서 투표권을 요구하는 행진과 토론회가 이어진 뒤 법이 바뀐 순서가 이 설명과 같아요.",
+   "tip": "권리의 확대는 시민들의 요구와 활동에서 시작!",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "멈추지 않는 민주주의의 발전(p.170)",
+     "text": "민주주의의 역사는 인간으로서 존엄한 가치를 지닌 시민들이 공동체의 주인으로서 평등하게 누려야 할 자유와 권리가 확대되어 온 과정이에요. 이러한 확대는 근대 시민 혁명, 여성 참정권 운동, 흑인 참정권 운동 등 시민들의 노력으로 이루어졌어요. 앞으로도 우리는 시민들의 노력으로 확대되어 온 자유와 권리를 잘 지켜 나가야 하며, 모든 사람이 실질적으로 권리를 누리며 살아갈 수 있도록 끊임없이 민주주의를 발전시켜 나가야 해요."
+    }
+   ],
+   "passageTitle": "사례(가상)",
+   "passage": "가상의 한 나라에서 여성은 오랫동안 투표할 수 없었다. 여성 단체들은 거리 행진과 토론회를 이어 가며 투표권을 달라고 요구했고, 몇 해 뒤 법이 바뀌어 성인 여성도 선거에 참여할 수 있게 되었다."
+  },
+  {
+   "id": "u9-Q20-b",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "시민의 노력으로 확대된 자유와 권리",
+   "source": "교과서 p.170",
+   "question": "다음 보고서를 바탕으로 앞으로의 민주주의 발전 방향을 제안할 때 가장 알맞은 것은?",
+   "choices": [
+    "이미 확대된 권리를 지키기보다 새로운 권리를 늘려 가는 데 중점을 둔다.",
+    "확대된 권리를 지키면서 모두가 실질적으로 누리도록 보완하는 데 중점을 둔다.",
+    "법에 권리가 정해져 있는지를 점검하고 확인하는 데 중점을 둔다.",
+    "권리를 보장하는 제도를 한 차례 정비한 뒤 변화 없이 그대로 유지하는 데 중점을 둔다.",
+    "실질적으로 누리게 하는 일을 시민 각자의 노력에 맡기는 데 중점을 둔다."
+   ],
+   "answer": 2,
+   "explanation": "법으로 보장된 권리를 실제로 누리지 못하는 주민이 있으므로, 확대된 권리를 지키면서 모두가 실질적으로 누리도록 계속 보완해야 해요.",
+   "choiceExplanations": [
+    "보고서는 법으로 보장된 권리를 실제로 누리지 못하는 주민이 있다고 해요. 교과서도 시민들의 노력으로 확대된 자유와 권리를 잘 지켜 나가야 한다고 하므로 지키는 일을 뒤로 미룰 수 없어요.",
+    "정답. 법으로 보장된 권리를 실제로 누리지 못하는 주민이 있으므로, 확대된 권리를 지키면서 모두가 실질적으로 누리도록 계속 보완해야 해요.",
+    "보고서의 문제는 법에 권리가 없다는 것이 아니라 법에 있어도 이동이 불편한 주민이 실제로 누리지 못한다는 점이에요. 교과서는 모든 사람이 실질적으로 권리를 누리게 하라고 설명해요.",
+    "보고서에서 보듯 제도가 있어도 실제로 누리지 못하는 주민이 생겨요. 교과서는 민주주의를 끊임없이 발전시켜 나가야 한다고 설명하므로 한 번 정비하고 멈출 수 없어요.",
+    "이동이 불편한 주민이 투표소에 가기 어려운 것은 개인의 노력만으로 해결하기 어려운 문제예요. 교과서는 모든 사람이 실질적으로 권리를 누릴 수 있도록 민주주의를 발전시키라고 설명해요."
+   ],
+   "detail": "교과서 p.170은 시민들의 노력으로 확대되어 온 자유와 권리를 잘 지켜 나가야 하며, 모든 사람이 실질적으로 권리를 누리며 살아갈 수 있도록 끊임없이 민주주의를 발전시켜야 한다고 설명해요. 보고서에서는 법에 투표권이 있어도 이동이 불편한 주민이 투표에 참여하지 못했으므로, 권리가 법에 있는 것과 실질적으로 누리는 것은 다르다는 점을 알 수 있어요. 그래서 권리를 지키는 일과 모두가 누리게 하는 일을 함께 이어 가야 해요.",
+   "tip": "지키기 + 실질적으로 누리게 하기 = 끊임없는 발전!",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "멈추지 않는 민주주의의 발전(p.170)",
+     "text": "민주주의의 역사는 인간으로서 존엄한 가치를 지닌 시민들이 공동체의 주인으로서 평등하게 누려야 할 자유와 권리가 확대되어 온 과정이에요. 이러한 확대는 근대 시민 혁명, 여성 참정권 운동, 흑인 참정권 운동 등 시민들의 노력으로 이루어졌어요. 앞으로도 우리는 시민들의 노력으로 확대되어 온 자유와 권리를 잘 지켜 나가야 하며, 모든 사람이 실질적으로 권리를 누리며 살아갈 수 있도록 끊임없이 민주주의를 발전시켜 나가야 해요."
+    }
+   ],
+   "passageTitle": "보고서 일부(가상)",
+   "passage": "우리 지역에서는 법으로 모든 성인에게 투표권이 보장되어 있다. 그런데 조사해 보니 몸이 불편해 투표소까지 이동하기 어려운 주민 가운데 상당수가 최근 선거에 참여하지 못했다."
+  },
+  {
+   "id": "u9-Q21-a",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "자연권 사상과 사회 계약설",
+   "source": "교과서 p.169",
+   "question": "(가), (나) 발언의 바탕이 되는 사상을 바르게 연결한 것은?",
+   "choices": [
+    "(가) 사회 계약설 - (나) 자연권 사상",
+    "(가) 자연권 사상 - (나) 대의 민주주의",
+    "(가) 자연권 사상 - (나) 사회 계약설",
+    "(가) 대의 민주주의 - (나) 사회 계약설",
+    "(가) 사회 계약설 - (나) 대의 민주주의"
+   ],
+   "answer": 3,
+   "explanation": "(가)는 태어나면서부터 빼앗길 수 없는 권리를 가진다는 자연권 사상, (나)는 권리를 지키려는 사람들의 합의로 공동체의 규칙을 만들었다는 사회 계약설이에요.",
+   "choiceExplanations": [
+    "(가)는 권리를 누가 주는 것이 아니라 사람으로 태어났다는 이유만으로 가진다는 말이라 자연권 사상이고, (나)는 합의로 규칙을 만든다는 말이라 사회 계약설이에요. 둘이 서로 바뀌었어요.",
+    "(나)는 대표를 뽑아 맡긴다는 내용이 없고, 구성원들이 권리를 지키려고 합의해 규칙을 만들었다는 내용이라 사회 계약설과 이어져요.",
+    "정답. (가)는 태어나면서부터 빼앗길 수 없는 권리를 가진다는 자연권 사상, (나)는 권리를 지키려는 사람들의 합의로 공동체의 규칙을 만들었다는 사회 계약설이에요.",
+    "(가)는 정치 형태가 아니라 누구에게도 빼앗길 수 없는 권리를 사람이 태어날 때부터 가진다는 말이라 자연권 사상이에요.",
+    "(가)는 합의가 아니라 태어날 때부터 가진 권리를 말하고, (나)는 대표를 통한 참여가 아니라 합의로 만든 규칙을 말해요. 둘 다 짝이 맞지 않아요."
+   ],
+   "detail": "교과서 p.169의 용어 풀이에서 자연권 사상은 모든 인간이 태어나면서부터 누구에게도 빼앗길 수 없는 기본적인 권리를 부여받았다는 생각이고, 사회 계약설은 국가가 자연권을 보장받으려는 개인들의 합의로 만들어졌다는 생각이에요. 이 두 사상은 근대 시민 혁명에 영향을 주었어요. 발언이 권리가 어디서 오는지를 말하는지, 공동체나 규칙을 어떻게 세웠는지를 말하는지를 구분하면 짝지을 수 있어요. (가)는 사람으로 태어났다는 이유만으로 권리를 가진다고 하므로 자연권 사상이고, (나)는 친구들이 권리를 지키려고 합의해 규칙을 만들었다고 하므로 사회 계약설이에요.",
+   "tip": "태어날 때부터 가진 권리=자연권, 권리를 지키려는 합의=사회 계약!",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "용어 풀이(p.169)",
+     "head": [
+      "용어",
+      "뜻"
+     ],
+     "rows": [
+      [
+       "자연권 사상",
+       "모든 인간은 태어나면서부터 누구에게도 빼앗길 수 없는 기본적인 권리를 부여받았다는 사상"
+      ],
+      [
+       "사회 계약설",
+       "국가는 자연권을 보장받으려는 개인들의 합의로 만들어졌다는 사상"
+      ],
+      [
+       "대의 민주주의",
+       "시민들이 선출한 대표를 통해 정치과정에 참여하는 정치 형태"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "학생 발언(가상)",
+   "passage": "(가) 나는 누가 허락해서가 아니라 사람으로 태어났다는 이유만으로 안전하게 살 권리를 가지고 있어요. 이 권리는 아무도 빼앗을 수 없어요.\n(나) 우리 학급의 규칙은 선생님이 일방적으로 정한 것이 아니에요. 서로의 권리를 지키려고 친구들이 모여 합의해서 만든 약속이기 때문에 모두가 지켜야 해요."
+  },
+  {
+   "id": "u9-Q21-b",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "자연권 사상과 사회 계약설",
+   "source": "교과서 p.169",
+   "question": "(가), (나)의 생각과 관련된 사상을 바르게 연결한 것은?",
+   "choices": [
+    "(가) 자연권 사상 - (나) 사회 계약설",
+    "(가) 사회 계약설 - (나) 직접 민주주의",
+    "(가) 직접 민주주의 - (나) 자연권 사상",
+    "(가) 사회 계약설 - (나) 자연권 사상",
+    "(가) 자연권 사상 - (나) 직접 민주주의"
+   ],
+   "answer": 4,
+   "explanation": "(가)는 구성원의 합의로 공동의 질서와 기구를 만들었다는 사회 계약설, (나)는 태어날 때부터 빼앗길 수 없는 권리를 가진다는 자연권 사상이에요.",
+   "choiceExplanations": [
+    "(가)는 사람들이 약속을 맺어 공동의 질서와 기구를 만들었다는 내용이라 사회 계약설이고, (나)는 태어날 때부터 가진 권리를 말해 자연권 사상이에요. 둘이 서로 바뀌었어요.",
+    "(나)는 시민이 직접 참여해 결정한다는 내용이 없어요. 어떤 처지에서도 태어날 때부터 누구도 뺏을 수 없는 권리를 가진다는 말이라 자연권 사상이에요.",
+    "(가)는 시민이 직접 결정에 참여하는 방식이 아니라 마을 사람들이 합의로 공동의 질서와 기구를 만든 내용이라 사회 계약설이에요.",
+    "정답. (가)는 구성원의 합의로 공동의 질서와 기구를 만들었다는 사회 계약설, (나)는 태어날 때부터 빼앗길 수 없는 권리를 가진다는 자연권 사상이에요.",
+    "(가)는 태어날 때부터 가진 권리가 아니라 합의로 질서를 만든 내용이고, (나)는 직접 참여가 아니라 빼앗길 수 없는 권리를 말한 내용이에요. 둘 다 짝이 맞지 않아요."
+   ],
+   "detail": "교과서 p.169의 용어 풀이에서 자연권 사상은 모든 인간이 태어나면서부터 누구에게도 빼앗길 수 없는 기본적인 권리를 부여받았다는 생각이고, 사회 계약설은 국가가 자연권을 보장받으려는 개인들의 합의로 만들어졌다는 생각이에요. 이 두 사상은 근대 시민 혁명에 영향을 주었어요. 발언이 권리가 어디서 오는지를 말하는지, 공동체나 규칙을 어떻게 세웠는지를 말하는지를 구분하면 짝지을 수 있어요. (가)는 마을 사람들이 서로의 생명과 재산을 지키려고 약속해 질서와 기구를 만들었다고 하므로 사회 계약설이고, (나)는 어떤 처지든 태어날 때부터 자유롭게 생각할 권리가 있다고 하므로 자연권 사상이에요.",
+   "tip": "합의로 만든 질서=사회 계약, 태어날 때부터 가진 권리=자연권!",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "용어 풀이(p.169)",
+     "head": [
+      "용어",
+      "뜻"
+     ],
+     "rows": [
+      [
+       "자연권 사상",
+       "모든 인간은 태어나면서부터 누구에게도 빼앗길 수 없는 기본적인 권리를 부여받았다는 사상"
+      ],
+      [
+       "사회 계약설",
+       "국가는 자연권을 보장받으려는 개인들의 합의로 만들어졌다는 사상"
+      ],
+      [
+       "대의 민주주의",
+       "시민들이 선출한 대표를 통해 정치과정에 참여하는 정치 형태"
+      ]
+     ]
+    }
+   ],
+   "passageTitle": "사례",
+   "passage": "(가) 한 마을 사람들은 서로의 생명과 재산을 지키려고 의논해 공동의 질서를 세우고, 그 질서를 지킬 기구를 두기로 약속했다. 마을의 기구는 이 약속에서 나왔다.\n(나) 한 학생은 “나는 어떤 나라에서 어떤 처지로 태어났든 자유롭게 생각할 권리가 있어. 누구도 이 권리를 뺏을 수 없어.”라고 말했다."
+  },
+  {
    "id": "u9-S01-a",
    "slot": "S01",
    "type": "essay",

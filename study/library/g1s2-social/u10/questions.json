@@ -1984,6 +1984,410 @@
      "text": "일정한 지역에 사는 주민들이 그 지역의 일을 스스로 처리하는 것이 지방 자치예요(교과서 p.193)."
     }
    ]
+  },
+  {
+   "id": "u10-Q17-a",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "피선거권·정당 가입 나이(표 합답)",
+   "source": "교과서 p.185",
+   "question": "표는 2023년에 정치 활동을 하려는 청소년의 나이와 계획을 나타낸 가상의 자료이다. 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡",
+    "㉡, ㉢",
+    "㉠, ㉣",
+    "㉢, ㉣",
+    "㉡, ㉣"
+   ],
+   "answer": 3,
+   "explanation": "㉠은 17세가 정당에 가입할 수 있는 나이에 해당하고 ㉣은 가입 나이를 낮춘 까닭을 바르게 설명했으므로 옳은 것은 ㉠, ㉣이에요.",
+   "choiceExplanations": [
+    "㉡은 옳지 않은 설명이에요. (나)는 15세로 정당에 가입할 수 있는 16세 이상에 이르지 못했어요. ㉣도 옳은 설명인데 빠졌어요. 정당에 가입할 수 있는 나이를 낮춘 것은 18세의 후보자가 정당의 추천을 받아 선거에 나갈 수 있게 하려는 것이므로 옳은 설명이에요.",
+    "㉡, ㉢은 옳지 않은 설명이에요. (나)는 15세로 정당에 가입할 수 있는 16세 이상에 이르지 못했어요. (다)는 17세로 지방 선거에 후보자로 나갈 수 있는 18세 이상에 이르지 못했어요. ㉠, ㉣도 옳은 설명인데 빠졌어요. (가)는 17세로 정당에 가입할 수 있는 16세 이상이므로 옳은 설명이에요. 정당에 가입할 수 있는 나이를 낮춘 것은 18세의 후보자가 정당의 추천을 받아 선거에 나갈 수 있게 하려는 것이므로 옳은 설명이에요.",
+    "정답. ㉠은 17세가 정당에 가입할 수 있는 나이에 해당하고 ㉣은 가입 나이를 낮춘 까닭을 바르게 설명했으므로 옳은 것은 ㉠, ㉣이에요.",
+    "㉢은 옳지 않은 설명이에요. (다)는 17세로 지방 선거에 후보자로 나갈 수 있는 18세 이상에 이르지 못했어요. ㉠도 옳은 설명인데 빠졌어요. (가)는 17세로 정당에 가입할 수 있는 16세 이상이므로 옳은 설명이에요.",
+    "㉡은 옳지 않은 설명이에요. (나)는 15세로 정당에 가입할 수 있는 16세 이상에 이르지 못했어요. ㉠도 옳은 설명인데 빠졌어요. (가)는 17세로 정당에 가입할 수 있는 16세 이상이므로 옳은 설명이에요."
+   ],
+   "detail": "2022년 1월부터 18세 이상이면 국회 의원 선거와 지방 선거에 출마할 수 있고, 16세 이상이면 정당에 가입할 수 있어요(교과서 p.185). (가)는 17세로 16세 이상이므로 정당에 가입할 수 있지만 (나)는 15세여서 나이가 모자라요. (다)는 17세이므로 선거에 출마할 수 있는 18세에 이르지 못했어요. 가입 나이가 낮아진 까닭은 18세 후보자가 정당의 추천을 받아 선거에 나갈 수 있게 하려는 것이어서 ㉣도 옳아요. 활동마다 필요한 나이를 먼저 정리한 뒤 표의 나이와 맞춰 보세요.",
+   "tip": "출마는 18세 이상, 정당 가입은 16세 이상.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "피선거권·정당 가입 나이",
+     "text": "2022년 1월부터 18세 이상의 국민은 국회 의원 선거와 지방 선거에 출마할 수 있고, 16세 이상의 청소년은 정당에 가입할 수 있어요. 정당에 가입할 수 있는 나이가 낮아진 것은 18세의 후보자가 정당의 추천을 받아 선거에 나갈 수 있도록 하기 위해서예요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "보기",
+   "passage": "〈보기〉\n㉠ (가)는 정당에 가입할 수 있다.\n㉡ (나)는 정당에 가입할 수 있다.\n㉢ (다)는 올해 지방 선거에 후보자로 나갈 수 있다.\n㉣ 정당에 가입할 수 있는 나이가 낮아진 것은 18세의 후보자가 정당의 추천을 받아 선거에 나갈 수 있게 하기 위해서이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 444 152' width='444' height='152' font-family='sans-serif'><rect width='444' height='152' fill='#fff'/><rect x='2' y='2' width='56' height='32' fill='#e8eff7' stroke='#555'/><text x='30.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>기호</text><rect x='58' y='2' width='70' height='32' fill='#e8eff7' stroke='#555'/><text x='93.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>나이</text><rect x='128' y='2' width='314' height='32' fill='#e8eff7' stroke='#555'/><text x='285.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>올해의 계획</text><rect x='2' y='34' width='56' height='32' fill='#fff' stroke='#555'/><text x='30.0' y='55.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(가)</text><rect x='58' y='34' width='70' height='32' fill='#fff' stroke='#555'/><text x='67' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>17세</text><rect x='128' y='34' width='314' height='32' fill='#fff' stroke='#555'/><text x='137' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>○○당에 가입하려고 입당 원서를 낸다.</text><rect x='2' y='66' width='56' height='32' fill='#fff' stroke='#555'/><text x='30.0' y='87.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(나)</text><rect x='58' y='66' width='70' height='32' fill='#fff' stroke='#555'/><text x='67' y='87.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>15세</text><rect x='128' y='66' width='314' height='32' fill='#fff' stroke='#555'/><text x='137' y='87.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>◇◇당에 가입하려고 입당 원서를 낸다.</text><rect x='2' y='98' width='56' height='50' fill='#fff' stroke='#555'/><text x='30.0' y='128.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(다)</text><rect x='58' y='98' width='70' height='50' fill='#fff' stroke='#555'/><text x='67' y='128.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>17세</text><rect x='128' y='98' width='314' height='50' fill='#fff' stroke='#555'/><text x='137' y='119.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>올해 열리는 시장 선거에 후보자로 나가려고</text><text x='137' y='137.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>한다.</text></svg>",
+    "caption": "2023년 청소년의 나이와 계획(가상의 자료, 모식도)"
+   }
+  },
+  {
+   "id": "u10-Q17-b",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "피선거권·정당 가입 나이(표 합답)",
+   "source": "교과서 p.185",
+   "question": "표는 2023년에 정치 활동을 하려는 청소년의 나이와 계획을 나타낸 가상의 자료이다. 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡, ㉢",
+    "㉡, ㉢, ㉣",
+    "㉠, ㉢, ㉣",
+    "㉠, ㉡",
+    "㉠, ㉡, ㉣"
+   ],
+   "answer": 5,
+   "explanation": "㉠은 출마, ㉡은 정당 가입, ㉣은 가입과 출마에 필요한 나이를 모두 채웠으므로 옳은 것은 ㉠, ㉡, ㉣이에요.",
+   "choiceExplanations": [
+    "㉢은 옳지 않은 설명이에요. (다)는 17세로 선거에 후보자로 나갈 수 있는 18세 이상이 아니에요. ㉣도 옳은 설명인데 빠졌어요. (라)는 20세로 정당에 가입할 수 있는 16세 이상이고 선거에 출마할 수 있는 18세 이상이므로 옳은 설명이에요.",
+    "㉢은 옳지 않은 설명이에요. (다)는 17세로 선거에 후보자로 나갈 수 있는 18세 이상이 아니에요. ㉠도 옳은 설명인데 빠졌어요. (가)는 18세로 선거에 출마할 수 있는 18세 이상이므로 옳은 설명이에요.",
+    "㉢은 옳지 않은 설명이에요. (다)는 17세로 선거에 후보자로 나갈 수 있는 18세 이상이 아니에요. ㉡도 옳은 설명인데 빠졌어요. (나)는 16세로 정당에 가입할 수 있는 16세 이상이므로 옳은 설명이에요.",
+    "㉣도 옳은 설명인데 빠졌어요. (라)는 20세로 정당에 가입할 수 있는 16세 이상이고 선거에 출마할 수 있는 18세 이상이므로 옳은 설명이에요.",
+    "정답. ㉠은 출마, ㉡은 정당 가입, ㉣은 가입과 출마에 필요한 나이를 모두 채웠으므로 옳은 것은 ㉠, ㉡, ㉣이에요."
+   ],
+   "detail": "교과서 p.185에 따르면 2022년 1월부터 18세 이상이면 국회 의원 선거와 지방 선거에 출마할 수 있고, 16세 이상이면 정당에 가입할 수 있어요. (가)는 18세이므로 군 의회 의원 선거에 나갈 수 있고, (나)는 16세이므로 정당에 가입할 수 있으며, (라)는 20세이므로 가입과 출마가 모두 가능해요. 반면 (다)는 17세여서 국회 의원 선거에 후보자로 나갈 수 없으므로 ㉢은 틀려요. 출마와 정당 가입은 필요한 나이가 같지 않다는 점을 구분하세요.",
+   "tip": "출마는 18세 이상, 정당 가입은 16세 이상.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "피선거권·정당 가입 나이",
+     "text": "2022년 1월부터 18세 이상의 국민은 국회 의원 선거와 지방 선거에 출마할 수 있고, 16세 이상의 청소년은 정당에 가입할 수 있어요. 정당에 가입할 수 있는 나이가 낮아진 것은 18세의 후보자가 정당의 추천을 받아 선거에 나갈 수 있도록 하기 위해서예요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "보기",
+   "passage": "〈보기〉\n㉠ (가)는 군 의회 의원 선거에 후보자로 나갈 수 있다.\n㉡ (나)는 정당에 가입할 수 있다.\n㉢ (다)는 국회 의원 선거에 후보자로 나갈 수 있다.\n㉣ (라)는 정당에 가입할 수 있고 시장 선거에도 후보자로 나갈 수 있다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 444 220' width='444' height='220' font-family='sans-serif'><rect width='444' height='220' fill='#fff'/><rect x='2' y='2' width='56' height='32' fill='#e8eff7' stroke='#555'/><text x='30.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>기호</text><rect x='58' y='2' width='70' height='32' fill='#e8eff7' stroke='#555'/><text x='93.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>나이</text><rect x='128' y='2' width='314' height='32' fill='#e8eff7' stroke='#555'/><text x='285.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>올해의 계획</text><rect x='2' y='34' width='56' height='50' fill='#fff' stroke='#555'/><text x='30.0' y='64.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(가)</text><rect x='58' y='34' width='70' height='50' fill='#fff' stroke='#555'/><text x='67' y='64.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>18세</text><rect x='128' y='34' width='314' height='50' fill='#fff' stroke='#555'/><text x='137' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>△△군 의회 의원을 뽑는 선거에 후보자로</text><text x='137' y='73.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>나가려고 한다.</text><rect x='2' y='84' width='56' height='32' fill='#fff' stroke='#555'/><text x='30.0' y='105.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(나)</text><rect x='58' y='84' width='70' height='32' fill='#fff' stroke='#555'/><text x='67' y='105.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>16세</text><rect x='128' y='84' width='314' height='32' fill='#fff' stroke='#555'/><text x='137' y='105.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>정당에 가입하려고 한다.</text><rect x='2' y='116' width='56' height='50' fill='#fff' stroke='#555'/><text x='30.0' y='146.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(다)</text><rect x='58' y='116' width='70' height='50' fill='#fff' stroke='#555'/><text x='67' y='146.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>17세</text><rect x='128' y='116' width='314' height='50' fill='#fff' stroke='#555'/><text x='137' y='137.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>올해 열리는 국회 의원 선거에 후보자로</text><text x='137' y='155.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>나가려고 한다.</text><rect x='2' y='166' width='56' height='50' fill='#fff' stroke='#555'/><text x='30.0' y='196.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(라)</text><rect x='58' y='166' width='70' height='50' fill='#fff' stroke='#555'/><text x='67' y='196.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>20세</text><rect x='128' y='166' width='314' height='50' fill='#fff' stroke='#555'/><text x='137' y='187.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>정당에 가입한 뒤 올해 열리는 시장 선거에</text><text x='137' y='205.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>후보자로 나가려고 한다.</text></svg>",
+    "caption": "2023년 청소년·청년의 나이와 계획(가상의 자료, 모식도)"
+   }
+  },
+  {
+   "id": "u10-Q18-a",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "선거권 나이의 변화(표 해석 합답)",
+   "source": "교과서 p.185",
+   "question": "표는 우리나라에서 선거권을 가지는 나이의 변화를 나타낸 것이다(각 나이는 표의 해부터 나이가 다시 바뀌는 해 전까지 적용된다). 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉢, ㉣",
+    "㉠, ㉡, ㉣",
+    "㉡, ㉢, ㉣",
+    "㉡, ㉢",
+    "㉢, ㉣"
+   ],
+   "answer": 1,
+   "explanation": "㉠은 표의 추세, ㉢은 2010년의 19세 기준, ㉣은 청소년 참여 기회 확대를 바르게 설명했으므로 옳은 것은 ㉠, ㉢, ㉣이에요.",
+   "choiceExplanations": [
+    "정답. ㉠은 표의 추세, ㉢은 2010년의 19세 기준, ㉣은 청소년 참여 기회 확대를 바르게 설명했으므로 옳은 것은 ㉠, ㉢, ㉣이에요.",
+    "㉡은 옳지 않은 설명이에요. 1950년에는 1948년에 정해진 21세 기준이 적용되므로, 선거일에 20세였던 갑은 투표할 수 없었어요. ㉢도 옳은 설명인데 빠졌어요. 2010년에는 2005년에 정해진 19세 기준이 적용되므로, 선거일에 19세였던 을은 투표할 수 있었어요.",
+    "㉡은 옳지 않은 설명이에요. 1950년에는 1948년에 정해진 21세 기준이 적용되므로, 선거일에 20세였던 갑은 투표할 수 없었어요. ㉠도 옳은 설명인데 빠졌어요. 표에서 21세, 20세, 19세, 18세로 선거권을 가지는 나이가 계속 낮아졌으므로 옳은 설명이에요.",
+    "㉡은 옳지 않은 설명이에요. 1950년에는 1948년에 정해진 21세 기준이 적용되므로, 선거일에 20세였던 갑은 투표할 수 없었어요. ㉠, ㉣도 옳은 설명인데 빠졌어요. 표에서 21세, 20세, 19세, 18세로 선거권을 가지는 나이가 계속 낮아졌으므로 옳은 설명이에요. 선거권 나이가 낮아지면서 청소년도 정치과정에 참여할 수 있는 기회가 늘어났으므로 옳은 설명이에요.",
+    "㉠도 옳은 설명인데 빠졌어요. 표에서 21세, 20세, 19세, 18세로 선거권을 가지는 나이가 계속 낮아졌으므로 옳은 설명이에요."
+   ],
+   "detail": "표를 보면 선거권을 가지는 나이는 1948년 21세, 1960년 20세, 2005년 19세, 2020년 18세로 바뀌었고, 각 나이는 표의 해부터 나이가 다시 바뀌는 해 전까지 적용돼요(교과서 p.185). 1950년에는 21세 기준이 적용되므로 20세인 갑은 투표할 수 없고, 2010년에는 19세 기준이 적용되므로 19세인 을은 투표할 수 있어요. 선거권 나이가 낮아지면서 청소년도 정치과정에 참여할 수 있는 기회가 늘어났다는 점도 교과서에 나와요. 인물마다 선거가 있던 해에 어떤 나이 기준이 적용되는지 표에서 먼저 찾으세요.",
+   "tip": "선거가 있던 해에 적용되는 나이 기준을 표에서 찾기.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "선거권 나이의 변화",
+     "text": "우리나라의 선거권 나이는 1948년 21세, 1960년 20세, 2005년 19세, 2020년 18세로 낮아졌어요. 선거권·피선거권·정당 가입 나이가 낮아지면서 청소년도 교육, 복지 등 청소년에게 영향을 미치는 영역에 정치적 의견을 표현하고, 정치과정에 참여할 수 있는 기회가 늘어났어요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "보기",
+   "passage": "〈보기〉\n㉠ 표의 기간 동안 선거권을 가지는 나이는 계속 낮아졌다.\n㉡ 1950년의 선거일에 20세였던 갑은 그 선거에서 투표할 수 있었다.\n㉢ 2010년의 선거일에 19세였던 을은 그 선거에서 투표할 수 있었다.\n㉣ 선거권을 가지는 나이가 낮아지면서 청소년이 정치과정에 참여할 수 있는 기회가 늘어났다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 444 166' width='444' height='166' font-family='sans-serif'><rect width='444' height='166' fill='#fff'/><rect x='2' y='2' width='200' height='32' fill='#e8eff7' stroke='#555'/><text x='102.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>적용이 시작된 해</text><rect x='202' y='2' width='240' height='32' fill='#e8eff7' stroke='#555'/><text x='322.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>선거권을 가지는 나이</text><rect x='2' y='34' width='200' height='32' fill='#fff' stroke='#555'/><text x='102.0' y='55.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>1948년</text><rect x='202' y='34' width='240' height='32' fill='#fff' stroke='#555'/><text x='211' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>21세</text><rect x='2' y='66' width='200' height='32' fill='#fff' stroke='#555'/><text x='102.0' y='87.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>1960년</text><rect x='202' y='66' width='240' height='32' fill='#fff' stroke='#555'/><text x='211' y='87.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>20세</text><rect x='2' y='98' width='200' height='32' fill='#fff' stroke='#555'/><text x='102.0' y='119.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>2005년</text><rect x='202' y='98' width='240' height='32' fill='#fff' stroke='#555'/><text x='211' y='119.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>19세</text><rect x='2' y='130' width='200' height='32' fill='#fff' stroke='#555'/><text x='102.0' y='151.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>2020년</text><rect x='202' y='130' width='240' height='32' fill='#fff' stroke='#555'/><text x='211' y='151.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>18세</text></svg>",
+    "caption": "선거권을 가지는 나이의 변화(모식도)"
+   }
+  },
+  {
+   "id": "u10-Q18-b",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "선거권 나이의 변화(표 해석 합답)",
+   "source": "교과서 p.185",
+   "question": "표는 우리나라에서 선거권을 가지는 나이의 변화를 나타낸 것이다(각 나이는 표의 해부터 나이가 다시 바뀌는 해 전까지 적용된다). 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡",
+    "㉡, ㉢",
+    "㉡, ㉣",
+    "㉠, ㉢",
+    "㉢, ㉣"
+   ],
+   "answer": 4,
+   "explanation": "㉠은 1971년의 20세 기준, ㉢은 2022년의 18세 기준을 바르게 적용했으므로 옳은 것은 ㉠, ㉢이에요.",
+   "choiceExplanations": [
+    "㉡은 옳지 않은 설명이에요. 2018년에는 2005년에 정해진 19세 기준이 적용되므로, 선거일에 18세였던 정은 투표할 수 없었어요. ㉢도 옳은 설명인데 빠졌어요. 2022년에는 2020년에 정해진 18세 기준이 적용되므로, 선거일에 18세였던 무는 투표할 수 있었어요.",
+    "㉡은 옳지 않은 설명이에요. 2018년에는 2005년에 정해진 19세 기준이 적용되므로, 선거일에 18세였던 정은 투표할 수 없었어요. ㉠도 옳은 설명인데 빠졌어요. 1971년에는 1960년에 정해진 20세 기준이 적용되므로, 선거일에 20세였던 병은 투표할 수 있었어요.",
+    "㉡, ㉣은 옳지 않은 설명이에요. 2018년에는 2005년에 정해진 19세 기준이 적용되므로, 선거일에 18세였던 정은 투표할 수 없었어요. 선거권 나이가 낮아지면서 청소년이 정치과정에 참여할 수 있는 기회가 오히려 늘어났어요. ㉠, ㉢도 옳은 설명인데 빠졌어요. 1971년에는 1960년에 정해진 20세 기준이 적용되므로, 선거일에 20세였던 병은 투표할 수 있었어요. 2022년에는 2020년에 정해진 18세 기준이 적용되므로, 선거일에 18세였던 무는 투표할 수 있었어요.",
+    "정답. ㉠은 1971년의 20세 기준, ㉢은 2022년의 18세 기준을 바르게 적용했으므로 옳은 것은 ㉠, ㉢이에요.",
+    "㉣은 옳지 않은 설명이에요. 선거권 나이가 낮아지면서 청소년이 정치과정에 참여할 수 있는 기회가 오히려 늘어났어요. ㉠도 옳은 설명인데 빠졌어요. 1971년에는 1960년에 정해진 20세 기준이 적용되므로, 선거일에 20세였던 병은 투표할 수 있었어요."
+   ],
+   "detail": "표에서 1960년부터 20세 기준이, 2005년부터 19세 기준이, 2020년부터 18세 기준이 적용돼요(교과서 p.185). 1971년에는 20세 기준이 적용되므로 20세인 병은 투표할 수 있고, 2022년에는 18세 기준이 적용되므로 18세인 무도 투표할 수 있어요. 하지만 2018년에는 아직 19세 기준이어서 18세인 정은 투표할 수 없어요. 또 나이가 낮아지면서 청소년이 정치과정에 참여할 기회는 줄어든 것이 아니라 늘어났어요. 인물이 있던 해에 적용되는 나이 기준을 표에서 찾아 비교하세요.",
+   "tip": "선거가 있던 해에 적용되는 나이 기준을 표에서 찾기.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "선거권 나이의 변화",
+     "text": "우리나라의 선거권 나이는 1948년 21세, 1960년 20세, 2005년 19세, 2020년 18세로 낮아졌어요. 선거권·피선거권·정당 가입 나이가 낮아지면서 청소년도 교육, 복지 등 청소년에게 영향을 미치는 영역에 정치적 의견을 표현하고, 정치과정에 참여할 수 있는 기회가 늘어났어요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "보기",
+   "passage": "〈보기〉\n㉠ 1971년의 선거일에 20세였던 병은 그 선거에서 투표할 수 있었다.\n㉡ 2018년의 선거일에 18세였던 정은 그 선거에서 투표할 수 있었다.\n㉢ 2022년의 선거일에 18세였던 무는 그 선거에서 투표할 수 있었다.\n㉣ 선거권을 가지는 나이가 낮아진 것은 청소년이 정치과정에 참여할 기회를 줄이려는 것이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 444 166' width='444' height='166' font-family='sans-serif'><rect width='444' height='166' fill='#fff'/><rect x='2' y='2' width='200' height='32' fill='#e8eff7' stroke='#555'/><text x='102.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>적용이 시작된 해</text><rect x='202' y='2' width='240' height='32' fill='#e8eff7' stroke='#555'/><text x='322.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>선거권을 가지는 나이</text><rect x='2' y='34' width='200' height='32' fill='#fff' stroke='#555'/><text x='102.0' y='55.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>1948년</text><rect x='202' y='34' width='240' height='32' fill='#fff' stroke='#555'/><text x='211' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>21세</text><rect x='2' y='66' width='200' height='32' fill='#fff' stroke='#555'/><text x='102.0' y='87.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>1960년</text><rect x='202' y='66' width='240' height='32' fill='#fff' stroke='#555'/><text x='211' y='87.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>20세</text><rect x='2' y='98' width='200' height='32' fill='#fff' stroke='#555'/><text x='102.0' y='119.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>2005년</text><rect x='202' y='98' width='240' height='32' fill='#fff' stroke='#555'/><text x='211' y='119.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>19세</text><rect x='2' y='130' width='200' height='32' fill='#fff' stroke='#555'/><text x='102.0' y='151.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>2020년</text><rect x='202' y='130' width='240' height='32' fill='#fff' stroke='#555'/><text x='211' y='151.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>18세</text></svg>",
+    "caption": "선거권을 가지는 나이의 변화(모식도)"
+   }
+  },
+  {
+   "id": "u10-Q19-a",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "선거와 투표의 구분(사례 표 합답)",
+   "source": "교과서 p.184",
+   "question": "표는 학교에서 있었던 일을 나타낸 가상의 자료이다. 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡",
+    "㉡, ㉢",
+    "㉡, ㉣",
+    "㉢, ㉣",
+    "㉠, ㉢"
+   ],
+   "answer": 5,
+   "explanation": "(가)는 대표를 뽑는 선거이고 (나)는 찬성·반대를 정하는 투표이므로 옳은 것은 ㉠, ㉢이에요.",
+   "choiceExplanations": [
+    "㉡은 옳지 않은 설명이에요. (나)는 대표를 뽑는 일이 아니라 운동장 개방에 대한 찬성과 반대를 정하는 일이므로 선거가 아니에요. ㉢도 옳은 설명인데 빠졌어요. (나)는 찬성과 반대를 정하려고 투표용지에 뜻을 표시하는 일이므로 투표에 해당해 옳아요.",
+    "㉡은 옳지 않은 설명이에요. (나)는 대표를 뽑는 일이 아니라 운동장 개방에 대한 찬성과 반대를 정하는 일이므로 선거가 아니에요. ㉠도 옳은 설명인데 빠졌어요. (가)는 학생들을 대신할 대표를 뽑는 일이므로 선거에 해당해 옳아요.",
+    "㉡, ㉣은 옳지 않은 설명이에요. (나)는 대표를 뽑는 일이 아니라 운동장 개방에 대한 찬성과 반대를 정하는 일이므로 선거가 아니에요. 선거를 할 때에도 투표용지에 뜻을 표시하는 투표가 이루어져요. 선거와 투표가 서로 관련이 없다고 볼 수 없어요. ㉠, ㉢도 옳은 설명인데 빠졌어요. (가)는 학생들을 대신할 대표를 뽑는 일이므로 선거에 해당해 옳아요. (나)는 찬성과 반대를 정하려고 투표용지에 뜻을 표시하는 일이므로 투표에 해당해 옳아요.",
+    "㉣은 옳지 않은 설명이에요. 선거를 할 때에도 투표용지에 뜻을 표시하는 투표가 이루어져요. 선거와 투표가 서로 관련이 없다고 볼 수 없어요. ㉠도 옳은 설명인데 빠졌어요. (가)는 학생들을 대신할 대표를 뽑는 일이므로 선거에 해당해 옳아요.",
+    "정답. (가)는 대표를 뽑는 선거이고 (나)는 찬성·반대를 정하는 투표이므로 옳은 것은 ㉠, ㉢이에요."
+   ],
+   "detail": "교과서 p.184에서 선거는 대표를 뽑는 것이고, 투표는 선거를 하거나 찬성과 반대를 결정할 때 투표용지에 뜻을 표시하는 것이에요. (가)는 학생회장을 뽑는 일이므로 선거에 해당하고, 이때 투표용지에 표시하는 일도 투표에 속해요. (나)는 대표를 뽑는 것이 아니라 안건에 대한 찬성과 반대를 정하는 것이어서 선거가 아니라 투표예요. 그래서 ㉠, ㉢이 옳고 ㉡과 ㉣은 두 개념의 관계를 잘못 설명했어요.",
+   "tip": "대표를 뽑으면 선거, 투표용지에 뜻을 표시하는 일은 투표.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "선거와 투표",
+     "text": "선거는 대표를 뽑는 것이에요. 투표는 선거를 하거나 찬성과 반대를 결정할 때 투표용지에 자신의 뜻을 표시하는 것이에요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "보기",
+   "passage": "〈보기〉\n㉠ (가)는 학생들을 대신할 대표를 뽑는 것이므로 선거에 해당한다.\n㉡ (나)는 학생들을 대신할 대표를 뽑는 것이므로 선거에 해당한다.\n㉢ (나)에서 찬성과 반대의 뜻을 투표용지에 표시하는 것은 투표에 해당한다.\n㉣ (가)에서 투표용지에 뜻을 표시하는 일은 선거에 해당하므로 투표와는 관련이 없다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 444 138' width='444' height='138' font-family='sans-serif'><rect width='444' height='138' fill='#fff'/><rect x='2' y='2' width='56' height='32' fill='#e8eff7' stroke='#555'/><text x='30.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>기호</text><rect x='58' y='2' width='384' height='32' fill='#e8eff7' stroke='#555'/><text x='250.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>학교에서 있었던 일</text><rect x='2' y='34' width='56' height='50' fill='#fff' stroke='#555'/><text x='30.0' y='64.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(가)</text><rect x='58' y='34' width='384' height='50' fill='#fff' stroke='#555'/><text x='67' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>○○중학교 전교생이 전교 학생회장 후보 세 명 가운데 한</text><text x='67' y='73.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>명을 뽑으려고 투표용지에 표시하였다.</text><rect x='2' y='84' width='56' height='50' fill='#fff' stroke='#555'/><text x='30.0' y='114.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(나)</text><rect x='58' y='84' width='384' height='50' fill='#fff' stroke='#555'/><text x='67' y='105.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>○○중학교 전교생이 '점심시간에 운동장 개방' 안건에</text><text x='67' y='123.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>대한 찬성과 반대 가운데 하나를 투표용지에 표시하였다.</text></svg>",
+    "caption": "학교에서 있었던 일(가상의 자료, 모식도)"
+   }
+  },
+  {
+   "id": "u10-Q19-b",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "선거와 투표의 구분(사례 표 합답)",
+   "source": "교과서 p.184",
+   "question": "표는 학교에서 있었던 일을 나타낸 가상의 자료이다. 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡, ㉣",
+    "㉠, ㉡, ㉢",
+    "㉡, ㉢, ㉣",
+    "㉠, ㉣",
+    "㉡, ㉢"
+   ],
+   "answer": 2,
+   "explanation": "(가)는 투표, (나)는 선거이며 선거에서도 투표가 이루어지므로 옳은 것은 ㉠, ㉡, ㉢이에요.",
+   "choiceExplanations": [
+    "㉣은 옳지 않은 설명이에요. 찬성과 반대를 결정할 때 투표용지에 뜻을 표시하는 것은 투표예요. 선거는 대표를 뽑는 것이에요. ㉢도 옳은 설명인데 빠졌어요. 선거를 할 때에도 투표용지에 뜻을 표시하는 투표가 이루어지므로 옳아요.",
+    "정답. (가)는 투표, (나)는 선거이며 선거에서도 투표가 이루어지므로 옳은 것은 ㉠, ㉡, ㉢이에요.",
+    "㉣은 옳지 않은 설명이에요. 찬성과 반대를 결정할 때 투표용지에 뜻을 표시하는 것은 투표예요. 선거는 대표를 뽑는 것이에요. ㉠도 옳은 설명인데 빠졌어요. (가)는 활동 요일을 바꾸는 안에 대한 찬성과 반대를 정하는 일이므로 선거가 아니라 투표에 해당해 옳아요.",
+    "㉣은 옳지 않은 설명이에요. 찬성과 반대를 결정할 때 투표용지에 뜻을 표시하는 것은 투표예요. 선거는 대표를 뽑는 것이에요. ㉡, ㉢도 옳은 설명인데 빠졌어요. (나)는 학급을 대표할 사람을 뽑는 일이므로 선거에 해당해 옳아요. 선거를 할 때에도 투표용지에 뜻을 표시하는 투표가 이루어지므로 옳아요.",
+    "㉠도 옳은 설명인데 빠졌어요. (가)는 활동 요일을 바꾸는 안에 대한 찬성과 반대를 정하는 일이므로 선거가 아니라 투표에 해당해 옳아요."
+   ],
+   "detail": "선거는 대표를 뽑는 것이고, 투표는 선거를 하거나 찬성·반대를 결정할 때 투표용지에 뜻을 표시하는 것이에요(교과서 p.184). (가)는 활동 요일을 바꾸는 안에 찬성과 반대를 정하는 것이므로 선거가 아니라 투표예요. (나)는 학급 회장을 뽑는 선거이면서, 그 과정에서 투표용지에 뜻을 표시하는 투표도 이루어져요. 따라서 ㉠, ㉡, ㉢이 옳고, 선거의 뜻을 바꾸어 설명한 ㉣만 틀려요.",
+   "tip": "대표를 뽑는 일=선거, 찬성·반대를 정하는 일=투표.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "선거와 투표",
+     "text": "선거는 대표를 뽑는 것이에요. 투표는 선거를 하거나 찬성과 반대를 결정할 때 투표용지에 자신의 뜻을 표시하는 것이에요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "보기",
+   "passage": "〈보기〉\n㉠ (가)는 찬성과 반대를 결정하는 것이므로 선거가 아니라 투표에 해당한다.\n㉡ (나)는 학급을 대표할 사람을 뽑는 것이므로 선거에 해당한다.\n㉢ (나)에서 투표용지에 뜻을 표시하는 일은 투표에 해당한다.\n㉣ 선거는 찬성과 반대를 결정할 때 투표용지에 뜻을 표시하는 것이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 444 156' width='444' height='156' font-family='sans-serif'><rect width='444' height='156' fill='#fff'/><rect x='2' y='2' width='56' height='32' fill='#e8eff7' stroke='#555'/><text x='30.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>기호</text><rect x='58' y='2' width='384' height='32' fill='#e8eff7' stroke='#555'/><text x='250.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>학교에서 있었던 일</text><rect x='2' y='34' width='56' height='68' fill='#fff' stroke='#555'/><text x='30.0' y='73.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(가)</text><rect x='58' y='34' width='384' height='68' fill='#fff' stroke='#555'/><text x='67' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>△△중학교 방송반 부원들이 '활동 요일을 월요일에서</text><text x='67' y='73.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>금요일로 바꾸는 안'에 대한 찬성과 반대를 투표용지에</text><text x='67' y='91.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>표시하였다.</text><rect x='2' y='102' width='56' height='50' fill='#fff' stroke='#555'/><text x='30.0' y='132.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(나)</text><rect x='58' y='102' width='384' height='50' fill='#fff' stroke='#555'/><text x='67' y='123.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>△△중학교 1학년 3반 학생들이 학급 회장 후보 두 명</text><text x='67' y='141.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>가운데 한 명을 뽑으려고 투표용지에 표시하였다.</text></svg>",
+    "caption": "학교에서 있었던 일(가상의 자료, 모식도)"
+   }
+  },
+  {
+   "id": "u10-Q20-a",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "지방 자치 단체의 창의적 정책(사례)",
+   "source": "교과서 p.193",
+   "question": "그림의 기사에 나타난 정책으로 기대할 수 있는 효과로 가장 적절한 것은?",
+   "choices": [
+    "범죄 예방과 교통안전 등 주민의 생활 안전에 도움이 된다.",
+    "지방 선거에 참여하는 주민의 투표율이 높아진다.",
+    "중앙 정부가 지역의 정책을 직접 결정하는 범위가 넓어진다.",
+    "지역 경제 활성화와 지역 홍보에 도움이 된다.",
+    "전국의 지방 자치 단체가 같은 캐릭터를 의무적으로 쓰게 된다."
+   ],
+   "answer": 4,
+   "explanation": "지역 특산물을 활용한 캐릭터를 만들어 쓰는 정책은 지역 경제 활성화와 지역 홍보에 도움이 돼요.",
+   "choiceExplanations": [
+    "범죄 예방과 교통안전 같은 생활 안전은 하나의 기둥에 안전 기능을 통합한 시설과 관련된 효과예요. 기사의 캐릭터 활용과는 관련이 없어요.",
+    "기사에는 선거나 주민의 참여에 관한 내용이 없어요. 캐릭터를 쓰는 정책에서 기대하는 효과로 보기 어려워요.",
+    "기사의 정책은 군이 지역 특산물을 살려 스스로 추진한 것이에요. 중앙 정부가 결정하는 범위가 넓어지는 모습과는 반대예요.",
+    "정답. 지역 특산물을 활용한 캐릭터를 만들어 쓰는 정책은 지역 경제 활성화와 지역 홍보에 도움이 돼요.",
+    "창의적인 정책은 지역의 특성을 살려 지방 자치 단체마다 다르게 펼쳐요. 기사의 캐릭터도 군의 특산물을 소재로 한 것이고, 모든 지방 자치 단체가 같은 캐릭터를 쓰는 것이 아니에요."
+   ],
+   "detail": "지방 자치 단체는 지역의 특성을 살려 창의적인 정책을 펼쳐요. 교과서 p.193에서는 지역 특산물을 활용한 캐릭터가 지역 경제 활성화와 지역 홍보에 도움을 준다고 소개해요. 기사의 △△군도 특산물인 배를 소재로 캐릭터를 만들어 포장 상자와 누리집 등에 쓰고 있으므로 같은 효과를 기대할 수 있어요. 기사에서 군이 무엇을 만들어 어디에 쓰는지부터 확인한 뒤 그 정책이 어떤 효과로 이어질지 생각하세요.",
+   "tip": "특산물 캐릭터 → 지역 경제 활성화·지역 홍보.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "지방 자치 단체의 창의적 정책",
+     "text": "지방 자치 단체는 지역의 특성을 살려 창의적인 정책을 펼쳐요. 지역 특산물을 활용해 만든 캐릭터는 지역 경제 활성화와 지역 홍보에 도움을 주고 있어요."
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 158' width='440' height='158' font-family='sans-serif'><rect width='440' height='158' fill='#fff'/><rect x='3' y='3' width='434' height='152' rx='6' fill='#fffdf7' stroke='#8a7f66' stroke-width='1.5'/><rect x='3' y='3' width='434' height='26' rx='6' fill='#e9e2cf'/><text x='16' y='21' font-size='13' text-anchor='start' fill='#4a4130' font-weight='bold'>○○일보(가상 기사)</text><text x='20' y='53' font-size='15' text-anchor='start' fill='#222' font-weight='bold'>△△군, 특산물 '배' 캐릭터 만들어 활용</text><line x1='20' y1='69' x2='420' y2='69' stroke='#bdb49b'/><text x='20' y='93' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>△△군은 지역 특산물인 배를 소재로 한 캐릭터를 만들었다. 군은</text><text x='20' y='113' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>이 캐릭터를 특산물 포장 상자와 군 누리집, 관광 안내 책자에</text><text x='20' y='133' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>두루 사용하고 있다.</text></svg>",
+    "caption": "가상의 기사"
+   }
+  },
+  {
+   "id": "u10-Q20-b",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "지방 자치 단체의 창의적 정책(사례)",
+   "source": "교과서 p.193",
+   "question": "그림의 기사에서 ◇◇구가 추진한 정책이 주민에게 줄 수 있는 도움으로 가장 적절한 것은?",
+   "choices": [
+    "범죄 예방과 교통안전 등 생활 안전을 높이는 데 도움이 된다.",
+    "지역 경제 활성화와 지역 홍보에 도움이 된다.",
+    "지방 의회가 제정한 조례가 전국에 똑같이 적용된다.",
+    "지역마다 서로 다른 시설을 설치할 수 없게 된다.",
+    "지방 자치 단체의 일 가운데 중앙 정부로 넘어가는 일이 늘어난다."
+   ],
+   "answer": 1,
+   "explanation": "가로등 기둥 하나에 비상벨, 방범 카메라, 교통 안내 전광판 등을 함께 단 시설은 범죄 예방과 교통안전 등 주민의 생활 안전을 높이는 데 도움이 돼요.",
+   "choiceExplanations": [
+    "정답. 가로등 기둥 하나에 비상벨, 방범 카메라, 교통 안내 전광판 등을 함께 단 시설은 범죄 예방과 교통안전 등 주민의 생활 안전을 높이는 데 도움이 돼요.",
+    "이 효과는 지역 특산물을 활용한 캐릭터처럼 지역을 알리는 정책에서 기대해요. 기사의 기둥 시설은 안전을 위한 장치예요.",
+    "조례는 지방의 사무를 운영하려고 각 지방 의회가 제정하는 법이에요. 그 지방에 적용되고 전국에 똑같이 적용되지 않아요.",
+    "지방 자치 단체는 지역의 특성을 살려 창의적인 정책을 펼쳐요. 구가 새 시설을 설치한 것은 지역마다 다른 시설을 설치할 수 있다는 뜻이에요.",
+    "지방 자치는 주민이 지역의 일을 스스로 처리하는 것이에요. 기사의 정책은 구가 스스로 추진한 일이므로 중앙 정부로 일이 넘어간다고 볼 수 없어요."
+   ],
+   "detail": "지방 자치 단체는 지역의 특성을 살려 창의적인 정책을 펼쳐요. 교과서 p.193의 스마트폴은 하나의 기둥에 범죄 예방, 교통안전, 근거리 무선망 등의 기능을 통합한 안전 시스템이에요. 기사의 ◇◇구도 기둥 하나에 비상벨과 방범 카메라, 교통 안내 장치를 함께 달았으므로 주민의 생활 안전을 높이는 효과를 기대할 수 있어요. 기사의 시설이 어떤 장치들을 모은 것인지 확인한 뒤 그 장치들이 공통으로 하는 일을 생각하세요.",
+   "tip": "기둥 하나에 안전 장치 통합 → 주민 생활 안전.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "지방 자치 단체의 창의적 정책",
+     "text": "지방 자치 단체는 지역의 특성을 살려 창의적인 정책을 펼쳐요. 스마트폴은 스마트 통합 안전 시스템으로 하나의 기둥에 범죄 예방, 교통안전, 근거리 무선망 등의 기능을 통합한 것이에요."
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 158' width='440' height='158' font-family='sans-serif'><rect width='440' height='158' fill='#fff'/><rect x='3' y='3' width='434' height='152' rx='6' fill='#fffdf7' stroke='#8a7f66' stroke-width='1.5'/><rect x='3' y='3' width='434' height='26' rx='6' fill='#e9e2cf'/><text x='16' y='21' font-size='13' text-anchor='start' fill='#4a4130' font-weight='bold'>△△일보(가상 기사)</text><text x='20' y='53' font-size='15' text-anchor='start' fill='#222' font-weight='bold'>◇◇구, 골목길에 '스마트 기둥' 세워</text><line x1='20' y1='69' x2='420' y2='69' stroke='#bdb49b'/><text x='20' y='93' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>◇◇구는 어두운 골목길의 가로등 기둥 하나에 비상벨, 방범</text><text x='20' y='113' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>카메라, 교통 안내 전광판, 공공 무선망 장치를 한꺼번에</text><text x='20' y='133' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>설치하였다.</text></svg>",
+    "caption": "가상의 기사"
+   }
+  },
+  {
+   "id": "u10-Q21-a",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "정치 주체의 뜻과 국가기관",
+   "source": "교과서 p.188",
+   "question": "정치 주체에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "국가기관은 비공식적으로 정책 결정에 참여하는 정치 주체로, 정당이나 언론보다 영향력이 작다.",
+    "국회, 정부, 법원 같은 국가기관 외에 정당, 시민단체, 언론, 개인도 정치 주체에 속한다.",
+    "언론은 정책을 결정하는 국가기관에 속하며 다른 정치 주체의 요구를 공식적으로 심사한다.",
+    "이익 집단은 공익을 실현하려고 시민들이 자발적으로 만든 단체로 사회 모든 분야에서 활동한다.",
+    "정당은 이익 집단의 한 종류로서 자기 집단의 특수한 이익을 위해 국회에 압력을 행사한다."
+   ],
+   "answer": 2,
+   "explanation": "정치 주체에는 국회, 정부, 법원과 같은 국가기관과 정당, 이익 집단, 시민단체, 언론, 개인 등이 모두 들어가므로 국가기관 외의 정당, 시민단체, 언론, 개인도 정치 주체에 속해요.",
+   "choiceExplanations": [
+    "국회, 정부, 법원 등의 국가기관은 공식적으로 정책 결정에 참여하는 정치 주체예요. 비공식적으로 참여한다는 설명은 교과서와 달라요.",
+    "정답. 정치 주체에는 국회, 정부, 법원과 같은 국가기관과 정당, 이익 집단, 시민단체, 언론, 개인 등이 모두 들어가므로 국가기관 외의 정당, 시민단체, 언론, 개인도 정치 주체에 속해요.",
+    "언론은 신문, 텔레비전, 인터넷으로 정보를 제공하고 다른 정치 주체의 활동을 감시하고 비판하는 정치 주체예요. 정책을 결정하는 국가기관이 아니에요.",
+    "공익을 실현하려고 시민들이 자발적으로 만든 단체는 시민단체예요. 이익 집단은 이해관계가 같은 사람들이 자신의 특수한 이익을 실현하려고 만든 단체예요.",
+    "정당은 공공의 이익을 실현하고 정치권력을 획득하려고 만든 집단이에요. 특수한 이익을 위해 압력을 행사하는 것은 이익 집단이에요."
+   ],
+   "detail": "교과서 p.188에서 정치 주체란 자신의 이익이나 가치에 따라 요구를 표출하고 공동체의 결정에 영향력을 행사하는 개인이나 집단이에요. 정치 주체에는 국회, 정부, 법원과 같은 국가기관과 정당, 이익 집단, 시민단체, 언론, 개인 등이 있고, 국가기관은 공식적으로 정책 결정에 참여해요. 그래서 국가기관 외에 정당, 시민단체, 언론, 개인도 정치 주체에 속해요. 나머지 설명은 국가기관의 참여 방식이나 언론, 이익 집단, 정당의 성격을 교과서와 다르게 말하고 있어요.",
+   "tip": "정치 주체=국가기관+정당·이익 집단·시민단체·언론·개인.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "정치 주체",
+     "text": "정치 주체란 자신의 이익이나 가치에 따라 다양한 의견과 요구를 표출하고 공동체의 결정에 영향력을 행사하는 개인이나 집단을 말해요. 정치 주체에는 국회, 정부, 법원과 같은 국가기관과 정당, 이익 집단, 시민단체, 언론, 개인 등이 있어요."
+    }
+   ]
+  },
+  {
+   "id": "u10-Q21-b",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "정치 주체의 뜻과 국가기관",
+   "source": "교과서 p.188",
+   "question": "표의 (가)에 해당하는 정치 주체만을 고른 것은?",
+   "choices": [
+    "국회, 정당, 언론",
+    "정부, 정당, 시민단체",
+    "국회, 정부, 법원",
+    "법원, 언론, 시민단체",
+    "정당, 언론, 시민단체"
+   ],
+   "answer": 3,
+   "explanation": "공식적으로 정책 결정에 참여하는 정치 주체는 국가기관인 국회, 정부, 법원이에요.",
+   "choiceExplanations": [
+    "국회는 국가기관이지만 정당은 국민의 의견을 수렴하는 정치 주체이고 언론은 정보를 제공하고 감시하는 정치 주체로, 둘 다 국가기관이 아니에요.",
+    "정부는 국가기관이지만 정당과 시민단체는 국가기관이 아니에요. 시민단체는 시민들이 자발적으로 만든 단체예요.",
+    "정답. 공식적으로 정책 결정에 참여하는 정치 주체는 국가기관인 국회, 정부, 법원이에요.",
+    "법원은 국가기관이지만 언론과 시민단체는 국가기관이 아니라 그 밖의 정치 주체예요.",
+    "세 주체 모두 정치 주체이지만 공식적으로 정책 결정에 참여하는 국가기관은 아니에요."
+   ],
+   "detail": "교과서 p.188에 따르면 국회, 정부, 법원 등의 국가기관은 공식적으로 정책 결정에 참여하는 정치 주체예요. 정당, 이익 집단, 시민단체, 언론, 개인도 정치 주체이지만 공식적인 결정 기관은 아니어서 (나)에 속해요. 따라서 (가)에는 국회, 정부, 법원만 들어갈 수 있어요. 보기에 국가기관이 아닌 정치 주체가 섞여 있으니 하나씩 걸러 내세요.",
+   "tip": "국가기관=국회·정부·법원.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "국가기관",
+     "text": "국회, 정부, 법원 등의 국가기관은 공식적으로 정책 결정에 참여하는 정치 주체예요. 정당, 이익 집단, 시민단체, 언론, 개인 등도 정치 주체이지만 국가기관과는 구분돼요."
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 444 102' width='444' height='102' font-family='sans-serif'><rect width='444' height='102' fill='#fff'/><rect x='2' y='2' width='56' height='32' fill='#e8eff7' stroke='#555'/><text x='30.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='58' y='2' width='384' height='32' fill='#e8eff7' stroke='#555'/><text x='250.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>설명</text><rect x='2' y='34' width='56' height='32' fill='#fff' stroke='#555'/><text x='30.0' y='55.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(가)</text><rect x='58' y='34' width='384' height='32' fill='#fff' stroke='#555'/><text x='67' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>공식적으로 정책 결정에 참여하는 국가기관</text><rect x='2' y='66' width='56' height='32' fill='#fff' stroke='#555'/><text x='30.0' y='87.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>(나)</text><rect x='58' y='66' width='384' height='32' fill='#fff' stroke='#555'/><text x='67' y='87.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>(가) 이외의 정치 주체</text></svg>",
+    "caption": "정치 주체의 분류(모식도)"
+   }
   }
  ]
 }

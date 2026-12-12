@@ -1414,6 +1414,442 @@
    ]
   },
   {
+   "id": "u8-Q17-a",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "문화의 속성(변동성)",
+   "source": "교과서 p.149",
+   "question": "그림은 가상의 '가람 마을'에서 일어난 변화를 순서대로 나타낸 것이다. 이에 대한 학생들의 설명 중 옳지 않은 것은?",
+   "choices": [
+    "가온: ㉠은 주어진 환경에 맞는 새로운 적응 방식을 생각해 낸 경우야.",
+    "나래: ㉡은 주어진 환경에 새로운 적응 방식을 생각해 낸 경우야.",
+    "다온: ㉢은 눈이 많이 내리는 환경에 맞춰 집의 모양을 바꾼 경우야.",
+    "라희: ㉣은 다른 문화 지역과 교류하며 새로운 요소를 받아들인 경우야.",
+    "마루: ㉠~㉣을 모두 보면 이 마을의 문화는 처음 모습 그대로 있지 않고 계속 바뀌어 왔어."
+   ],
+   "answer": 2,
+   "explanation": "㉡은 이웃 지역 장사꾼과 오가며 염색 기법을 배운 것이므로 다른 문화 지역과 교류하며 새로운 요소를 받아들인 경우예요. 주어진 환경에 새로운 적응 방식을 생각해 낸 경우라는 설명이 옳지 않아요.",
+   "choiceExplanations": [
+    "옳은 설명이에요. ㉠은 가뭄이 잦은 환경에서 빗물을 모아 쓰는 저수지라는 새로운 적응 방식을 생각해 낸 경우예요.",
+    "정답. ㉡은 이웃 지역 장사꾼과 오가며 염색 기법을 배운 것이므로 다른 문화 지역과 교류하며 새로운 요소를 받아들인 경우예요. 주어진 환경에 새로운 적응 방식을 생각해 낸 경우라는 설명이 옳지 않아요.",
+    "옳은 설명이에요. ㉢은 폭설이라는 환경에 적응하려고 지붕을 가파르게 고쳐 지은 변화로, 집의 모양이 새롭게 바뀌었어요.",
+    "옳은 설명이에요. ㉣은 다른 지역 사람들과 오가며 새로운 놀이를 받아들인 변화로, 교류를 통해 요소가 더해졌어요.",
+    "옳은 설명이에요. 환경에 대한 새 적응과 다른 지역과의 교류로 마을 문화가 시간이 지나며 달라져 왔다는 점을 잘 읽어 냈어요."
+   ],
+   "detail": "문화는 고정된 것이 아니라 시간이 지나면서 끊임없이 변화해요. 변화는 사람들이 주어진 환경에 새로운 적응 방식을 생각해 내거나, 다른 문화 지역과 교류하며 새로운 요소를 받아들이면서 나타나요. 그림에서 ㉠과 ㉢은 가뭄과 폭설이라는 환경에 대응한 변화이고, ㉡과 ㉣은 다른 지역 사람들과 오가며 배우고 받아들인 변화예요. 그래서 ㉡을 환경에 대한 새로운 적응 방식이라고 한 설명만 옳지 않아요.",
+   "tip": "문화가 변하는 두 길: 환경에 새 적응 방식 / 다른 문화 지역과 교류.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "문화는 어떻게 변할까",
+     "text": "문화는 고정된 것이 아니라 시간이 지나면서 끊임없이 변화해요. 사람들이 주어진 환경에 새로운 적응 방식을 생각해 내기도 하고, 다른 문화 지역과 교류하며 새로운 요소를 받아들이기도 하기 때문이에요."
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 450 220' width='450' height='220' font-family='sans-serif'><rect width='450' height='220' fill='#fff'/><line x1='22' y1='6' x2='22' y2='214' stroke='#9aa9bb' stroke-width='3'/><circle cx='22' cy='32.0' r='15' fill='#fff' stroke='#2f5d8c' stroke-width='2'/><text x='22' y='37.0' font-size='15' text-anchor='middle' fill='#2f5d8c' font-weight='bold'>㉠</text><text x='46' y='37.0' font-size='13' text-anchor='start' fill='#555' font-weight='bold'>오래전</text><text x='112' y='27.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>가뭄이 자주 들자 마을 사람들은 빗물을 모아 두는</text><text x='112' y='46.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>저수지를 새로 만들어 물을 아껴 쓰기 시작했다.</text><line x1='46' y1='58' x2='444' y2='58' stroke='#e1e6ec'/><circle cx='22' cy='84.0' r='15' fill='#fff' stroke='#2f5d8c' stroke-width='2'/><text x='22' y='89.0' font-size='15' text-anchor='middle' fill='#2f5d8c' font-weight='bold'>㉡</text><text x='46' y='89.0' font-size='13' text-anchor='start' fill='#555' font-weight='bold'>그 뒤</text><text x='112' y='79.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>이웃 지역 장사꾼들과 오가며 그곳의 염색 기법을</text><text x='112' y='98.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>배워 새로운 무늬의 천을 만들게 되었다.</text><line x1='46' y1='110' x2='444' y2='110' stroke='#e1e6ec'/><circle cx='22' cy='136.0' r='15' fill='#fff' stroke='#2f5d8c' stroke-width='2'/><text x='22' y='141.0' font-size='15' text-anchor='middle' fill='#2f5d8c' font-weight='bold'>㉢</text><text x='46' y='141.0' font-size='13' text-anchor='start' fill='#555' font-weight='bold'>얼마 뒤</text><text x='112' y='131.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>겨울에 눈이 많이 내리자 지붕을 가파르게 고쳐 지어</text><text x='112' y='150.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>눈이 쌓이지 않게 하였다.</text><line x1='46' y1='162' x2='444' y2='162' stroke='#e1e6ec'/><circle cx='22' cy='188.0' r='15' fill='#fff' stroke='#2f5d8c' stroke-width='2'/><text x='22' y='193.0' font-size='15' text-anchor='middle' fill='#2f5d8c' font-weight='bold'>㉣</text><text x='46' y='193.0' font-size='13' text-anchor='start' fill='#555' font-weight='bold'>오늘날</text><text x='112' y='183.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>다른 지역 사람들과 활발히 오가며 그곳의 새로운</text><text x='112' y='202.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>놀이를 받아들여 마을 축제에서 함께 즐긴다.</text><line x1='46' y1='214' x2='444' y2='214' stroke='#e1e6ec'/></svg>",
+    "caption": "가상의 가람 마을 변화(가상의 자료)"
+   }
+  },
+  {
+   "id": "u8-Q17-b",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "문화의 속성(변동성)",
+   "source": "교과서 p.149",
+   "question": "그림은 가상의 '푸른 항구 마을'에서 일어난 변화를 순서대로 나타낸 것이다. 이에 대한 학생들의 설명 중 옳지 않은 것은?",
+   "choices": [
+    "가온: ㉠은 바닷물이 넘치는 환경에 새로운 적응 방식을 생각해 낸 변화야.",
+    "나래: ㉡은 먼 나라 사람들과 교류하며 새로운 요소를 받아들인 변화야.",
+    "다온: ㉣에서는 다른 지역과의 교류를 통해 새로운 요소가 마을 문화에 더해졌어.",
+    "라희: 네 장면 모두 시간이 지나면서 마을 문화가 바뀌어 온 모습을 보여 줘.",
+    "마루: ㉠과 ㉢은 모두 다른 문화 지역과 교류하며 새로운 요소를 받아들인 변화야."
+   ],
+   "answer": 5,
+   "explanation": "㉠은 바닷물이 넘치는 환경에, ㉢은 매서운 추위에 새로운 적응 방식을 생각해 낸 변화예요. 둘 다 교류로 새로운 요소를 받아들인 변화라는 설명이 옳지 않아요.",
+   "choiceExplanations": [
+    "옳은 설명이에요. ㉠은 바닷물이 넘치는 환경에 맞춰 기둥을 높이 세운 집을 지은 것으로, 새로운 적응 방식이에요.",
+    "옳은 설명이에요. ㉡은 먼 나라 선원들과 오가며 요리법을 배운 것으로, 다른 문화와의 교류를 통해 새 요소가 들어온 변화예요.",
+    "옳은 설명이에요. ㉣은 다른 지역 사람들과 오가며 새 악기를 받아들였으므로 교류를 통해 요소가 더해진 경우예요.",
+    "옳은 설명이에요. 환경에 대한 새 적응과 외부와의 교류가 이어지면서 마을 문화는 한 모습에 머물지 않고 달라져 왔어요.",
+    "정답. ㉠은 바닷물이 넘치는 환경에, ㉢은 매서운 추위에 새로운 적응 방식을 생각해 낸 변화예요. 둘 다 교류로 새로운 요소를 받아들인 변화라는 설명이 옳지 않아요."
+   ],
+   "detail": "문화의 변화는 환경에 대한 새로운 적응 방식과 다른 문화 지역과의 교류라는 두 가지 까닭으로 나타나요. ㉠은 장마철 바닷물에 대비해 높은 집을 지은 것이고 ㉢은 추위에 대비해 새 난방 방식을 고안한 것이어서 모두 환경에 대한 적응이에요. 외부와의 교류로 요소가 들어온 변화는 선원에게 요리법을 배운 ㉡과 새 악기를 받아들인 ㉣뿐이에요. 그래서 ㉠과 ㉢을 교류로 묶은 설명만 옳지 않아요.",
+   "tip": "장면마다 '환경이 바뀌어서'인지 '다른 곳 사람들과 오가서'인지 먼저 가르기.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "문화는 어떻게 변할까",
+     "text": "문화는 고정된 것이 아니라 시간이 지나면서 끊임없이 변화해요. 사람들이 주어진 환경에 새로운 적응 방식을 생각해 내기도 하고, 다른 문화 지역과 교류하며 새로운 요소를 받아들이기도 하기 때문이에요."
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 450 220' width='450' height='220' font-family='sans-serif'><rect width='450' height='220' fill='#fff'/><line x1='22' y1='6' x2='22' y2='214' stroke='#9aa9bb' stroke-width='3'/><circle cx='22' cy='32.0' r='15' fill='#fff' stroke='#2f5d8c' stroke-width='2'/><text x='22' y='37.0' font-size='15' text-anchor='middle' fill='#2f5d8c' font-weight='bold'>㉠</text><text x='46' y='37.0' font-size='13' text-anchor='start' fill='#555' font-weight='bold'>오래전</text><text x='112' y='27.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>장마철마다 바닷물이 넘치자 사람들은 기둥을 높이</text><text x='112' y='46.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>세운 집을 짓기 시작했다.</text><line x1='46' y1='58' x2='444' y2='58' stroke='#e1e6ec'/><circle cx='22' cy='84.0' r='15' fill='#fff' stroke='#2f5d8c' stroke-width='2'/><text x='22' y='89.0' font-size='15' text-anchor='middle' fill='#2f5d8c' font-weight='bold'>㉡</text><text x='46' y='89.0' font-size='13' text-anchor='start' fill='#555' font-weight='bold'>그 뒤</text><text x='112' y='79.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>먼 나라에서 온 선원들과 오가며 그들의 요리법을</text><text x='112' y='98.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>배워 새로운 맛의 생선 요리를 만들었다.</text><line x1='46' y1='110' x2='444' y2='110' stroke='#e1e6ec'/><circle cx='22' cy='136.0' r='15' fill='#fff' stroke='#2f5d8c' stroke-width='2'/><text x='22' y='141.0' font-size='15' text-anchor='middle' fill='#2f5d8c' font-weight='bold'>㉢</text><text x='46' y='141.0' font-size='13' text-anchor='start' fill='#555' font-weight='bold'>얼마 뒤</text><text x='112' y='131.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>겨울 추위가 매서워지자 바닥을 따뜻하게 하는</text><text x='112' y='150.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>새로운 난방 방식을 고안해 집에 갖추었다.</text><line x1='46' y1='162' x2='444' y2='162' stroke='#e1e6ec'/><circle cx='22' cy='188.0' r='15' fill='#fff' stroke='#2f5d8c' stroke-width='2'/><text x='22' y='193.0' font-size='15' text-anchor='middle' fill='#2f5d8c' font-weight='bold'>㉣</text><text x='46' y='193.0' font-size='13' text-anchor='start' fill='#555' font-weight='bold'>오늘날</text><text x='112' y='183.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>다른 지역 사람들과 오가며 새 악기를 받아들여 마을</text><text x='112' y='202.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>음악회에서 함께 연주한다.</text><line x1='46' y1='214' x2='444' y2='214' stroke='#e1e6ec'/></svg>",
+    "caption": "가상의 푸른 항구 마을 변화(가상의 자료)"
+   }
+  },
+  {
+   "id": "u8-Q18-a",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "미디어의 선택과 강조",
+   "source": "교과서 p.154",
+   "question": "표는 가상의 시립 체육관이 문을 연 날 같은 사건을 다룬 두 뉴스를 비교한 것이다. 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉠, ㉡",
+    "㉠, ㉢",
+    "㉡, ㉣",
+    "㉠, ㉡, ㉣",
+    "㉡, ㉢, ㉣"
+   ],
+   "answer": 4,
+   "explanation": "두 뉴스는 같은 사건에서 서로 다른 일부를 선택했고(㉠), (가)는 사건을 비중 있게 다루었으며(㉡), 두 자막은 선택한 사실에 대한 해석을 함께 제공하므로(㉣) 옳은 것은 ㉠, ㉡, ㉣이에요.",
+   "choiceExplanations": [
+    "옳은 진술이 빠졌어요. ㉣ 진술: (가)의 '시민의 쉼터가 문을 열다', (나)의 '준비 덜 된 채 문 열어'는 선택한 사실에 대한 해석을 함께 제공하는 자막이에요.",
+    "옳지 않은 진술이 들어 있어요. ㉢ 진술: 사건을 짧게 다루면 사람들이 오히려 관심을 갖지 않게 될 수 있어요. 더 중요한 문제로 알게 하는 쪽은 비중 있게 보도하는 경우예요. 옳은 진술이 빠졌어요. ㉡ 진술: (가)는 이 사건을 첫 소식으로 약 3분이나 다루었어요. 비중 있게 보도하면 사람들이 중요한 일로 알게 될 수 있어요. ㉣ 진술: (가)의 '시민의 쉼터가 문을 열다', (나)의 '준비 덜 된 채 문 열어'는 선택한 사실에 대한 해석을 함께 제공하는 자막이에요.",
+    "옳은 진술이 빠졌어요. ㉠ 진술: (가)는 줄 선 주민과 이용자 인터뷰를, (나)는 아직 끝나지 않은 공사 현장을 보여 주어 같은 사건에서 서로 다른 일부를 선택했어요.",
+    "정답. 두 뉴스는 같은 사건에서 서로 다른 일부를 선택했고(㉠), (가)는 사건을 비중 있게 다루었으며(㉡), 두 자막은 선택한 사실에 대한 해석을 함께 제공하므로(㉣) 옳은 것은 ㉠, ㉡, ㉣이에요.",
+    "옳지 않은 진술이 들어 있어요. ㉢ 진술: 사건을 짧게 다루면 사람들이 오히려 관심을 갖지 않게 될 수 있어요. 더 중요한 문제로 알게 하는 쪽은 비중 있게 보도하는 경우예요. 옳은 진술이 빠졌어요. ㉠ 진술: (가)는 줄 선 주민과 이용자 인터뷰를, (나)는 아직 끝나지 않은 공사 현장을 보여 주어 같은 사건에서 서로 다른 일부를 선택했어요."
+   ],
+   "detail": "미디어는 수많은 사실 가운데 알리고 싶은 일부를 골라 보여 주고, 그 과정에서 어떤 부분은 강조하고 어떤 부분은 무시해요. 표의 두 뉴스는 같은 개장 소식인데 보여 준 장면과 순서·길이, 자막이 서로 달라요. 비중 있게 보도하면 중요한 문제로 알게 하고 간단히 처리하면 관심을 갖지 않게 만들 수 있으므로 ㉢은 반대로 말한 설명이에요. 따라서 ㉠, ㉡, ㉣만 옳아요.",
+   "tip": "같은 사건도 '무엇을 골라, 얼마나, 어떤 해석으로' 보여 주느냐가 달라진다.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "미디어가 보여 주는 사실",
+     "text": "미디어는 수많은 사실 가운데 알리고 싶은 일부를 선택하여 보여 줘요. 이 과정에서 특정 부분은 강조되고 특정 부분은 무시돼요. 언론은 어떤 사실을 비중 있게 보도하여 사람들이 중요한 문제로 알게 하거나, 간단히 처리하여 관심을 갖지 않게 만들 수 있어요. 선택한 사실에 대한 해석을 함께 제공하기도 해요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "보기",
+   "passage": "〈보기〉\n㉠ 두 뉴스는 같은 사건의 여러 사실 가운데 서로 다른 일부를 선택하여 보여 주고 있다.\n㉡ 뉴스 (가)는 사건을 첫 소식으로 길게 다루어 사람들이 중요한 일로 알게 할 수 있다.\n㉢ 뉴스 (나)처럼 사건을 짧게 다루면 사람들이 그 사건을 더 중요한 문제로 알게 된다.\n㉣ 두 뉴스의 자막은 선택한 사실에 대한 해석을 함께 제공하는 것이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 170' width='448' height='170' font-family='sans-serif'><rect width='448' height='170' fill='#fff'/><rect x='2' y='2' width='104' height='32' fill='#e8eff7' stroke='#555'/><text x='54.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='106' y='2' width='170' height='32' fill='#e8eff7' stroke='#555'/><text x='191.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>뉴스 (가)</text><rect x='276' y='2' width='170' height='32' fill='#e8eff7' stroke='#555'/><text x='361.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>뉴스 (나)</text><rect x='2' y='34' width='104' height='50' fill='#fff' stroke='#555'/><text x='54.0' y='55.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>보도 순서와</text><text x='54.0' y='73.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>길이</text><rect x='106' y='34' width='170' height='50' fill='#fff' stroke='#555'/><text x='115' y='64.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>첫 번째 소식, 약 3분</text><rect x='276' y='34' width='170' height='50' fill='#fff' stroke='#555'/><text x='285' y='64.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>마지막 소식, 약 20초</text><rect x='2' y='84' width='104' height='50' fill='#fff' stroke='#555'/><text x='54.0' y='114.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>보여 준 장면</text><rect x='106' y='84' width='170' height='50' fill='#fff' stroke='#555'/><text x='115' y='105.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>문 앞에 길게 줄 선</text><text x='115' y='123.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>주민들, 이용자 인터뷰</text><rect x='276' y='84' width='170' height='50' fill='#fff' stroke='#555'/><text x='285' y='105.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>아직 끝나지 않은 주차장</text><text x='285' y='123.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>공사 현장</text><rect x='2' y='134' width='104' height='32' fill='#fff' stroke='#555'/><text x='54.0' y='155.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>화면 자막</text><rect x='106' y='134' width='170' height='32' fill='#fff' stroke='#555'/><text x='115' y='155.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>시민의 쉼터가 문을 열다</text><rect x='276' y='134' width='170' height='32' fill='#fff' stroke='#555'/><text x='285' y='155.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>준비 덜 된 채 문 열어</text></svg>",
+    "caption": "같은 사건을 다룬 두 뉴스 비교(가상의 자료)"
+   }
+  },
+  {
+   "id": "u8-Q18-b",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "미디어의 선택과 강조",
+   "source": "교과서 p.154",
+   "question": "표는 가상의 학교 앞 도로 공사를 다룬 두 인터넷 기사를 비교한 것이다. 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "㉡, ㉢",
+    "㉠, ㉡",
+    "㉢, ㉣",
+    "㉠, ㉣",
+    "㉡, ㉢, ㉣"
+   ],
+   "answer": 1,
+   "explanation": "기사 (나)는 사건을 간단히 처리해 큰 관심을 갖지 않게 할 수 있고(㉡), 기사 (가)의 제목은 선택한 사실에 대한 해석을 함께 제공하므로(㉢) 옳은 것은 ㉡, ㉢이에요.",
+   "choiceExplanations": [
+    "정답. 기사 (나)는 사건을 간단히 처리해 큰 관심을 갖지 않게 할 수 있고(㉡), 기사 (가)의 제목은 선택한 사실에 대한 해석을 함께 제공하므로(㉢) 옳은 것은 ㉡, ㉢이에요.",
+    "옳지 않은 진술이 들어 있어요. ㉠ 진술: (가)가 담은 것은 좁은 임시 통로와 학부모 인터뷰예요. 공사 일정과 완공 예정일을 담은 쪽은 (나)예요. 옳은 진술이 빠졌어요. ㉢ 진술: (가)의 제목 '아이들 안전 위협'은 선택한 사실에 대한 해석을 함께 제공하고 있어요.",
+    "옳지 않은 진술이 들어 있어요. ㉣ 진술: 미디어는 같은 사건에서도 알리고 싶은 일부를 선택해 보여 주므로, 담은 내용이 다른 것은 선택의 차이예요. 한쪽이 사실이 아닌 내용을 실어서가 아니에요. 옳은 진술이 빠졌어요. ㉡ 진술: (나)는 화면 맨 아래에 사진 없이 두 줄로 처리되었어요. 간단히 처리하면 사람들이 큰 관심을 갖지 않게 만들 수 있어요.",
+    "옳지 않은 진술이 들어 있어요. ㉠ 진술: (가)가 담은 것은 좁은 임시 통로와 학부모 인터뷰예요. 공사 일정과 완공 예정일을 담은 쪽은 (나)예요. ㉣ 진술: 미디어는 같은 사건에서도 알리고 싶은 일부를 선택해 보여 주므로, 담은 내용이 다른 것은 선택의 차이예요. 한쪽이 사실이 아닌 내용을 실어서가 아니에요. 옳은 진술이 빠졌어요. ㉡ 진술: (나)는 화면 맨 아래에 사진 없이 두 줄로 처리되었어요. 간단히 처리하면 사람들이 큰 관심을 갖지 않게 만들 수 있어요. ㉢ 진술: (가)의 제목 '아이들 안전 위협'은 선택한 사실에 대한 해석을 함께 제공하고 있어요.",
+    "옳지 않은 진술이 들어 있어요. ㉣ 진술: 미디어는 같은 사건에서도 알리고 싶은 일부를 선택해 보여 주므로, 담은 내용이 다른 것은 선택의 차이예요. 한쪽이 사실이 아닌 내용을 실어서가 아니에요."
+   ],
+   "detail": "표에서 기사 (가)는 첫 화면 맨 위에 큰 사진과 함께 실렸고, 기사 (나)는 화면 맨 아래에 두 줄로 짧게 실렸어요. 두 기사는 같은 공사에서 서로 다른 사실을 골라 담았고, 어떤 부분은 강조하고 어떤 부분은 무시했어요. (가)의 제목에는 선택한 사실에 대한 해석도 함께 들어 있어요. ㉠은 두 기사가 담은 내용을 바꿔 읽었고, ㉣은 내용의 차이를 선택이 아니라 사실 여부의 문제로 돌렸어요.",
+   "tip": "미디어가 보여 주는 것은 전체가 아니라 '선택된 일부'.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "미디어가 보여 주는 사실",
+     "text": "미디어는 수많은 사실 가운데 알리고 싶은 일부를 선택하여 보여 줘요. 이 과정에서 특정 부분은 강조되고 특정 부분은 무시돼요. 언론은 어떤 사실을 비중 있게 보도하여 사람들이 중요한 문제로 알게 하거나, 간단히 처리하여 관심을 갖지 않게 만들 수 있어요. 선택한 사실에 대한 해석을 함께 제공하기도 해요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "보기",
+   "passage": "〈보기〉\n㉠ 기사 (가)는 공사 일정과 완공 예정일을 중심으로 사건을 전달하고 있다.\n㉡ 기사 (나)는 사건을 간단히 처리하여 사람들이 큰 관심을 갖지 않게 할 수 있다.\n㉢ 기사 (가)의 제목은 선택한 사실에 대한 해석을 함께 제공하고 있다.\n㉣ 두 기사에서 담은 내용이 서로 다른 것은 둘 중 하나가 사실이 아닌 내용을 실었기 때문이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 188' width='448' height='188' font-family='sans-serif'><rect width='448' height='188' fill='#fff'/><rect x='2' y='2' width='104' height='32' fill='#e8eff7' stroke='#555'/><text x='54.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='106' y='2' width='170' height='32' fill='#e8eff7' stroke='#555'/><text x='191.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>기사 (가)</text><rect x='276' y='2' width='170' height='32' fill='#e8eff7' stroke='#555'/><text x='361.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>기사 (나)</text><rect x='2' y='34' width='104' height='50' fill='#fff' stroke='#555'/><text x='54.0' y='64.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>제목</text><rect x='106' y='34' width='170' height='50' fill='#fff' stroke='#555'/><text x='115' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>통학로 공사, 아이들</text><text x='115' y='73.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>안전 위협</text><rect x='276' y='34' width='170' height='50' fill='#fff' stroke='#555'/><text x='285' y='64.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>새 통학로 공사 시작</text><rect x='2' y='84' width='104' height='50' fill='#fff' stroke='#555'/><text x='54.0' y='105.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>화면 위치와</text><text x='54.0' y='123.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>크기</text><rect x='106' y='84' width='170' height='50' fill='#fff' stroke='#555'/><text x='115' y='105.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>첫 화면 맨 위, 큰 사진</text><text x='115' y='123.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>포함</text><rect x='276' y='84' width='170' height='50' fill='#fff' stroke='#555'/><text x='285' y='105.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>화면 맨 아래, 사진 없이</text><text x='285' y='123.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>두 줄</text><rect x='2' y='134' width='104' height='50' fill='#fff' stroke='#555'/><text x='54.0' y='164.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>담은 내용</text><rect x='106' y='134' width='170' height='50' fill='#fff' stroke='#555'/><text x='115' y='155.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>좁은 임시 통로와 학부모</text><text x='115' y='173.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>인터뷰</text><rect x='276' y='134' width='170' height='50' fill='#fff' stroke='#555'/><text x='285' y='164.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>공사 일정과 완공 예정일</text></svg>",
+    "caption": "같은 사건을 다룬 두 기사 비교(가상의 자료)"
+   }
+  },
+  {
+   "id": "u8-Q19-a",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "미디어 리터러시",
+   "source": "교과서 p.154",
+   "question": "그림은 미디어 동아리 학생들의 활동이다. (가)~(다)에서 발휘된 미디어 리터러시의 능력을 바르게 연결한 것은?",
+   "choices": [
+    "(가) 정보 분석·평가 (나) 소통 (다) 정보 창조",
+    "(가) 정보 창조 (나) 정보 분석·평가 (다) 소통",
+    "(가) 소통 (나) 정보 분석·평가 (다) 정보 창조",
+    "(가) 정보 창조 (나) 소통 (다) 정보 분석·평가",
+    "(가) 정보 분석·평가 (나) 정보 창조 (다) 소통"
+   ],
+   "answer": 5,
+   "explanation": "(가)는 정보를 분석하여 평가하는 활동, (나)는 정보를 창조하는 활동, (다)는 소통하는 활동이에요.",
+   "choiceExplanations": [
+    "(나)를 소통으로 연결했지만 (나)는 조사한 자료로 소개 영상을 새로 만들었으므로 정보를 창조하는 활동이에요. (다)를 정보 창조로 연결했지만 (다)는 올린 영상에 달린 의견에 답글을 달며 이야기를 나누었으므로 소통하는 활동이에요.",
+    "(가)를 정보 창조로 연결했지만 (가)는 인터넷에서 본 건강 정보의 근거를 따져 믿을 만한 정도를 판단했으므로 정보를 분석하여 평가하는 활동이에요. (나)를 정보 분석·평가로 연결했지만 (나)는 조사한 자료로 소개 영상을 새로 만들었으므로 정보를 창조하는 활동이에요.",
+    "(가)를 소통으로 연결했지만 (가)는 인터넷에서 본 건강 정보의 근거를 따져 믿을 만한 정도를 판단했으므로 정보를 분석하여 평가하는 활동이에요. (나)를 정보 분석·평가로 연결했지만 (나)는 조사한 자료로 소개 영상을 새로 만들었으므로 정보를 창조하는 활동이에요. (다)를 정보 창조로 연결했지만 (다)는 올린 영상에 달린 의견에 답글을 달며 이야기를 나누었으므로 소통하는 활동이에요.",
+    "(가)를 정보 창조로 연결했지만 (가)는 인터넷에서 본 건강 정보의 근거를 따져 믿을 만한 정도를 판단했으므로 정보를 분석하여 평가하는 활동이에요. (나)를 소통으로 연결했지만 (나)는 조사한 자료로 소개 영상을 새로 만들었으므로 정보를 창조하는 활동이에요. (다)를 정보 분석·평가로 연결했지만 (다)는 올린 영상에 달린 의견에 답글을 달며 이야기를 나누었으므로 소통하는 활동이에요.",
+    "정답. (가)는 정보를 분석하여 평가하는 활동, (나)는 정보를 창조하는 활동, (다)는 소통하는 활동이에요."
+   ],
+   "detail": "미디어 리터러시는 미디어에서 접하는 정보를 분석하여 평가하고 활용하며, 나아가 정보를 창조하고 소통하는 능력이에요. (가)는 건강 정보의 근거를 따지고 믿을 만한 정도를 판단했으므로 분석하여 평가하는 활동이에요. (나)는 조사한 내용으로 새 영상을 만들었으므로 창조, (다)는 올린 영상에 달린 의견에 답하며 이야기를 나누었으므로 소통이에요. 활동의 동사가 정보를 따지는지, 만드는지, 나누는지를 보세요.",
+   "tip": "따진다=분석·평가, 새로 만든다=창조, 주고받는다=소통.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "미디어 리터러시란",
+     "text": "미디어에서 접하는 정보를 분석하여 평가하고 활용하며, 나아가 정보를 창조하고 소통하는 능력이에요."
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 430 208' width='430' height='208' font-family='sans-serif'><rect width='430' height='208' fill='#fff'/><rect x='3' y='4' width='424' height='58' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='4' width='56' height='58' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='38.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(가)</text><text x='70' y='28.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>인터넷에서 본 건강 정보가 어떤 근거로 쓰였는지 하나씩</text><text x='70' y='47.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>따져 보고, 믿을 만한 정도를 판단해 보았다.</text><rect x='3' y='72' width='424' height='58' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='72' width='56' height='58' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='106.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(나)</text><text x='70' y='96.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>조사한 자료를 모아 지역 환경 문제를 알리는 소개</text><text x='70' y='115.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>영상을 새로 만들었다.</text><rect x='3' y='140' width='424' height='58' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='140' width='56' height='58' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='174.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(다)</text><text x='70' y='164.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>영상을 학급 누리집에 올린 뒤 친구들이 남긴 의견에</text><text x='70' y='183.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>답글을 달며 이야기를 주고받았다.</text></svg>",
+    "caption": "미디어 동아리 활동(가상의 자료)"
+   }
+  },
+  {
+   "id": "u8-Q19-b",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "미디어 리터러시",
+   "source": "교과서 p.154",
+   "question": "그림은 학생들이 지역 소식을 다루며 한 활동이다. (가)~(다)에서 발휘된 미디어 리터러시의 능력을 바르게 연결한 것은?",
+   "choices": [
+    "(가) 소통 (나) 정보 창조 (다) 정보 분석·평가",
+    "(가) 정보 창조 (나) 소통 (다) 정보 분석·평가",
+    "(가) 정보 창조 (나) 정보 분석·평가 (다) 소통",
+    "(가) 정보 분석·평가 (나) 소통 (다) 정보 창조",
+    "(가) 소통 (나) 정보 분석·평가 (다) 정보 창조"
+   ],
+   "answer": 2,
+   "explanation": "(가)는 정보를 창조하는 활동, (나)는 소통하는 활동, (다)는 정보를 분석하여 평가하는 활동이에요.",
+   "choiceExplanations": [
+    "(가)를 소통으로 연결했지만 (가)는 직접 찍은 사진과 자료로 카드뉴스를 새로 만들었으므로 정보를 창조하는 활동이에요. (나)를 정보 창조로 연결했지만 (나)는 카드뉴스에 달린 질문에 답하며 이웃들과 의견을 나누었으므로 소통하는 활동이에요.",
+    "정답. (가)는 정보를 창조하는 활동, (나)는 소통하는 활동, (다)는 정보를 분석하여 평가하는 활동이에요.",
+    "(나)를 정보 분석·평가로 연결했지만 (나)는 카드뉴스에 달린 질문에 답하며 이웃들과 의견을 나누었으므로 소통하는 활동이에요. (다)를 소통으로 연결했지만 (다)는 두 자료 중 근거가 분명한 쪽을 가려냈으므로 정보를 분석하여 평가하는 활동이에요.",
+    "(가)를 정보 분석·평가로 연결했지만 (가)는 직접 찍은 사진과 자료로 카드뉴스를 새로 만들었으므로 정보를 창조하는 활동이에요. (다)를 정보 창조로 연결했지만 (다)는 두 자료 중 근거가 분명한 쪽을 가려냈으므로 정보를 분석하여 평가하는 활동이에요.",
+    "(가)를 소통으로 연결했지만 (가)는 직접 찍은 사진과 자료로 카드뉴스를 새로 만들었으므로 정보를 창조하는 활동이에요. (나)를 정보 분석·평가로 연결했지만 (나)는 카드뉴스에 달린 질문에 답하며 이웃들과 의견을 나누었으므로 소통하는 활동이에요. (다)를 정보 창조로 연결했지만 (다)는 두 자료 중 근거가 분명한 쪽을 가려냈으므로 정보를 분석하여 평가하는 활동이에요."
+   ],
+   "detail": "미디어 리터러시에는 접한 정보를 분석하여 평가하는 능력과, 새 정보를 창조하고 사람들과 소통하는 능력이 모두 들어 있어요. (가)는 사진과 자료로 카드뉴스를 새로 만들었으므로 창조예요. (나)는 올린 카드뉴스에 달린 질문에 답하며 의견을 나누었으므로 소통이에요. (다)는 두 자료의 근거를 비교해 믿을 만한 쪽을 가려냈으므로 분석하여 평가하는 활동이에요.",
+   "tip": "만들면 창조, 나누면 소통, 가려내면 분석·평가.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "미디어 리터러시란",
+     "text": "미디어에서 접하는 정보를 분석하여 평가하고 활용하며, 나아가 정보를 창조하고 소통하는 능력이에요."
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 430 208' width='430' height='208' font-family='sans-serif'><rect width='430' height='208' fill='#fff'/><rect x='3' y='4' width='424' height='58' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='4' width='56' height='58' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='38.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(가)</text><text x='70' y='28.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>직접 찍은 사진과 모은 자료로 지역 소식을 정리한</text><text x='70' y='47.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>카드뉴스를 새로 만들었다.</text><rect x='3' y='72' width='424' height='58' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='72' width='56' height='58' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='106.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(나)</text><text x='70' y='96.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>올린 카드뉴스에 달린 질문에 답하며 이웃들과 의견을</text><text x='70' y='115.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>나누었다.</text><rect x='3' y='140' width='424' height='58' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='140' width='56' height='58' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='174.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(다)</text><text x='70' y='164.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>카드뉴스에 쓰려던 두 자료 중 통계의 근거가 분명한</text><text x='70' y='183.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>쪽이 어느 것인지 가려내 믿을 만한 쪽을 골랐다.</text></svg>",
+    "caption": "학생들의 활동(가상의 자료)"
+   }
+  },
+  {
+   "id": "u8-Q20-a",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "문화 다양성과 이주(세계화)",
+   "source": "교과서 p.157",
+   "question": "표는 가상의 'A중학교'에서 나타난 변화이다. 이러한 변화로 학교에서 익숙하지 않은 문화를 접할 기회가 늘어나는 까닭으로 가장 적절한 것은?",
+   "choices": [
+    "세계화로 외국에서 건너와 정착한 가정이 늘어, 문화적 배경이 다른 학생들이 함께 지내게 되었기 때문이다.",
+    "학교 교육 과정에서 외국 문화를 배우는 수업 시간이 늘어나, 학생들이 새로운 문화를 접하게 되었기 때문이다.",
+    "우리나라 학생들이 다른 나라의 문화를 동경하게 되어, 그 문화를 따라 하는 학생들이 크게 늘어났기 때문이다.",
+    "우리나라 학생들이 해외로 유학을 많이 떠났다가 돌아와, 다른 나라의 생활 방식을 접하게 되었기 때문이다.",
+    "학교 전체의 학생 수가 해마다 늘어나면서, 학생들의 취향과 생활 방식이 다양해졌기 때문이다."
+   ],
+   "answer": 1,
+   "explanation": "표에서 이주해 온 가정의 학생 수와 출신 나라 수가 늘었으므로, 세계화 속에서 다른 나라에서 건너와 정착한 가정이 늘어 서로 다른 문화적 배경을 지닌 학생들이 함께 생활하게 된 것이 까닭이에요.",
+   "choiceExplanations": [
+    "정답. 표에서 이주해 온 가정의 학생 수와 출신 나라 수가 늘었으므로, 세계화 속에서 다른 나라에서 건너와 정착한 가정이 늘어 서로 다른 문화적 배경을 지닌 학생들이 함께 생활하게 된 것이 까닭이에요.",
+    "표는 수업 시간이 아니라 이주해 온 가정과 출신 나라의 증가를 보여 줘요. 교과서가 말하는 까닭은 이주해 온 구성원의 증가예요.",
+    "다른 문화를 동경하며 따르는 태도는 문화 사대주의의 모습이에요. 낯선 문화를 접할 기회가 늘어난 까닭으로 제시된 내용이 아니에요.",
+    "표의 변화는 학교 안에 이주해 온 학생이 늘어난 것이에요. 우리나라 학생들이 해외로 떠난 일은 교과서가 든 까닭이 아니에요.",
+    "학생 수가 늘었다는 것만으로 익숙하지 않은 문화를 접하게 되지 않아요. 까닭은 다양한 문화적 배경을 지닌 구성원의 증가예요."
+   ],
+   "detail": "오늘날 우리나라에서는 과거에 비해 익숙하지 않은 문화를 접할 기회가 늘어나고 있어요. 이는 세계화로 다른 나라에서 이주해 온 사람들이 많아지면서 다양한 문화적 배경을 지닌 구성원이 증가했기 때문이에요. 표에서도 이주해 온 가정의 학생이 4명에서 31명으로, 출신 나라가 2개국에서 9개국으로 늘었어요. 이런 변화 속에서 서로 다른 문화를 어떤 태도로 바라볼지 고민할 필요가 커지고 있어요.",
+   "tip": "낯선 문화를 접할 기회가 늘어난 까닭 = 세계화로 이주해 온 사람이 늘어 구성원의 문화적 배경이 다양해짐.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "익숙하지 않은 문화를 접할 기회",
+     "text": "오늘날 우리나라에서는 과거에 비해 익숙하지 않은 문화를 접할 기회가 늘어나고 있어요. 세계화로 다른 나라에서 이주해 온 사람들이 많아지면서 다양한 문화적 배경을 지닌 구성원이 증가하였기 때문이에요. 그래서 서로 다른 문화를 어떤 태도로 바라볼 것인지 고민할 필요성이 커지고 있어요."
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 394 120' width='394' height='120' font-family='sans-serif'><rect width='394' height='120' fill='#fff'/><rect x='2' y='2' width='190' height='32' fill='#e8eff7' stroke='#555'/><text x='97.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='192' y='2' width='100' height='32' fill='#e8eff7' stroke='#555'/><text x='242.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>과거</text><rect x='292' y='2' width='100' height='32' fill='#e8eff7' stroke='#555'/><text x='342.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>오늘날</text><rect x='2' y='34' width='190' height='50' fill='#fff' stroke='#555'/><text x='97.0' y='55.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>외국에서 이주해 온 가정의</text><text x='97.0' y='73.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>학생 수</text><rect x='192' y='34' width='100' height='50' fill='#fff' stroke='#555'/><text x='201' y='64.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>4명</text><rect x='292' y='34' width='100' height='50' fill='#fff' stroke='#555'/><text x='301' y='64.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>31명</text><rect x='2' y='84' width='190' height='32' fill='#fff' stroke='#555'/><text x='97.0' y='105.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>학생들의 출신 나라 수</text><rect x='192' y='84' width='100' height='32' fill='#fff' stroke='#555'/><text x='201' y='105.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>2개국</text><rect x='292' y='84' width='100' height='32' fill='#fff' stroke='#555'/><text x='301' y='105.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>9개국</text></svg>",
+    "caption": "A중학교의 변화(가상의 자료)"
+   }
+  },
+  {
+   "id": "u8-Q20-b",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "문화 다양성과 이주(세계화)",
+   "source": "교과서 p.157",
+   "question": "표는 가상의 'B구'에서 나타난 변화이다. B구의 주민 중 출신 나라가 다양해진 배경으로 가장 적절한 것은?",
+   "choices": [
+    "B구 주민들이 외국의 문화를 동경하여, 자기 문화를 버리고 다른 나라의 방식을 따랐기 때문이다.",
+    "B구에서 외국어 교육이 크게 확대되어, 외국 문화를 배우려는 주민이 많이 늘었기 때문이다.",
+    "B구의 전체 주민 수가 늘어나면서, 주민들의 생활 방식과 취향이 다양해졌기 때문이다.",
+    "세계화로 외국에서 이주해 오는 사람들이 늘어, 문화적 배경이 다양한 주민이 많아졌기 때문이다.",
+    "B구 주민들이 해외로 많이 이주해 갔다가 돌아오면서, 다른 나라의 문화를 가져왔기 때문이다."
+   ],
+   "answer": 4,
+   "explanation": "표에서 외국 출신 주민과 출신 나라가 늘었으므로, 세계화 속에서 다른 나라에서 이주해 오는 사람들이 늘어 문화적 배경이 다양한 주민이 많아진 것이 배경이에요.",
+   "choiceExplanations": [
+    "다른 문화를 동경해 따르는 것은 문화 사대주의의 태도이고, 출신 나라가 다양해진 배경이 아니에요. 표는 외국 출신 주민의 증가를 보여 줘요.",
+    "표의 변화는 외국어 교육이 아니라 외국 출신 주민 자체의 증가예요. 교과서가 든 까닭은 이주해 온 사람들의 증가예요.",
+    "주민 수가 늘었다는 것만으로는 출신 나라가 늘지 않아요. 출신 나라가 늘어난 것은 다른 나라에서 이주해 온 사람들이 많아졌기 때문이에요.",
+    "정답. 표에서 외국 출신 주민과 출신 나라가 늘었으므로, 세계화 속에서 다른 나라에서 이주해 오는 사람들이 늘어 문화적 배경이 다양한 주민이 많아진 것이 배경이에요.",
+    "표는 B구에 외국 출신 주민이 늘었다는 것이에요. 주민이 해외로 이주한 일은 표나 교과서의 까닭이 아니에요."
+   ],
+   "detail": "세계화로 다른 나라에서 이주해 온 사람들이 많아지면 다양한 문화적 배경을 지닌 구성원이 증가해요. 표에서 B구의 외국 출신 주민은 120명에서 1,480명으로, 출신 나라는 3개국에서 21개국으로 늘었어요. 그러면 익숙하지 않은 문화를 접할 기회가 늘고, 서로 다른 문화를 어떤 태도로 바라볼지 고민할 필요성도 커져요.",
+   "tip": "출신 나라가 다양해진 배경 = 세계화로 이주해 온 사람들의 증가.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "익숙하지 않은 문화를 접할 기회",
+     "text": "오늘날 우리나라에서는 과거에 비해 익숙하지 않은 문화를 접할 기회가 늘어나고 있어요. 세계화로 다른 나라에서 이주해 온 사람들이 많아지면서 다양한 문화적 배경을 지닌 구성원이 증가하였기 때문이에요. 그래서 서로 다른 문화를 어떤 태도로 바라볼 것인지 고민할 필요성이 커지고 있어요."
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 394 102' width='394' height='102' font-family='sans-serif'><rect width='394' height='102' fill='#fff'/><rect x='2' y='2' width='190' height='32' fill='#e8eff7' stroke='#555'/><text x='97.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>구분</text><rect x='192' y='2' width='100' height='32' fill='#e8eff7' stroke='#555'/><text x='242.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>과거</text><rect x='292' y='2' width='100' height='32' fill='#e8eff7' stroke='#555'/><text x='342.0' y='23.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>오늘날</text><rect x='2' y='34' width='190' height='32' fill='#fff' stroke='#555'/><text x='97.0' y='55.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>외국 출신 주민 수</text><rect x='192' y='34' width='100' height='32' fill='#fff' stroke='#555'/><text x='201' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>120명</text><rect x='292' y='34' width='100' height='32' fill='#fff' stroke='#555'/><text x='301' y='55.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>1,480명</text><rect x='2' y='66' width='190' height='32' fill='#fff' stroke='#555'/><text x='97.0' y='87.0' font-size='13' text-anchor='middle' fill='#222' font-weight='normal'>주민의 출신 나라 수</text><rect x='192' y='66' width='100' height='32' fill='#fff' stroke='#555'/><text x='201' y='87.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>3개국</text><rect x='292' y='66' width='100' height='32' fill='#fff' stroke='#555'/><text x='301' y='87.0' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>21개국</text></svg>",
+    "caption": "B구의 변화(가상의 자료)"
+   }
+  },
+  {
+   "id": "u8-Q21-a",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "미디어의 종류(매체 구분)",
+   "source": "교과서 p.152",
+   "question": "그림은 가상의 가족이 미디어를 이용하는 장면이다. (가)~(다)에서 이용한 미디어를 매체의 종류에 따라 분류하여 바르게 연결한 것은?",
+   "choices": [
+    "(가) 음성 매체 (나) 인쇄 매체 (다) 영상 매체",
+    "(가) 인쇄 매체 (나) 영상 매체 (다) 음성 매체",
+    "(가) 인쇄 매체 (나) 음성 매체 (다) 영상 매체",
+    "(가) 음성 매체 (나) 영상 매체 (다) 인쇄 매체",
+    "(가) 영상 매체 (나) 음성 매체 (다) 인쇄 매체"
+   ],
+   "answer": 3,
+   "explanation": "(가)의 신문은 인쇄 매체, (나)의 라디오는 음성 매체, (다)의 텔레비전은 영상 매체이다.",
+   "choiceExplanations": [
+    "(가)를 음성 매체로 연결했지만 (가)의 신문은 글과 사진을 종이에 인쇄한 인쇄 매체예요. (나)를 인쇄 매체로 연결했지만 (나)의 라디오는 소리로 정보를 전하는 음성 매체예요.",
+    "(나)를 영상 매체로 연결했지만 (나)의 라디오는 소리로 정보를 전하는 음성 매체예요. (다)를 음성 매체로 연결했지만 (다)의 텔레비전은 화면으로 영상을 전하는 영상 매체예요.",
+    "정답. (가)의 신문은 인쇄 매체, (나)의 라디오는 음성 매체, (다)의 텔레비전은 영상 매체이다.",
+    "(가)를 음성 매체로 연결했지만 (가)의 신문은 글과 사진을 종이에 인쇄한 인쇄 매체예요. (나)를 영상 매체로 연결했지만 (나)의 라디오는 소리로 정보를 전하는 음성 매체예요. (다)를 인쇄 매체로 연결했지만 (다)의 텔레비전은 화면으로 영상을 전하는 영상 매체예요.",
+    "(가)를 영상 매체로 연결했지만 (가)의 신문은 글과 사진을 종이에 인쇄한 인쇄 매체예요. (다)를 인쇄 매체로 연결했지만 (다)의 텔레비전은 화면으로 영상을 전하는 영상 매체예요."
+   ],
+   "detail": "책이나 신문 같은 것은 인쇄 매체, 라디오는 음성 매체, 텔레비전은 영상 매체로 나눠요. (가)는 배달된 신문을 펼쳐 읽는 장면이라 인쇄 매체예요. (나)는 라디오로 소식을 듣는 장면이라 음성 매체, (다)는 텔레비전으로 뉴스 영상을 보는 장면이라 영상 매체예요.",
+   "tip": "종이에 인쇄=인쇄 매체, 소리=음성 매체, 화면 영상=영상 매체.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "과거에 주로 이용한 매체",
+     "head": [
+      "종류",
+      "예"
+     ],
+     "rows": [
+      [
+       "인쇄 매체",
+       "책, 신문"
+      ],
+      [
+       "음성 매체",
+       "라디오"
+      ],
+      [
+       "영상 매체",
+       "텔레비전"
+      ]
+     ]
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 430 172' width='430' height='172' font-family='sans-serif'><rect width='430' height='172' fill='#fff'/><rect x='3' y='4' width='424' height='46' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='4' width='56' height='46' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='32.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(가)</text><text x='70' y='32.3' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>할아버지는 마루에서 오늘 배달된 신문을 펼쳐 읽는다.</text><rect x='3' y='60' width='424' height='46' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='60' width='56' height='46' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='88.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(나)</text><text x='70' y='88.3' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>아버지는 운전을 하며 라디오로 교통 소식을 듣는다.</text><rect x='3' y='116' width='424' height='46' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='116' width='56' height='46' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='144.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(다)</text><text x='70' y='144.3' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>누나는 거실에서 텔레비전으로 뉴스 영상을 본다.</text></svg>",
+    "caption": "가족의 미디어 이용 장면(가상의 자료)"
+   }
+  },
+  {
+   "id": "u8-Q21-b",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "미디어의 종류(매체 구분)",
+   "source": "교과서 p.152",
+   "question": "그림은 가상의 학생들이 미디어를 이용하는 장면이다. (가)~(다)에서 이용한 미디어를 매체의 종류에 따라 분류하여 바르게 연결한 것은?",
+   "choices": [
+    "(가) 인쇄 매체 (나) 음성 매체 (다) 영상 매체",
+    "(가) 음성 매체 (나) 영상 매체 (다) 인쇄 매체",
+    "(가) 영상 매체 (나) 인쇄 매체 (다) 음성 매체",
+    "(가) 영상 매체 (나) 음성 매체 (다) 인쇄 매체",
+    "(가) 인쇄 매체 (나) 영상 매체 (다) 음성 매체"
+   ],
+   "answer": 3,
+   "explanation": "(가)의 텔레비전은 영상 매체, (나)의 책은 인쇄 매체, (다)의 라디오는 음성 매체이다.",
+   "choiceExplanations": [
+    "(가)를 인쇄 매체로 연결했지만 (가)의 텔레비전은 화면으로 영상을 전하는 영상 매체예요. (나)를 음성 매체로 연결했지만 (나)의 책은 글을 종이에 인쇄한 인쇄 매체예요. (다)를 영상 매체로 연결했지만 (다)의 라디오는 소리로 정보를 전하는 음성 매체예요.",
+    "(가)를 음성 매체로 연결했지만 (가)의 텔레비전은 화면으로 영상을 전하는 영상 매체예요. (나)를 영상 매체로 연결했지만 (나)의 책은 글을 종이에 인쇄한 인쇄 매체예요. (다)를 인쇄 매체로 연결했지만 (다)의 라디오는 소리로 정보를 전하는 음성 매체예요.",
+    "정답. (가)의 텔레비전은 영상 매체, (나)의 책은 인쇄 매체, (다)의 라디오는 음성 매체이다.",
+    "(나)를 음성 매체로 연결했지만 (나)의 책은 글을 종이에 인쇄한 인쇄 매체예요. (다)를 인쇄 매체로 연결했지만 (다)의 라디오는 소리로 정보를 전하는 음성 매체예요.",
+    "(가)를 인쇄 매체로 연결했지만 (가)의 텔레비전은 화면으로 영상을 전하는 영상 매체예요. (나)를 영상 매체로 연결했지만 (나)의 책은 글을 종이에 인쇄한 인쇄 매체예요."
+   ],
+   "detail": "텔레비전은 영상 매체, 책은 인쇄 매체, 라디오는 음성 매체예요. (가)는 거실에서 텔레비전으로 다큐멘터리를 보는 장면이므로 영상 매체예요. (나)는 도서관에서 책을 읽는 장면이므로 인쇄 매체, (다)는 라디오 음악 방송을 듣는 장면이므로 음성 매체예요. 이용하는 방식(보기·읽기·듣기)을 매체 이름과 함께 떠올려 보세요.",
+   "tip": "읽는 종이=인쇄, 듣는 소리=음성, 보는 화면=영상.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "과거에 주로 이용한 매체",
+     "head": [
+      "종류",
+      "예"
+     ],
+     "rows": [
+      [
+       "인쇄 매체",
+       "책, 신문"
+      ],
+      [
+       "음성 매체",
+       "라디오"
+      ],
+      [
+       "영상 매체",
+       "텔레비전"
+      ]
+     ]
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 430 208' width='430' height='208' font-family='sans-serif'><rect width='430' height='208' fill='#fff'/><rect x='3' y='4' width='424' height='58' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='4' width='56' height='58' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='38.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(가)</text><text x='70' y='28.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>하준이는 거실에서 텔레비전으로 동물 다큐멘터리를</text><text x='70' y='47.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>본다.</text><rect x='3' y='72' width='424' height='58' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='72' width='56' height='58' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='106.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(나)</text><text x='70' y='96.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>서아는 도서관에서 책을 읽으며 숙제에 쓸 내용을</text><text x='70' y='115.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>찾는다.</text><rect x='3' y='140' width='424' height='58' rx='8' fill='#f6f9fc' stroke='#5b7ea6' stroke-width='1.5'/><rect x='3' y='140' width='56' height='58' rx='8' fill='#dbe7f4' stroke='#5b7ea6' stroke-width='1.5'/><text x='31' y='174.0' font-size='15' text-anchor='middle' fill='#1f3b5c' font-weight='bold'>(다)</text><text x='70' y='164.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>지민이는 방에서 라디오 음악 방송을 들으며 청소를</text><text x='70' y='183.8' font-size='13' text-anchor='start' fill='#222' font-weight='normal'>한다.</text></svg>",
+    "caption": "학생들의 미디어 이용 장면(가상의 자료)"
+   }
+  },
+  {
    "id": "u8-S01-a",
    "slot": "S01",
    "type": "essay",

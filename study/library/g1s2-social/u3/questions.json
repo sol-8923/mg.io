@@ -1730,6 +1730,388 @@
    }
   },
   {
+   "id": "u3-Q17-a",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "유럽 도시의 영향력과 특징(국제기구·유럽 연합 본부·문화 도시)",
+   "source": "교과서 p.57~59",
+   "question": "표는 학생이 유럽의 네 도시 (가)~(라)를 조사해 적은 메모이다(도시 이름은 적지 않음). 이에 대한 설명으로 옳은 것만을 〈보기〉에서 있는 대로 고른 것은?",
+   "choices": [
+    "ㄱ, ㄷ",
+    "ㄴ, ㄹ",
+    "ㄷ, ㄹ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄱ, ㄷ, ㄹ"
+   ],
+   "answer": 5,
+   "explanation": "옳은 진술은 ㄱ, ㄷ, ㄹ이에요. (가)는 스위스의 제네바, (다)는 문화·예술 도시로 유명한 오스트리아의 빈, (라)는 러시아의 수도 모스크바예요.",
+   "choiceExplanations": [
+    "ㄱ과 ㄷ은 옳지만 ㄹ도 옳아요. 구소련 국가들에게 영향력이 크고 성 바실리 대성당이 있는 (라)는 러시아의 수도 모스크바인데, 이 진술이 빠졌어요.",
+    "ㄹ은 옳지만 ㄴ은 옳지 않아요. 유럽 연합과 북대서양 조약 기구의 본부가 있는 (나)는 독일이 아니라 벨기에에 있어요. 옳은 ㄱ과 ㄷ도 빠졌어요.",
+    "ㄷ과 ㄹ은 옳지만 국제기구 본부가 많은 (가) 도시가 스위스에 있다는 ㄱ도 옳은데 빠졌어요. 두 진술만으로는 옳은 것을 다 고르지 못해요.",
+    "ㄱ과 ㄷ은 옳지만 ㄴ은 옳지 않아요. '유럽의 수도'로 불리는 (나)의 소재지는 독일이 아니에요. 또 옳은 ㄹ이 빠졌어요.",
+    "정답. 옳은 진술은 ㄱ, ㄷ, ㄹ이에요. (가)는 스위스의 제네바, (다)는 문화·예술 도시로 유명한 오스트리아의 빈, (라)는 러시아의 수도 모스크바예요."
+   ],
+   "detail": "(가)는 세계 무역 기구와 세계 보건 기구 같은 국제기구의 본부가 많은 도시로, 스위스의 제네바예요(p.58). (나)는 유럽 연합과 북대서양 조약 기구의 본부가 있어 '유럽의 수도'로 불리는 벨기에의 브뤼셀이에요(p.59). (다)는 고전 음악의 성지이자 구시가지 전체가 세계 문화유산인 오스트리아의 빈으로, 파리와 함께 문화·예술 도시로 유명해요(p.57, p.59). (라)는 구소련 국가들에게 영향력이 큰 러시아의 수도 모스크바예요(p.58). 따라서 ㄴ만 소재 나라가 틀려요.",
+   "tip": "메모에서 '본부', '고전 음악', '구소련'처럼 그 도시만의 단서를 찾아 도시를 먼저 정한 뒤 나라와 기능을 따져요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "두루두루: 도시별 특징(교과서 p.58~59)",
+     "text": "제네바(스위스)는 세계 무역 기구(WTO), 국제 노동 기구(ILO), 세계 보건 기구(WHO) 등 세계적으로 영향력이 큰 국제기구의 본부가 많은 도시예요. 브뤼셀(벨기에)은 유럽 연합(EU)과 북대서양 조약 기구(NATO)의 본부가 있어 '유럽의 수도'라고 불려요. 빈(오스트리아)은 유명한 예술가들이 활동한 고전 음악의 성지로, 구시가지 전체가 유네스코 세계 문화유산에 등재되었고 예술의 도시로 불려요. 모스크바(러시아)는 러시아의 수도로 러시아와 구소련 국가들에게 영향력이 큰 도시이고, 성 바실리 대성당이 유네스코 세계 문화유산에 등재되었어요."
+    }
+   ],
+   "fixedOrder": true,
+   "passageTitle": "보기",
+   "passage": "〈보기〉\nㄱ. (가) 도시는 스위스에 있다.\nㄴ. (나) 도시는 독일에 있으며 '유럽의 수도'라고도 불린다.\nㄷ. (다) 도시는 문화·예술 도시로 분류할 수 있다.\nㄹ. (라) 도시는 러시아의 수도이다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 478 188' width='478' font-family='sans-serif'><rect width='478' height='188' fill='#fff'/><rect x='1' y='1' width='56' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='6' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>구분</text><rect x='57' y='1' width='420' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='62' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>학생이 적은 도시 소개 메모</text><rect x='1' y='26' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='42' font-size='12' fill='#111' font-family='sans-serif' >(가)</text><rect x='57' y='26' width='420' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='42' font-size='12' fill='#111' font-family='sans-serif' >세계 무역 기구(WTO), 세계 보건 기구(WHO) 등 영향력이</text><text x='62' y='57' font-size='12' fill='#111' font-family='sans-serif' >큰 국제기구의 본부가 많다.</text><rect x='1' y='66' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='82' font-size='12' fill='#111' font-family='sans-serif' >(나)</text><rect x='57' y='66' width='420' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='82' font-size='12' fill='#111' font-family='sans-serif' >유럽 연합(EU)의 본부와 북대서양 조약 기구(NATO)의</text><text x='62' y='97' font-size='12' fill='#111' font-family='sans-serif' >본부가 있어 유럽의 여러 국가에 큰 영향을 준다.</text><rect x='1' y='106' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='122' font-size='12' fill='#111' font-family='sans-serif' >(다)</text><rect x='57' y='106' width='420' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='122' font-size='12' fill='#111' font-family='sans-serif' >유명한 예술가들이 활동한 고전 음악의 성지이며, 구시가지 전체가</text><text x='62' y='137' font-size='12' fill='#111' font-family='sans-serif' >유네스코 세계 문화유산에 등재되었다.</text><rect x='1' y='146' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='162' font-size='12' fill='#111' font-family='sans-serif' >(라)</text><rect x='57' y='146' width='420' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='162' font-size='12' fill='#111' font-family='sans-serif' >구소련 국가들에게 영향력이 큰 도시이며, 상징 건축물인 성</text><text x='62' y='177' font-size='12' fill='#111' font-family='sans-serif' >바실리 대성당이 유네스코 세계 문화유산에 등재되었다.</text></svg>",
+    "caption": "학생이 적은 도시 소개 메모(모식도)"
+   }
+  },
+  {
+   "id": "u3-Q17-b",
+   "slot": "Q17",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "유럽 도시의 영향력과 특징(국제기구·유럽 연합 본부·문화 도시)",
+   "source": "교과서 p.57~59",
+   "question": "표는 학생이 유럽의 도시를 조사해 정리한 것이다. 도시와 그 특징을 옳게 연결한 것만을 표의 ㄱ~ㄹ에서 있는 대로 고른 것은?",
+   "choices": [
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄷ, ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄴ, ㄷ, ㄹ"
+   ],
+   "answer": 2,
+   "explanation": "옳은 것은 ㄱ, ㄷ이에요. 유럽 연합과 북대서양 조약 기구의 본부는 브뤼셀에 있고, 구시가지 전체가 세계 문화유산인 예술의 도시는 빈이에요.",
+   "choiceExplanations": [
+    "ㄱ은 옳지만 ㄴ은 옳지 않아요. 음악·춤 축제가 열리는 고전 음악의 성지는 제네바가 아니라 빈이에요. 빈에 대한 설명인 ㄷ이 빠졌어요.",
+    "정답. 옳은 것은 ㄱ, ㄷ이에요. 유럽 연합과 북대서양 조약 기구의 본부는 브뤼셀에 있고, 구시가지 전체가 세계 문화유산인 예술의 도시는 빈이에요.",
+    "ㄷ은 옳지만 ㄹ은 옳지 않아요. 모스크바는 러시아와 구소련 국가들에게 영향력이 큰 도시이고, 유럽 연합의 본부가 있는 곳은 브뤼셀이에요. ㄱ도 빠졌어요.",
+    "ㄱ은 옳지만 ㄴ과 ㄹ은 특징을 다른 도시에 잘못 연결했어요. 옳은 ㄷ이 빠졌고 옳지 않은 두 항목이 들어갔어요.",
+    "ㄷ은 옳지만 ㄴ(음악·춤 축제는 빈)과 ㄹ(유럽 연합 본부는 브뤼셀)은 틀린 연결이에요. 옳은 ㄱ도 빠졌어요."
+   ],
+   "detail": "브뤼셀은 유럽 연합과 북대서양 조약 기구의 본부가 있어 '유럽의 수도'로 불리고(p.59), 빈은 구시가지 전체가 유네스코 세계 문화유산에 등재된 예술의 도시예요(p.59). 제네바는 세계 무역 기구 등 국제기구의 본부가 많은 도시라서 고전 음악의 성지라는 ㄴ의 설명과 맞지 않아요(p.58). 모스크바는 러시아의 수도로 구소련 국가들에게 영향력이 큰 도시이므로 유럽 연합 본부가 있다는 ㄹ도 틀려요(p.58). 따라서 올바른 연결은 ㄱ, ㄷ이에요.",
+   "tip": "도시마다 대표 단서(본부, 고전 음악, 구소련)를 짝으로 외우면 잘못 바꿔 놓은 항목이 보여요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "두루두루: 도시별 특징(교과서 p.58~59)",
+     "text": "제네바(스위스)는 세계 무역 기구(WTO), 국제 노동 기구(ILO), 세계 보건 기구(WHO) 등 세계적으로 영향력이 큰 국제기구의 본부가 많은 도시예요. 브뤼셀(벨기에)은 유럽 연합(EU)과 북대서양 조약 기구(NATO)의 본부가 있어 '유럽의 수도'라고 불려요. 빈(오스트리아)은 유명한 예술가들이 활동한 고전 음악의 성지로, 구시가지 전체가 유네스코 세계 문화유산에 등재되었고 예술의 도시로 불려요. 모스크바(러시아)는 러시아의 수도로 러시아와 구소련 국가들에게 영향력이 큰 도시이고, 성 바실리 대성당이 유네스코 세계 문화유산에 등재되었어요."
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 482 203' width='482' font-family='sans-serif'><rect width='482' height='203' fill='#fff'/><rect x='1' y='1' width='56' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='6' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>기호</text><rect x='57' y='1' width='120' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='62' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>도시(나라)</text><rect x='177' y='1' width='304' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='182' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>학생이 정리한 내용</text><rect x='1' y='26' width='56' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='42' font-size='12' fill='#111' font-family='sans-serif' >ㄱ</text><rect x='57' y='26' width='120' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='42' font-size='12' fill='#111' font-family='sans-serif' >브뤼셀(벨기에)</text><rect x='177' y='26' width='304' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='182' y='42' font-size='12' fill='#111' font-family='sans-serif' >유럽 연합(EU)과 북대서양 조약</text><text x='182' y='57' font-size='12' fill='#111' font-family='sans-serif' >기구(NATO)의 본부가 있어 '유럽의</text><text x='182' y='72' font-size='12' fill='#111' font-family='sans-serif' >수도'로 불린다.</text><rect x='1' y='81' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='97' font-size='12' fill='#111' font-family='sans-serif' >ㄴ</text><rect x='57' y='81' width='120' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='97' font-size='12' fill='#111' font-family='sans-serif' >제네바(스위스)</text><rect x='177' y='81' width='304' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='182' y='97' font-size='12' fill='#111' font-family='sans-serif' >고전 음악의 성지로 불리며 해마다 다양한</text><text x='182' y='112' font-size='12' fill='#111' font-family='sans-serif' >음악·춤 축제가 열린다.</text><rect x='1' y='121' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='137' font-size='12' fill='#111' font-family='sans-serif' >ㄷ</text><rect x='57' y='121' width='120' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='137' font-size='12' fill='#111' font-family='sans-serif' >빈(오스트리아)</text><rect x='177' y='121' width='304' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='182' y='137' font-size='12' fill='#111' font-family='sans-serif' >구시가지 전체가 유네스코 세계 문화유산에</text><text x='182' y='152' font-size='12' fill='#111' font-family='sans-serif' >등재된 예술의 도시이다.</text><rect x='1' y='161' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='177' font-size='12' fill='#111' font-family='sans-serif' >ㄹ</text><rect x='57' y='161' width='120' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='177' font-size='12' fill='#111' font-family='sans-serif' >모스크바(러시아)</text><rect x='177' y='161' width='304' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='182' y='177' font-size='12' fill='#111' font-family='sans-serif' >유럽 연합(EU)의 본부가 있어 유럽의 여러</text><text x='182' y='192' font-size='12' fill='#111' font-family='sans-serif' >국가에 큰 영향을 준다.</text></svg>",
+    "caption": "학생이 정리한 유럽 도시 표(모식도)"
+   }
+  },
+  {
+   "id": "u3-Q18-a",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "영국이 유럽 연합을 탈퇴한 까닭(자료 해석 후 원인 추론)",
+   "source": "교과서 p.65",
+   "question": "표는 가상의 나라 E국에서 유럽 연합 탈퇴를 묻는 국민 투표를 앞두고, 탈퇴에 찬성하는 시민 1,000명에게 가장 큰 이유 한 가지만 고르게 한 가상의 조사 결과이다. 이 자료를 해석한 내용으로 옳은 것은?",
+   "choices": [
+    "이주민 때문에 겪는 취업 어려움이 가장 많은 응답이며, 이 이유는 영국이 탈퇴한 까닭에 해당한다.",
+    "분담금 부담이 가장 많은 응답이고, 독자적 언어와 문화를 지키려는 이유도 영국이 탈퇴한 까닭에 해당한다.",
+    "분담금 부담과 이주민 문제를 든 응답의 합은 60%에 못 미치며, 두 이유는 영국이 탈퇴한 까닭과 관계가 없다.",
+    "분담금 부담과 이주민 문제를 든 응답을 합하면 70%를 넘고, 두 이유는 영국이 탈퇴한 까닭과 일치한다.",
+    "분담금 부담을 든 응답이 가장 많고, 영국이 탈퇴한 까닭에 해당하는 이유는 이 한 가지뿐이다."
+   ],
+   "answer": 4,
+   "explanation": "(가) 분담금 부담 38%와 (나) 이주민 때문에 일자리를 얻기 어렵다는 이유 34%를 합하면 72%예요. 이 두 이유는 영국이 유럽 연합을 탈퇴한 까닭과 같은 종류예요.",
+   "choiceExplanations": [
+    "표에서 가장 큰 비율은 분담금 부담(38%)이에요. 취업 어려움은 두 번째(34%)라서 가장 많은 응답이라는 부분이 틀려요.",
+    "분담금 부담이 가장 많다는 부분은 맞지만, 언어와 문화를 지키려는 이유는 교과서가 영국의 탈퇴 까닭으로 제시한 내용이 아니에요.",
+    "두 응답을 더하면 38%와 34%의 합인 72%예요. 또 두 이유는 교과서가 제시한 영국의 탈퇴 배경과 같아서 관계가 없다는 부분도 틀려요.",
+    "정답. (가) 분담금 부담 38%와 (나) 이주민 때문에 일자리를 얻기 어렵다는 이유 34%를 합하면 72%예요. 이 두 이유는 영국이 유럽 연합을 탈퇴한 까닭과 같은 종류예요.",
+    "영국은 분담금 증가 외에 이주민 유입으로 영국인의 취업이 어려워진 것도 탈퇴 까닭이었어요. 표의 이주민 문제도 같은 종류의 이유라서 한 가지뿐이라는 말은 틀려요."
+   ],
+   "detail": "교과서에 따르면 영국은 유럽 연합의 재정 위기로 분담금이 증가했고, 이주민이 늘어 영국인의 취업이 어려워지면서 탈퇴를 요구하는 목소리가 커졌어요(p.65). 표의 (가)는 분담금 부담, (나)는 이주민 유입에 따른 취업 어려움이어서 이 두 가지에 해당하고, 합은 38+34=72%로 70%를 넘어요. (다) 독자적 언어와 문화를 지키려는 이유는 영국의 탈퇴 까닭으로 제시되지 않았어요. 표의 가장 큰 비율은 (가)라는 점도 함께 확인해야 해요.",
+   "tip": "표의 숫자를 먼저 읽고(가장 큰 값, 합), 그 이유가 교과서의 영국 사례와 같은 종류인지 이어서 확인해요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "영국의 유럽 연합 탈퇴 배경(교과서 p.65)",
+     "text": "2012년 유럽 연합(EU)의 재정 위기로 영국이 내는 유럽 연합 분담금이 증가했어요. 또 영국 안으로 이주민이 들어오면서 영국인의 취업이 어려워지자 영국 안에서 유럽 연합을 탈퇴하자는 목소리가 커졌어요. 이에 따라 국민 투표가 열렸고, 영국은 2020년 1월 공식적으로 유럽 연합을 탈퇴했어요."
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 468 173' width='468' font-family='sans-serif'><rect width='468' height='173' fill='#fff'/><rect x='1' y='1' width='56' height='40' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='6' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>구분</text><rect x='57' y='1' width='330' height='40' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='62' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>탈퇴에 찬성하는 가장 큰 이유</text><rect x='387' y='1' width='80' height='40' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='392' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>응답</text><text x='392' y='32' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>비율(%)</text><rect x='1' y='41' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='57' font-size='12' fill='#111' font-family='sans-serif' >(가)</text><rect x='57' y='41' width='330' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='57' font-size='12' fill='#111' font-family='sans-serif' >유럽 연합의 재정 위기 뒤로 해마다 내는 분담금이</text><text x='62' y='72' font-size='12' fill='#111' font-family='sans-serif' >늘어 부담이 커졌다.</text><rect x='387' y='41' width='80' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='392' y='57' font-size='12' fill='#111' font-family='sans-serif' >38</text><rect x='1' y='81' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='97' font-size='12' fill='#111' font-family='sans-serif' >(나)</text><rect x='57' y='81' width='330' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='97' font-size='12' fill='#111' font-family='sans-serif' >다른 회원국에서 온 이주민이 늘어 자국민이 일자리를</text><text x='62' y='112' font-size='12' fill='#111' font-family='sans-serif' >얻기 어려워졌다.</text><rect x='387' y='81' width='80' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='392' y='97' font-size='12' fill='#111' font-family='sans-serif' >34</text><rect x='1' y='121' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='137' font-size='12' fill='#111' font-family='sans-serif' >(다)</text><rect x='57' y='121' width='330' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='137' font-size='12' fill='#111' font-family='sans-serif' >독자적인 언어와 문화를 지키며 따로 살고 싶다.</text><rect x='387' y='121' width='80' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='392' y='137' font-size='12' fill='#111' font-family='sans-serif' >18</text><rect x='1' y='146' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='162' font-size='12' fill='#111' font-family='sans-serif' >(라)</text><rect x='57' y='146' width='330' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='62' y='162' font-size='12' fill='#111' font-family='sans-serif' >기타</text><rect x='387' y='146' width='80' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='392' y='162' font-size='12' fill='#111' font-family='sans-serif' >10</text></svg>",
+    "caption": "E국의 탈퇴 찬성 이유 조사표(가상의 자료, 모식도)"
+   }
+  },
+  {
+   "id": "u3-Q18-b",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 5,
+   "concept": "영국이 유럽 연합을 탈퇴한 까닭(자료 해석 후 원인 추론)",
+   "source": "교과서 p.65",
+   "question": "표는 가상의 나라 F국이 유럽 연합 회원국으로 지내는 동안 4년간 나타난 변화를 조사한 자료이다. 이 자료를 해석한 내용으로 옳은 것은?",
+   "choices": [
+    "분담금은 해마다 늘었지만 탈퇴 찬성 여론은 3년 차부터 줄었으며, 영국의 탈퇴 배경과 다른 방향의 변화이다.",
+    "이주민 수가 늘수록 일자리를 얻기 어렵다는 응답은 줄었으므로 이주민 유입은 탈퇴 여론과 관계가 없다.",
+    "네 항목이 모두 해마다 늘었고, 이는 영국에서 탈퇴 목소리가 커진 배경과 같은 방향이다.",
+    "탈퇴 찬성 여론은 2년 차에 이미 절반을 넘었고, 그 원인은 분담금 증가 하나뿐이다.",
+    "탈퇴 찬성 여론은 4년 차에도 1년 차의 두 배에 못 미치며, 영국의 탈퇴 배경과 같은 방향의 변화이다."
+   ],
+   "answer": 3,
+   "explanation": "표에서 분담금 지수(100→141), 이주민 수(20→48만 명), 일자리를 얻기 어렵다는 응답(9→24%), 탈퇴 찬성 여론(21→49%)이 모두 해마다 늘었어요. 이는 분담금 증가와 이주민 유입에 따른 취업 어려움으로 탈퇴 목소리가 커진 영국의 배경과 같은 방향이에요.",
+   "choiceExplanations": [
+    "탈퇴 찬성 여론은 21%, 27%, 36%, 49%로 해마다 늘었어요. 3년 차부터 줄었다는 부분이 표와 맞지 않아요.",
+    "이주민 수가 20만 명에서 48만 명으로 늘 때 일자리가 어렵다는 응답도 9%에서 24%로 늘었어요. 줄었다는 해석은 표와 맞지 않아요.",
+    "정답. 표에서 분담금 지수(100→141), 이주민 수(20→48만 명), 일자리를 얻기 어렵다는 응답(9→24%), 탈퇴 찬성 여론(21→49%)이 모두 해마다 늘었어요. 이는 분담금 증가와 이주민 유입에 따른 취업 어려움으로 탈퇴 목소리가 커진 영국의 배경과 같은 방향이에요.",
+    "2년 차 찬성 여론은 27%라서 절반에 못 미쳐요. 또 영국의 탈퇴 까닭에는 분담금 증가뿐 아니라 이주민 유입에 따른 취업 어려움도 있었어요.",
+    "4년 차 찬성 여론 49%는 1년 차 21%의 두 배(42%)를 넘어요. 두 배에 못 미친다는 수치 판독이 틀려요."
+   ],
+   "detail": "영국은 유럽 연합의 재정 위기로 분담금이 증가했고, 이주민의 유입으로 영국인의 취업이 어려워지자 탈퇴를 요구하는 목소리가 커졌어요(p.65). F국의 표에서도 분담금과 이주민 수가 늘고 취업 어려움을 호소하는 응답이 커지면서 탈퇴 찬성 여론이 높아졌어요. 다만 이 표는 가상의 자료이므로 같은 방향으로 변했다는 점만 읽고 그 이상의 원인을 단정하지 않는 것이 중요해요. 숫자 판독이 틀린 보기(3년 차 감소, 2년 차 절반 초과, 두 배 미만)는 표와 맞지 않아요.",
+   "tip": "표의 모든 줄이 같은 방향으로 변했는지 숫자를 확인한 뒤 교과서의 영국 사례와 비교해요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "영국의 유럽 연합 탈퇴 배경(교과서 p.65)",
+     "text": "2012년 유럽 연합(EU)의 재정 위기로 영국이 내는 유럽 연합 분담금이 증가했어요. 또 영국 안으로 이주민이 들어오면서 영국인의 취업이 어려워지자 영국 안에서 유럽 연합을 탈퇴하자는 목소리가 커졌어요. 이에 따라 국민 투표가 열렸고, 영국은 2020년 1월 공식적으로 유럽 연합을 탈퇴했어요."
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 173' width='462' font-family='sans-serif'><rect width='462' height='173' fill='#fff'/><rect x='1' y='1' width='236' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='6' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>구분</text><rect x='237' y='1' width='56' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='242' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>1년 차</text><rect x='293' y='1' width='56' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='298' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>2년 차</text><rect x='349' y='1' width='56' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='354' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>3년 차</text><rect x='405' y='1' width='56' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='410' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>4년 차</text><rect x='1' y='26' width='236' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='42' font-size='12' fill='#111' font-family='sans-serif' >유럽 연합에 내는</text><text x='6' y='57' font-size='12' fill='#111' font-family='sans-serif' >분담금(1년 차=100, 가상의</text><text x='6' y='72' font-size='12' fill='#111' font-family='sans-serif' >지수)</text><rect x='237' y='26' width='56' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='242' y='42' font-size='12' fill='#111' font-family='sans-serif' >100</text><rect x='293' y='26' width='56' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='298' y='42' font-size='12' fill='#111' font-family='sans-serif' >112</text><rect x='349' y='26' width='56' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='354' y='42' font-size='12' fill='#111' font-family='sans-serif' >126</text><rect x='405' y='26' width='56' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='410' y='42' font-size='12' fill='#111' font-family='sans-serif' >141</text><rect x='1' y='81' width='236' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='97' font-size='12' fill='#111' font-family='sans-serif' >이주민 수(만 명)</text><rect x='237' y='81' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='242' y='97' font-size='12' fill='#111' font-family='sans-serif' >20</text><rect x='293' y='81' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='298' y='97' font-size='12' fill='#111' font-family='sans-serif' >26</text><rect x='349' y='81' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='354' y='97' font-size='12' fill='#111' font-family='sans-serif' >35</text><rect x='405' y='81' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='410' y='97' font-size='12' fill='#111' font-family='sans-serif' >48</text><rect x='1' y='106' width='236' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='122' font-size='12' fill='#111' font-family='sans-serif' >일자리를 얻기 어렵다고 답한</text><text x='6' y='137' font-size='12' fill='#111' font-family='sans-serif' >자국민(%)</text><rect x='237' y='106' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='242' y='122' font-size='12' fill='#111' font-family='sans-serif' >9</text><rect x='293' y='106' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='298' y='122' font-size='12' fill='#111' font-family='sans-serif' >12</text><rect x='349' y='106' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='354' y='122' font-size='12' fill='#111' font-family='sans-serif' >17</text><rect x='405' y='106' width='56' height='40' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='410' y='122' font-size='12' fill='#111' font-family='sans-serif' >24</text><rect x='1' y='146' width='236' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='162' font-size='12' fill='#111' font-family='sans-serif' >탈퇴에 찬성하는 여론(%)</text><rect x='237' y='146' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='242' y='162' font-size='12' fill='#111' font-family='sans-serif' >21</text><rect x='293' y='146' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='298' y='162' font-size='12' fill='#111' font-family='sans-serif' >27</text><rect x='349' y='146' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='354' y='162' font-size='12' fill='#111' font-family='sans-serif' >36</text><rect x='405' y='146' width='56' height='25' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='410' y='162' font-size='12' fill='#111' font-family='sans-serif' >49</text></svg>",
+    "caption": "F국의 4년간 변화 조사표(가상의 자료, 모식도)"
+   }
+  },
+  {
+   "id": "u3-Q19-a",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "온대·냉대 기후 구분과 지중해성 기후 지역의 농작물 특성",
+   "source": "교과서 p.54, p.50",
+   "question": "표는 유럽의 세 지역 (가)~(다)의 기후를 정리한 것이고, 글은 (가) 지역의 농가에 대한 설명이다. 이 자료에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "(가)와 (나)는 모두 온대 기후이며, (가) 지역의 작물은 고온 건조한 여름철을 견디기 알맞다.",
+    "(가)와 (다)는 모두 온대 기후이며, (가) 지역의 작물은 길고 추운 겨울을 견디기 알맞다.",
+    "(나)와 (다)는 모두 냉대 기후이며, (나) 지역은 (가) 지역보다 계절별 강수량의 차이가 크다.",
+    "(가)와 (나)는 모두 온대 기후이며, (가) 지역의 작물은 일 년 내내 고르게 내리는 비에 알맞다.",
+    "(나)와 (다)는 모두 온대 기후이며, (다) 지역은 (나) 지역보다 겨울이 짧고 따뜻한 편이다."
+   ],
+   "answer": 1,
+   "explanation": "(가) 지중해성 기후와 (나) 서안 해양성 기후는 모두 온대 기후이고, (다)는 겨울이 길고 추운 냉대 기후예요. (가) 지역의 뿌리가 깊고 껍질이 두꺼운 작물은 고온 건조한 여름철을 견디는 데 알맞아요.",
+   "choiceExplanations": [
+    "정답. (가) 지중해성 기후와 (나) 서안 해양성 기후는 모두 온대 기후이고, (다)는 겨울이 길고 추운 냉대 기후예요. (가) 지역의 뿌리가 깊고 껍질이 두꺼운 작물은 고온 건조한 여름철을 견디는 데 알맞아요.",
+    "(다)는 겨울이 길고 추운 냉대 기후라서 온대 기후가 아니에요. 또 (가)의 작물은 추운 겨울이 아니라 덥고 건조한 여름철을 견디기 알맞아요.",
+    "(나)는 계절별 강수량이 고른 온대 기후라서 냉대 기후가 아니에요. 또 (가)는 여름과 겨울의 강수 차이가 큰 쪽이라서 (나)가 더 크다는 비교도 거꾸로예요.",
+    "(가)와 (나)가 온대 기후라는 점은 맞지만, (가)는 여름이 건조한 지역이에요. 비가 고르게 내리는 곳은 (나)이므로 작물이 알맞은 까닭이 틀려요.",
+    "(다)는 겨울이 길고 추운 냉대 기후로 온대 기후가 아니에요. 겨울이 짧고 따뜻하다는 비교도 표의 내용과 반대예요."
+   ],
+   "detail": "교과서에서 유럽에는 서안 해양성 기후와 지중해성 기후 같은 온대 기후가 넓게 나타나고, 북부·동부 유럽에는 겨울이 길고 추운 냉대 기후가 분포해요(p.54). 표의 (가)는 여름이 덥고 건조한 지중해성 기후, (나)는 연교차가 작고 강수량이 고른 서안 해양성 기후, (다)는 냉대 기후예요. 또 지중해 연안에서는 고온 건조한 여름철을 잘 견딜 수 있도록 뿌리가 깊고 껍질이 두꺼운 작물을 주로 재배해요(p.50). 기후 분류와 작물의 까닭을 모두 맞게 말한 설명만 정답이에요.",
+   "tip": "기후의 특징으로 온대와 냉대를 가른 뒤, 작물의 특성은 그 지역의 여름·겨울 환경과 연결해서 확인해요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "기후 구분과 작물의 특성(교과서 p.54, p.50)",
+     "text": "유럽에는 서안 해양성 기후와 지중해성 기후 같은 온대 기후가 넓게 나타나요. 북부 유럽과 동부 유럽에는 겨울이 길고 추운 냉대 기후가 넓게 분포해요. 지중해 연안에서는 고온 건조한 여름철을 잘 견딜 수 있도록 뿌리가 깊고 껍질이 두꺼운 작물을 주로 재배해요."
+    }
+   ],
+   "passageTitle": "글",
+   "passage": "(가) 지역의 농가에서는 뿌리가 깊고 껍질이 두꺼운 작물을 주로 기른다.",
+   "figure": {
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 466 83' width='466' font-family='sans-serif'><rect width='466' height='83' fill='#fff'/><rect x='1' y='1' width='70' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='6' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>구분</text><rect x='71' y='1' width='160' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='76' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>(가) 지역</text><rect x='231' y='1' width='130' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='236' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>(나) 지역</text><rect x='361' y='1' width='104' height='25' fill='#e8eef5' stroke='#666' stroke-width='0.8'/><text x='366' y='17' font-size='12' fill='#111' font-family='sans-serif' font-weight='bold'>(다) 지역</text><rect x='1' y='26' width='70' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='6' y='42' font-size='12' fill='#111' font-family='sans-serif' >기후 특징</text><rect x='71' y='26' width='160' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='76' y='42' font-size='12' fill='#111' font-family='sans-serif' >여름은 덥고 건조하며,</text><text x='76' y='57' font-size='12' fill='#111' font-family='sans-serif' >겨울은 온화하고 비가</text><text x='76' y='72' font-size='12' fill='#111' font-family='sans-serif' >비교적 많이 내린다.</text><rect x='231' y='26' width='130' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='236' y='42' font-size='12' fill='#111' font-family='sans-serif' >기온의 연교차가</text><text x='236' y='57' font-size='12' fill='#111' font-family='sans-serif' >작고, 계절별</text><text x='236' y='72' font-size='12' fill='#111' font-family='sans-serif' >강수량이 고르다.</text><rect x='361' y='26' width='104' height='55' fill='#fff' stroke='#666' stroke-width='0.8'/><text x='366' y='42' font-size='12' fill='#111' font-family='sans-serif' >겨울이 길고</text><text x='366' y='57' font-size='12' fill='#111' font-family='sans-serif' >춥다.</text></svg>",
+    "caption": "유럽 세 지역의 기후 정리표(모식도)"
+   }
+  },
+  {
+   "id": "u3-Q19-b",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 4,
+   "concept": "온대·냉대 기후 구분과 지중해성 기후 지역의 농작물 특성",
+   "source": "교과서 p.54, p.50",
+   "question": "다음은 유럽의 기후와 농업에 대한 학생 보고서의 일부이다. ㉠~㉣에 들어갈 말을 옳게 짝지은 것은?",
+   "choices": [
+    "냉대 – 지중해성 – 여름이 고온 건조하기 – 온대",
+    "온대 – 서안 해양성 – 여름이 고온 건조하기 – 냉대",
+    "온대 – 지중해성 – 일 년 내내 비가 고르게 내리기 – 냉대",
+    "온대 – 지중해성 – 여름이 고온 건조하기 – 냉대",
+    "온대 – 지중해성 – 여름이 고온 건조하기 – 온대"
+   ],
+   "answer": 4,
+   "explanation": "서안 해양성 기후와 지중해성 기후는 온대 기후이고, 뿌리가 깊고 껍질이 두꺼운 작물을 기르는 지중해성 기후 지역은 여름이 고온 건조하기 때문이에요. 겨울이 길고 추운 기후는 냉대 기후예요.",
+   "choiceExplanations": [
+    "서안 해양성 기후와 지중해성 기후는 겨울이 길고 추운 냉대 기후가 아니라 온대 기후예요. 겨울이 길고 추운 기후는 냉대 기후이므로 ㉠과 ㉣을 서로 바꿔 썼어요.",
+    "뿌리가 깊고 껍질이 두꺼운 작물을 기르는 곳은 여름이 덥고 건조한 지중해성 기후 지역이에요. 서안 해양성 기후 지역은 연교차가 작고 비가 고르게 내려요.",
+    "지중해성 기후 지역의 여름은 덥고 건조해요. 비가 고르게 내려서가 아니라 고온 건조한 여름철을 잘 견딜 수 있도록 이런 작물을 길러요.",
+    "정답. 서안 해양성 기후와 지중해성 기후는 온대 기후이고, 뿌리가 깊고 껍질이 두꺼운 작물을 기르는 지중해성 기후 지역은 여름이 고온 건조하기 때문이에요. 겨울이 길고 추운 기후는 냉대 기후예요.",
+    "㉠~㉢은 맞지만 겨울이 길고 추운 기후는 온대가 아니라 냉대 기후예요. 그래서 ㉣이 틀려요."
+   ],
+   "detail": "교과서는 서안 해양성 기후와 지중해성 기후 등을 온대 기후로 설명하고, 북부·동부 유럽의 겨울이 길고 추운 기후를 냉대 기후라고 해요(p.54). 지중해 연안의 에스파냐·이탈리아·그리스 등에서는 고온 건조한 여름철을 잘 견딜 수 있도록 뿌리가 깊고 껍질이 두꺼운 작물을 주로 재배해요(p.50). 따라서 ㉠은 온대, ㉡은 지중해성, ㉢은 여름이 고온 건조하기 때문, ㉣은 냉대예요. 네 칸 가운데 한 칸이라도 틀리면 오답이므로 칸마다 이유를 확인해요.",
+   "tip": "서안 해양성·지중해성은 온대, 겨울이 길고 춥다면 냉대, 여름이 덥고 건조하면 지중해성으로 칸마다 따로 확인해요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "기후 구분과 작물의 특성(교과서 p.54, p.50)",
+     "text": "유럽에는 서안 해양성 기후와 지중해성 기후 같은 온대 기후가 넓게 나타나요. 북부 유럽과 동부 유럽에는 겨울이 길고 추운 냉대 기후가 넓게 분포해요. 지중해 연안에서는 고온 건조한 여름철을 잘 견딜 수 있도록 뿌리가 깊고 껍질이 두꺼운 작물을 주로 재배해요."
+    }
+   ],
+   "passageTitle": "보고서",
+   "passage": "유럽에는 서안 해양성 기후, 지중해성 기후 등 ( ㉠ ) 기후가 넓게 나타난다. 이 가운데 ( ㉡ ) 기후 지역에서는 뿌리가 깊고 껍질이 두꺼운 작물을 기르는데, 이는 이 지역의 ( ㉢ ) 때문이다. 한편 겨울이 길고 추운 기후는 ( ㉣ ) 기후이다."
+  },
+  {
+   "id": "u3-Q20-a",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "유럽의 위치",
+   "source": "교과서 p.51",
+   "question": "다음은 유럽의 위치를 조사한 보고서의 일부이다. ㉠~㉢에 들어갈 말을 옳게 짝지은 것은?",
+   "choices": [
+    "남 – 중위도 – 아시아",
+    "북 – 저위도 – 아시아",
+    "북 – 중위도 – 아시아",
+    "북 – 중위도 – 아프리카",
+    "남 – 고위도 – 아프리카"
+   ],
+   "answer": 3,
+   "explanation": "유럽은 북반구 중위도에 있는 대륙이고 아시아와 맞닿아 있어요.",
+   "choiceExplanations": [
+    "유럽은 남반구가 아니라 북반구에 있는 대륙이에요.",
+    "유럽은 적도 부근인 저위도가 아니라 중위도에 자리해요.",
+    "정답. 유럽은 북반구 중위도에 있는 대륙이고 아시아와 맞닿아 있어요.",
+    "유럽과 맞닿아 있는 대륙은 아프리카가 아니라 아시아예요. 남쪽에는 지중해가 놓여 있어요.",
+    "반구, 위도, 맞닿은 대륙이 모두 틀려요. 유럽은 북반구 중위도에서 아시아와 맞닿아 있어요."
+   ],
+   "detail": "교과서는 유럽을 북반구 중위도에 있는 대륙으로 소개하고 아시아와 맞닿아 있다고 설명해요(p.51). 세 칸 가운데 한 칸이라도 다르면 오답이에요. 반구, 위도, 맞닿아 있는 대륙을 한 묶음으로 확인해야 해요.",
+   "tip": "유럽은 북반구, 중위도, 아시아와 맞닿음 세 가지를 한 묶음으로 기억해요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "유럽의 위치(교과서 p.51)",
+     "text": "유럽은 북반구 중위도에 있는 대륙이고 아시아와 맞닿아 있어요. 북쪽으로는 북극해, 서쪽으로는 대서양, 남쪽에는 지중해를 접하고 있어요."
+    }
+   ],
+   "passageTitle": "보고서",
+   "passage": "유럽은 ( ㉠ )반구의 ( ㉡ )에 있는 대륙으로, ( ㉢ )와 맞닿아 있다."
+  },
+  {
+   "id": "u3-Q20-b",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "유럽의 위치",
+   "source": "교과서 p.51",
+   "question": "유럽이 접하고 있는 바다에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "북쪽으로는 대서양, 서쪽으로는 북극해를 접하고 있다.",
+    "북쪽으로는 북극해를 접하고, 서쪽으로는 아시아와 맞닿아 있다.",
+    "남반구에 있는 대륙으로, 서쪽으로는 대서양을 접하고 있다.",
+    "북쪽으로는 대서양을 접하지만, 서쪽으로는 바다와 접하지 않는다.",
+    "북쪽으로는 북극해, 서쪽으로는 대서양을 접하고 있다."
+   ],
+   "answer": 5,
+   "explanation": "유럽은 북쪽으로 북극해, 서쪽으로 대서양을 접하고 있어요.",
+   "choiceExplanations": [
+    "두 바다의 방향을 서로 바꿨어요. 북쪽에 있는 바다가 북극해이고, 서쪽에 있는 바다가 대서양이에요.",
+    "아시아와 맞닿아 있다는 점은 맞지만 서쪽에서 유럽을 맞이하는 것은 대서양이에요. 맞닿은 대륙과 방향을 잘못 연결했어요.",
+    "서쪽에 대서양이 있다는 점은 맞지만 유럽은 남반구가 아니라 북반구에 있는 대륙이에요.",
+    "북쪽에 접한 바다는 대서양이 아니라 북극해예요. 서쪽에도 대서양이 있어서 바다와 접하지 않는다는 설명도 틀려요.",
+    "정답. 유럽은 북쪽으로 북극해, 서쪽으로 대서양을 접하고 있어요."
+   ],
+   "detail": "교과서는 유럽이 북쪽으로 북극해, 서쪽으로 대서양, 남쪽으로 지중해를 접하고 있다고 설명해요(p.51). 그래서 북쪽의 북극해와 서쪽의 대서양을 짝지은 설명이 옳아요. 방향과 바다 이름을 한 쌍으로 기억하고, 반구와 맞닿은 대륙의 설명도 함께 확인해야 해요.",
+   "tip": "방향 낱말(북쪽·서쪽)과 바다 이름을 한 쌍씩 짝지어 기억해요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "유럽의 위치(교과서 p.51)",
+     "text": "유럽은 북반구 중위도에 있는 대륙이고 아시아와 맞닿아 있어요. 북쪽으로는 북극해, 서쪽으로는 대서양, 남쪽에는 지중해를 접하고 있어요."
+    }
+   ]
+  },
+  {
+   "id": "u3-Q21-a",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "유럽 도시 중심부의 광장",
+   "source": "교과서 p.56",
+   "question": "역사가 깊은 유럽 도시의 중심부에 있는 '광장'에 대한 설명으로 옳은 것은?",
+   "choices": [
+    "군사 훈련, 성곽 수비 등을 위한 장소로 이용되었다.",
+    "집회, 시장, 문화 활동 등을 위한 장소로 이용되었다.",
+    "곡물 저장, 물건 하역 등을 위한 장소로 이용되었다.",
+    "왕실의 사냥, 궁중 연회 등을 위한 장소로 이용되었다.",
+    "공장 노동자의 숙박, 생산 활동 등을 위한 장소로 이용되었다."
+   ],
+   "answer": 2,
+   "explanation": "광장은 집회, 시장, 문화 활동 등을 위한 장소로 이용되었어요.",
+   "choiceExplanations": [
+    "교과서가 제시한 광장의 쓰임은 집회, 시장, 문화 활동 등이에요. 군사 훈련과 성곽 수비는 제시되지 않았어요.",
+    "정답. 광장은 집회, 시장, 문화 활동 등을 위한 장소로 이용되었어요.",
+    "곡물 저장과 하역은 교과서가 광장의 쓰임으로 든 내용이 아니에요. 광장은 사람들이 모이는 장소였어요.",
+    "왕실 행사는 교과서가 말한 광장의 쓰임이 아니에요. 광장은 시민이 모이는 열린 장소였어요.",
+    "숙박과 생산 활동은 광장의 쓰임으로 제시되지 않았어요. 광장은 집회, 시장, 문화 활동의 장소였어요."
+   ],
+   "detail": "교과서는 역사가 깊은 유럽 도시의 중심에 있는 광장이 집회, 시장, 문화 활동 등을 위한 장소로 이용되었다고 설명해요(p.56). 프라하의 구시가지 광장과 뮌헨의 마리엔 광장이 대표적인 예예요. 군사 훈련·성곽 수비, 곡물 저장·하역, 왕실 행사, 노동자 숙박·생산 활동은 광장의 쓰임으로 제시되지 않았어요.",
+   "tip": "광장의 쓰임은 모이는 것(집회), 사고파는 것(시장), 즐기는 것(문화 활동) 세 가지로 기억해요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "광장(교과서 p.56)",
+     "text": "역사가 깊은 유럽 도시의 중심에 있는 광장은 집회, 시장, 문화 활동 등을 위한 장소로 이용되었어요. 프라하의 구시가지 광장과 뮌헨의 마리엔 광장이 그 예예요."
+    }
+   ]
+  },
+  {
+   "id": "u3-Q21-b",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 3,
+   "concept": "유럽 도시 중심부의 광장",
+   "source": "교과서 p.56",
+   "question": "다음은 가상의 도시 X시 중심부 광장의 하루를 적은 글이다. (가)~(다)에 나타난 광장의 쓰임을 순서대로 옳게 짝지은 것은?",
+   "choices": [
+    "집회 – 시장 – 문화 활동",
+    "시장 – 문화 활동 – 집회",
+    "문화 활동 – 시장 – 집회",
+    "시장 – 집회 – 문화 활동",
+    "집회 – 문화 활동 – 시장"
+   ],
+   "answer": 4,
+   "explanation": "(가)는 상인들이 물건을 사고파는 시장, (나)는 시민들이 모여 의견을 모으는 집회, (다)는 공연을 즐기는 문화 활동이에요.",
+   "choiceExplanations": [
+    "(가)는 상인들이 물건을 사고파는 모습이므로 시장이에요. (나)는 시민이 의견을 모으는 모습이므로 집회예요. 앞의 두 쓰임을 바꿔 썼어요.",
+    "(나)는 시민이 모여 의견을 모으고 목소리를 내는 모습이므로 집회예요. (다)의 공연 장면이 문화 활동이라서 뒤의 두 쓰임을 바꿔 썼어요.",
+    "(가)에서 사고파는 모습은 시장이고, 문화 활동은 (다)의 공연 장면이에요. 세 쓰임을 모두 한 칸씩 어긋나게 짝지었어요.",
+    "정답. (가)는 상인들이 물건을 사고파는 시장, (나)는 시민들이 모여 의견을 모으는 집회, (다)는 공연을 즐기는 문화 활동이에요.",
+    "(가)는 시장, (나)는 집회, (다)는 문화 활동이에요. 세 장면 모두 다른 쓰임에 연결했어요."
+   ],
+   "detail": "교과서는 유럽 도시 중심의 광장이 집회, 시장, 문화 활동 등을 위한 장소로 이용되었다고 설명해요(p.56). (가)에서는 상인들이 물건을 사고팔므로 시장, (나)에서는 시민들이 모여 의견을 모으므로 집회, (다)에서는 악단의 연주를 즐기므로 문화 활동이에요. 장면의 행동을 쓰임의 이름으로 바꾸어 읽으면 돼요.",
+   "tip": "장면에서 사람들이 하는 행동(사고팔기, 모여 의견 내기, 공연 즐기기)을 쓰임의 이름으로 옮겨요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "광장(교과서 p.56)",
+     "text": "역사가 깊은 유럽 도시의 중심에 있는 광장은 집회, 시장, 문화 활동 등을 위한 장소로 이용되었어요. 프라하의 구시가지 광장과 뮌헨의 마리엔 광장이 그 예예요."
+    }
+   ],
+   "passageTitle": "X시 광장의 하루",
+   "passage": "(가) 새벽마다 상인들이 모여 채소와 꽃을 사고판다.\n(나) 오후에는 시민들이 모여 도시의 일에 대해 의견을 나누고 목소리를 낸다.\n(다) 저녁에는 악단이 연주를 하고 사람들이 공연을 즐긴다."
+  },
+  {
    "id": "u3-S01-a",
    "slot": "S01",
    "type": "essay",
