@@ -1330,6 +1330,426 @@
    }
   },
   {
+   "id": "u5-Q11-a",
+   "slot": "Q11",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "종이테이프 접기와 평행선",
+   "source": "교과서 p.157",
+   "question": "직사각형 모양의 종이테이프 ABCD를 그림과 같이 변 AD 위의 점 E와 변 BC 위의 점 F를 지나는 선분 EF를 접는 선으로 하여 접었더니, 점 D와 점 C가 각각 점 P와 점 Q에 놓였다. ∠BFE=66°일 때, ∠AEP(=∠x)의 크기는?",
+   "choices": [
+    "48°",
+    "57°",
+    "66°",
+    "114°",
+    "132°"
+   ],
+   "answer": 1,
+   "explanation": "AD∥BC이므로 엇각 ∠DEF=∠BFE=66°이고, 접은 각 ∠PEF=∠DEF=66°이다. 세 점 A, E, D가 한 직선 위에 있으므로 ∠AEP=180°−66°−66°=48°이다.",
+   "choiceExplanations": [
+    "정답. AD∥BC이므로 엇각 ∠DEF=∠BFE=66°이고, 접은 각 ∠PEF=∠DEF=66°이다. 세 점 A, E, D가 한 직선 위에 있으므로 ∠AEP=180°−66°−66°=48°이다.",
+    "∠AEF=180°−66°=114°를 반으로 나눈 값이에요. 선분 EF가 이등분하는 것은 ∠AEP가 아니라 접기 전후의 각 ∠DEF와 ∠PEF가 이루는 ∠DEP예요.",
+    "엇각 ∠DEF=66°를 그대로 답으로 쓴 값이에요. 평각 180° 안에는 ∠DEF와 접은 각 ∠PEF가 함께 들어 있어서 ∠AEP를 구하려면 66°를 두 번 빼야 해요.",
+    "평각에서 ∠DEF만 빼서 ∠AEF=114°를 구하고 멈춘 값이에요. ∠AEF 안에 접은 각 ∠PEF=66°가 들어 있어서 이것도 빼야 ∠AEP가 돼요.",
+    "∠DEF와 접은 각 ∠PEF를 더한 ∠DEP(=66°+66°)의 크기예요. ∠AEP는 ∠DEP와 합해서 평각이 되는 각이에요."
+   ],
+   "detail": "AD∥BC이고 직선 EF가 두 직선과 만나므로 ∠DEF와 ∠BFE는 엇각이라 크기가 같아요(교과서 p.157). 종이를 접으면 접힌 부분이 선분 EF를 기준으로 포개어지므로 ∠PEF=∠DEF=66°예요(합동인 도형의 대응각의 크기는 같아요, p.166). 세 점 A, E, D가 한 직선 위에 있어 ∠AED는 평각 180°이므로(p.146) ∠AEP=180°−66°−66°=48°예요.\n확인: ∠AEP+∠PEF+∠FED=48°+66°+66°=180°예요.",
+   "tip": "접기 문제는 '엇각으로 같은 각 찾기 → 접은 각은 같다 → 한 직선 위의 각의 합은 180°' 순서로 푼다.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "평행선과 엇각",
+     "text": "서로 다른 두 직선이 한 직선과 만날 때 두 직선이 평행하면 엇각의 크기는 서로 같다."
+    },
+    {
+     "kind": "text",
+     "title": "접은 각",
+     "text": "종이를 접으면 접는 선을 기준으로 포개어지는 두 도형은 합동이므로 대응하는 각의 크기가 같다."
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 152\" width=\"300\" height=\"152\" font-family=\"sans-serif\"><polygon points=\"25.0,40.0 25.0,92.0 205.0,92.0 181.8,40.0\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"181.8,40.0 148.3,77.3 186.9,112.1 205.0,92.0\" fill=\"#e3e3e3\" stroke=\"#222\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"181.8\" y1=\"40.0\" x2=\"205.0\" y2=\"92.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"13.0\" y=\"37.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"13.0\" y=\"105.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><text x=\"187.8\" y=\"31.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">E</text><text x=\"217.0\" y=\"109.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">F</text><text x=\"134.3\" y=\"78.3\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">P</text><text x=\"186.9\" y=\"133.1\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">Q</text><path d=\"M196.9,73.7 A20,20 0 0 0 185.0,92.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"174.8\" y=\"76.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">66°</text><path d=\"M157.8,40.0 A24,24 0 0 0 165.8,57.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"145.3\" y=\"60.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\" font-style=\"italic\">x</text></svg>",
+    "caption": "직사각형 종이테이프를 선분 EF로 접은 모양"
+   }
+  },
+  {
+   "id": "u5-Q11-b",
+   "slot": "Q11",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "종이테이프 접기와 평행선",
+   "source": "교과서 p.157",
+   "question": "직사각형 모양의 종이테이프 ABCD를 그림과 같이 변 AD 위의 점 E와 변 BC 위의 점 F를 지나는 선분 EF를 접는 선으로 하여 접었더니, 점 A와 점 B가 각각 점 P와 점 Q에 놓였다. ∠BFE=136°일 때, ∠CFQ(=∠x)의 크기는?",
+   "choices": [
+    "44°",
+    "46°",
+    "88°",
+    "92°",
+    "136°"
+   ],
+   "answer": 4,
+   "explanation": "세 점 B, F, C가 한 직선 위에 있으므로 ∠EFC=180°−136°=44°이고, 접은 각 ∠EFQ=∠EFB=136°이므로 ∠CFQ=∠EFQ−∠EFC=136°−44°=92°이다.",
+   "choiceExplanations": [
+    "세 점 B, F, C가 한 직선 위에 있어 구한 ∠EFC=180°−136°=44°를 그대로 답으로 쓴 값이에요. ∠CFQ는 ∠EFQ 안에서 ∠EFC를 뺀 나머지 각이에요.",
+    "∠EFQ−∠EFC=92°를 접는 선 EF가 반으로 나눈다고 잘못 생각해 2로 나눈 값이에요. ∠CFQ는 두 각의 차 그 자체예요.",
+    "∠EFC=44°를 두 배한 값이에요. 접은 각은 같은 크기로 포개어질 뿐 ∠EFC의 두 배가 되지 않아요(이 크기는 ∠CFQ와 합해서 평각이 되는 ∠BFQ의 크기예요).",
+    "정답. 세 점 B, F, C가 한 직선 위에 있으므로 ∠EFC=180°−136°=44°이고, 접은 각 ∠EFQ=∠EFB=136°이므로 ∠CFQ=∠EFQ−∠EFC=136°−44°=92°이다.",
+    "접은 각 ∠EFQ=∠BFE=136°를 그대로 답으로 쓴 값이에요. ∠EFQ 안에는 ∠EFC=44°도 들어 있어서 ∠CFQ는 이보다 작아요."
+   ],
+   "detail": "세 점 B, F, C가 한 직선 위에 있어 ∠BFE와 ∠EFC는 합이 평각 180°이므로 ∠EFC=180°−136°=44°예요(교과서 p.146). 종이를 접으면 선분 EF를 기준으로 포개어지므로 ∠EFQ=∠EFB=136°예요(합동인 도형의 대응각, p.166). ∠EFQ 안에 ∠EFC와 ∠CFQ가 이어져 있으므로 ∠CFQ=136°−44°=92°예요.\n확인: ∠EFC+∠CFQ=44°+92°=136°로 접은 각 ∠EFQ와 같아요.",
+   "tip": "접은 각은 같다는 것과 한 직선 위의 각의 합이 180°라는 것을 함께 쓴다.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "접은 각",
+     "text": "종이를 접으면 접는 선을 기준으로 포개어지는 두 도형은 합동이므로 대응하는 각의 크기가 같다."
+    },
+    {
+     "kind": "text",
+     "title": "평각",
+     "text": "두 변이 한 직선을 이루는 각을 평각이라 하고, 평각의 크기는 180°이다."
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 218\" width=\"320\" height=\"218\" font-family=\"sans-serif\"><polygon points=\"163.8,40.0 290.0,40.0 290.0,92.0 110.0,92.0\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"25.0,40.0 25.0,92.0 110.0,92.0 163.8,40.0\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"163.8,40.0 159.0,178.8 107.0,176.9 110.0,92.0\" fill=\"#e3e3e3\" stroke=\"#222\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"163.8\" y1=\"40.0\" x2=\"110.0\" y2=\"92.0\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"13.0\" y=\"37.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"13.0\" y=\"105.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><text x=\"167.8\" y=\"31.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">E</text><text x=\"98.0\" y=\"109.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">F</text><text x=\"302.0\" y=\"37.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">D</text><text x=\"302.0\" y=\"105.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text><text x=\"171.0\" y=\"179.8\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">P</text><text x=\"121.0\" y=\"189.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">Q</text><path d=\"M124.4,78.1 A20,20 0 0 0 90.0,92.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"91.5\" y=\"68.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">136°</text><path d=\"M109.1,118.0 A26,26 0 0 0 136.0,92.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"147.2\" y=\"128.2\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\" font-style=\"italic\">x</text></svg>",
+    "caption": "직사각형 종이테이프를 선분 EF로 접은 모양"
+   }
+  },
+  {
+   "id": "u5-Q12-a",
+   "slot": "Q12",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "ASA 합동의 활용",
+   "source": "교과서 p.167",
+   "question": "다음 그림에서 선분 AD와 선분 BC는 점 O에서 만나고, 점 O는 선분 AD의 중점이다. AB∥CD일 때, 〈보기〉에서 옳은 것만을 있는 대로 고른 것은?",
+   "choices": [
+    "ㄱ, ㄴ, ㄹ",
+    "ㄷ, ㄹ, ㅁ",
+    "ㄱ, ㅁ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "explanation": "AB∥CD이므로 엇각 ∠OAB=∠ODC(ㄱ)이고, 맞꼭지각 ∠AOB=∠DOC(ㄴ)이며 AO=DO이므로 한 변과 그 양 끝 각이 같아 ASA 합동(ㄷ)이다. BO=DO(ㄹ)와 AB=DO(ㅁ)는 대응변이 아니라서 성립한다고 할 수 없다.",
+   "choiceExplanations": [
+    "ㄱ, ㄴ은 옳지만 ㄹ은 옳지 않아요. △AOB≡△DOC에서 BO의 대응변은 DO가 아니라 CO이고, 그림에서도 BO가 DO보다 짧아요. ㄷ도 옳은데 빠졌어요.",
+    "ㄷ은 옳지만 ㄹ과 ㅁ은 옳지 않아요. BO는 CO와, AB는 DC와 길이가 같을 뿐이에요. 평행선의 엇각으로 얻는 ㄱ과 맞꼭지각인 ㄴ이 빠졌어요.",
+    "ㄱ은 옳지만 ㅁ은 옳지 않아요. AB와 길이가 같다고 말할 수 있는 선분은 대응변 DC뿐이에요. 맞꼭지각인 ㄴ과 ASA 합동인 ㄷ도 옳은데 빠졌어요.",
+    "정답. AB∥CD이므로 엇각 ∠OAB=∠ODC(ㄱ)이고, 맞꼭지각 ∠AOB=∠DOC(ㄴ)이며 AO=DO이므로 한 변과 그 양 끝 각이 같아 ASA 합동(ㄷ)이다. BO=DO(ㄹ)와 AB=DO(ㅁ)는 대응변이 아니라서 성립한다고 할 수 없다.",
+    "ㄴ, ㄷ은 옳지만 엇각으로 크기가 같은 ㄱ(∠OAB=∠ODC)도 옳은데 빠졌어요. AB∥CD이므로 직선 AD를 지나는 엇각이에요."
+   ],
+   "detail": "AB∥CD이므로 직선 AD를 지나는 엇각 ∠OAB와 ∠ODC의 크기가 같아요(교과서 p.157). 두 직선 AD, BC가 만나 생긴 맞꼭지각 ∠AOB와 ∠DOC의 크기도 같아요(p.147). 점 O가 AD의 중점이라 AO=DO이므로 △AOB와 △DOC는 한 변의 길이와 그 양 끝 각의 크기가 각각 같은 ASA 합동이에요(p.167).\n합동이면 대응변의 길이가 같아 AB=DC, BO=CO예요(p.166). BO와 DO, AB와 DO는 대응변이 아니라서 같다고 할 수 없어요.",
+   "tip": "합동을 보인 뒤에는 대응하는 꼭짓점 순서(A↔D, O↔O, B↔C)로 읽어 대응변·대응각을 찾는다.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "ASA 합동",
+     "text": "대응하는 한 변의 길이가 같고, 그 양 끝 각의 크기가 각각 같으면 두 삼각형은 합동이다."
+    },
+    {
+     "kind": "text",
+     "title": "합동인 삼각형",
+     "text": "합동인 두 삼각형에서 대응변의 길이와 대응각의 크기는 각각 같다."
+    }
+   ],
+   "passageTitle": "〈보기〉",
+   "passage": "ㄱ. ∠OAB=∠ODC\nㄴ. ∠AOB=∠DOC\nㄷ. 주어진 조건만으로 △AOB≡△DOC임을 보일 수 있고, 이때 합동 조건은 ASA이다.\nㄹ. BO=DO\nㅁ. AB=DO",
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"330\" height=\"200\" font-family=\"sans-serif\"><line x1=\"105.0\" y1=\"60.0\" x2=\"225.0\" y2=\"140.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"210.0\" y1=\"60.0\" x2=\"120.0\" y2=\"140.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"105.0\" y1=\"60.0\" x2=\"210.0\" y2=\"60.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"120.0\" y1=\"140.0\" x2=\"225.0\" y2=\"140.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"137.8\" y1=\"75.8\" x2=\"132.2\" y2=\"84.2\" stroke=\"#222\" stroke-width=\"1.4\"/><line x1=\"197.8\" y1=\"115.8\" x2=\"192.2\" y2=\"124.2\" stroke=\"#222\" stroke-width=\"1.4\"/><path d=\"M152.5,65.0 L160.5,60.0 L152.5,55.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><path d=\"M167.5,145.0 L175.5,140.0 L167.5,135.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"93.0\" y=\"57.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"222.0\" y=\"57.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><text x=\"108.0\" y=\"157.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text><text x=\"237.0\" y=\"157.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">D</text><text x=\"165.0\" y=\"91.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">O</text></svg>",
+    "caption": "AO=DO, AB∥CD"
+   }
+  },
+  {
+   "id": "u5-Q12-b",
+   "slot": "Q12",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "ASA 합동의 활용",
+   "source": "교과서 p.167",
+   "question": "다음 그림의 사각형 ABCD에서 ∠BAC=∠DAC, ∠BCA=∠DCA이다. 〈보기〉에서 옳은 것만을 있는 대로 고른 것은?",
+   "choices": [
+    "ㄱ, ㄴ, ㅁ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄴ, ㄹ, ㅁ",
+    "ㄱ, ㄷ, ㅁ",
+    "ㄷ, ㄹ"
+   ],
+   "answer": 1,
+   "explanation": "AC는 두 삼각형에 공통인 변(ㄱ)이고, ∠BAC=∠DAC, ∠BCA=∠DCA이므로 한 변과 그 양 끝 각이 같아 ASA 합동(ㄴ)이다. 합동이므로 대응각 ∠ABC=∠ADC(ㅁ)이다. SAS는 쓸 수 없고(ㄷ), BC와 AB는 대응변이 아니다(ㄹ).",
+   "choiceExplanations": [
+    "정답. AC는 두 삼각형에 공통인 변(ㄱ)이고, ∠BAC=∠DAC, ∠BCA=∠DCA이므로 한 변과 그 양 끝 각이 같아 ASA 합동(ㄴ)이다. 합동이므로 대응각 ∠ABC=∠ADC(ㅁ)이다. SAS는 쓸 수 없고(ㄷ), BC와 AB는 대응변이 아니다(ㄹ).",
+    "ㄱ, ㄴ은 옳지만 ㄷ은 옳지 않아요. 주어진 조건에서 길이가 같다고 알 수 있는 변은 공통인 AC뿐이라 두 변과 그 끼인각이 필요한 SAS는 쓸 수 없어요. ㅁ(대응각)도 옳은데 빠졌어요.",
+    "ㄴ, ㅁ은 옳지만 ㄹ은 옳지 않아요. BC의 대응변은 DC이고 AB와는 대응하지 않아서 BC=AB라고 할 수 없고 그림에서도 BC가 더 짧아요. ㄱ(공통변)도 옳은데 빠졌어요.",
+    "ㄱ, ㅁ은 옳지만 ㄷ은 옳지 않아요. 한 변과 그 양 끝 각이 주어졌으므로 쓸 수 있는 합동 조건은 ASA이고, 이 점을 말한 ㄴ이 빠졌어요.",
+    "ㄷ, ㄹ은 모두 옳지 않아요. SAS에 필요한 두 변의 길이가 주어지지 않았고 BC와 AB는 대응변이 아니에요. ㄱ(공통변), ㄴ(ASA 합동), ㅁ(대응각)이 모두 빠졌어요."
+   ],
+   "detail": "△ABC와 △ADC에서 변 AC가 공통이고(길이가 같음), 그 양 끝 각이 ∠BAC=∠DAC, ∠BCA=∠DCA로 각각 같으므로 ASA 합동이에요(교과서 p.167). 주어진 변의 길이는 AC뿐이라 두 변과 그 끼인각을 요구하는 SAS는 이 조건만으로 쓸 수 없어요.\n합동인 삼각형에서는 대응각의 크기가 같으므로(p.166) ∠ABC=∠ADC이고, 대응변인 AB=AD, CB=CD도 성립해요. BC와 AB는 대응하지 않아요.",
+   "tip": "공통변은 길이가 같은 변 한 개로 센다. 한 변과 양 끝 각이면 ASA, 두 변과 끼인각이면 SAS.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "ASA 합동",
+     "text": "대응하는 한 변의 길이가 같고, 그 양 끝 각의 크기가 각각 같으면 두 삼각형은 합동이다."
+    },
+    {
+     "kind": "text",
+     "title": "합동인 삼각형",
+     "text": "합동인 두 삼각형에서 대응변의 길이와 대응각의 크기는 각각 같다."
+    }
+   ],
+   "passageTitle": "〈보기〉",
+   "passage": "ㄱ. 변 AC는 △ABC와 △ADC에 공통인 변이다.\nㄴ. 주어진 조건만으로 △ABC≡△ADC임을 보일 수 있고, 이때 합동 조건은 ASA이다.\nㄷ. 주어진 조건만으로 △ABC≡△ADC임을 보일 때 SAS 합동 조건을 쓸 수 있다.\nㄹ. BC=AB\nㅁ. ∠ABC=∠ADC",
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 215\" width=\"300\" height=\"215\" font-family=\"sans-serif\"><line x1=\"150.0\" y1=\"25.0\" x2=\"62.0\" y2=\"125.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"62.0\" y1=\"125.0\" x2=\"150.0\" y2=\"185.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"185.0\" x2=\"238.0\" y2=\"125.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"238.0\" y1=\"125.0\" x2=\"150.0\" y2=\"25.0\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"150.0\" y1=\"25.0\" x2=\"150.0\" y2=\"185.0\" stroke=\"#222\" stroke-width=\"1.6\"/><path d=\"M131.5,46.0 A28,28 0 0 0 150.0,53.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><path d=\"M150.0,53.0 A28,28 0 0 0 168.5,46.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><path d=\"M150.0,157.0 A28,28 0 0 0 126.9,169.2\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><path d=\"M150.0,151.0 A34,34 0 0 0 121.9,165.8\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><path d=\"M173.1,169.2 A28,28 0 0 0 150.0,157.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><path d=\"M178.1,165.8 A34,34 0 0 0 150.0,151.0\" fill=\"none\" stroke=\"#222\" stroke-width=\"1.3\"/><text x=\"150.0\" y=\"14.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">A</text><text x=\"150.0\" y=\"208.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">C</text><text x=\"48.0\" y=\"134.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">B</text><text x=\"252.0\" y=\"134.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">D</text></svg>",
+    "caption": "∠BAC=∠DAC, ∠BCA=∠DCA"
+   }
+  },
+  {
+   "id": "u5-Q13-a",
+   "slot": "Q13",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "평면에서 직선의 교점 개수",
+   "source": "교과서 p.151",
+   "question": "한 평면 위에 서로 다른 네 직선이 있다. 이 네 직선이 서로 만나서 생기는 교점의 개수가 될 수 없는 것은?",
+   "choices": [
+    "0개",
+    "1개",
+    "2개",
+    "3개",
+    "4개"
+   ],
+   "answer": 3,
+   "explanation": "네 직선의 교점은 0, 1, 3, 4, 5, 6개 중 하나이고 2개가 되는 경우는 없다.",
+   "choiceExplanations": [
+    "네 직선이 모두 서로 평행하면 만나는 점이 없어서 교점이 0개가 될 수 있어요.",
+    "네 직선이 한 점에서 모두 만나면 교점은 그 점 하나뿐이라서 1개가 될 수 있어요.",
+    "정답. 네 직선의 교점은 0, 1, 3, 4, 5, 6개 중 하나이고 2개가 되는 경우는 없다.",
+    "세 직선이 서로 평행하고 나머지 한 직선이 이들과 만나면 한 직선 위에 서로 다른 교점이 3개 생겨요.",
+    "평행한 두 직선이 두 쌍이면 서로 다른 쌍의 직선끼리 만나는 점이 4개 생기고, 세 직선만 한 점에서 만나고 나머지 한 직선이 만나는 경우도 4개예요."
+   ],
+   "detail": "서로 다른 두 직선은 한 점에서 만나거나 평행하므로(교과서 p.151) 네 직선을 평행한 직선끼리 묶어 나누어 볼 수 있어요. 네 직선이 모두 평행하면 0개, 세 직선이 평행하면 3개, 두 쌍씩 평행하면 4개, 한 쌍만 평행하면 5개(나머지 두 직선의 교점이 평행한 직선 위에 있으면 3개)예요. 평행한 직선이 없으면 6개이고, 세 직선이 한 점에서 만나면 4개, 네 직선이 한 점에서 만나면 1개예요.\n이 경우를 모두 모아도 2개는 나오지 않아요.",
+   "tip": "평행한 직선의 묶음 수로 나누고, 여러 직선이 한 점에서 만나는 경우를 따로 센다.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "한 평면에서 두 직선의 위치 관계",
+     "text": "한 평면에서 서로 다른 두 직선은 한 점에서 만나거나 평행하다. 평행한 두 직선은 만나지 않는다."
+    }
+   ],
+   "fixedOrder": true
+  },
+  {
+   "id": "u5-Q13-b",
+   "slot": "Q13",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "평면에서 직선의 교점 개수",
+   "source": "교과서 p.151",
+   "question": "한 평면 위에 서로 다른 네 직선이 있을 때, 교점에 대한 〈보기〉의 설명 중 옳은 것만을 있는 대로 고른 것은?",
+   "choices": [
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ, ㄴ, ㄷ",
+    "ㄴ, ㄹ, ㅁ",
+    "ㄱ, ㄹ, ㅁ",
+    "ㄷ, ㅁ"
+   ],
+   "answer": 1,
+   "explanation": "ㄱ, ㄷ, ㄹ이 옳다. ㄴ은 세 직선만 한 점에서 만나면 교점이 4개이고, ㅁ은 네 직선이 모두 평행하면 교점이 0개이므로 옳지 않다.",
+   "choiceExplanations": [
+    "정답. ㄱ, ㄷ, ㄹ이 옳다. ㄴ은 세 직선만 한 점에서 만나면 교점이 4개이고, ㅁ은 네 직선이 모두 평행하면 교점이 0개이므로 옳지 않다.",
+    "ㄱ, ㄷ은 옳지만 ㄴ은 옳지 않아요. 평행한 직선이 없어도 세 직선이 한 점에서 만나면 교점은 4개예요. ㄹ(평행한 쌍이 있으면 6개가 될 수 없다)이 빠졌어요.",
+    "ㄹ은 옳지만 ㄴ과 ㅁ은 옳지 않아요. 평행한 직선이 없어도 여러 직선이 한 점에서 만나면 교점이 6개보다 적고, 네 직선이 모두 평행하면 교점이 0개예요. ㄱ과 ㄷ이 빠졌어요.",
+    "ㄱ, ㄹ은 옳지만 ㅁ은 옳지 않아요. 네 직선이 모두 평행하면 평행한 두 직선이 있어도 교점이 0개예요. ㄷ(세 직선만 평행하면 3개)이 빠졌어요.",
+    "ㄷ은 옳지만 ㅁ은 옳지 않아요. 평행한 직선이 있어도 네 직선이 모두 평행한 경우는 교점이 없어요. 한 점에서 만나는 경우인 ㄱ과 평행한 쌍이 있으면 6개가 될 수 없다는 ㄹ도 옳은데 빠졌어요."
+   ],
+   "detail": "서로 다른 두 직선은 한 점에서 만나거나 평행하므로(교과서 p.151) 네 직선이 한 점에서 모두 만나면 교점은 1개이고(ㄱ), 세 직선이 서로 평행하고 나머지 한 직선이 만나면 교점은 3개예요(ㄷ). 네 직선에서 두 직선을 고르는 방법은 6가지인데 평행한 쌍이 있으면 그 쌍은 만나지 않아서 교점은 많아야 5개이므로 6개가 될 수 없어요(ㄹ).\n평행한 직선이 없더라도 세 직선이 한 점에서 만나면 교점이 4개라서 ㄴ은 틀리고, 네 직선이 모두 평행하면 교점이 0개라서 ㅁ도 틀려요.",
+   "tip": "'반드시'가 붙은 설명은 반례(한 점에서 만나는 경우, 모두 평행한 경우)를 하나 찾으면 틀린다.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "한 평면에서 두 직선의 위치 관계",
+     "text": "한 평면에서 서로 다른 두 직선은 한 점에서 만나거나 평행하다. 평행한 두 직선은 만나지 않는다."
+    }
+   ],
+   "passageTitle": "〈보기〉",
+   "passage": "ㄱ. 네 직선이 모두 한 점에서 만나면 교점은 1개이다.\nㄴ. 네 직선 중 어느 두 직선도 평행하지 않으면 교점은 반드시 6개이다.\nㄷ. 네 직선 중 세 직선이 서로 평행하고 나머지 한 직선은 그 직선들과 평행하지 않으면 교점은 3개이다.\nㄹ. 네 직선 중 평행한 두 직선이 있으면 교점은 6개가 될 수 없다.\nㅁ. 네 직선 중 평행한 두 직선이 있으면 교점은 반드시 3개 이상이다.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u5-Q14-a",
+   "slot": "Q14",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 5,
+   "concept": "점이 정하는 직선·반직선의 개수",
+   "source": "교과서 p.143",
+   "question": "평면 위의 여섯 점 P, Q, R, S, T, U 중 네 점 P, Q, R, S는 한 직선 위에 있고, 그 밖에는 어느 세 점도 한 직선 위에 있지 않다. 이 점들 중 두 점을 이용하여 만들 수 있는 서로 다른 직선의 개수를 a, 서로 다른 반직선의 개수를 b라고 할 때, a+b의 값은?",
+   "choices": [
+    "25",
+    "34",
+    "39",
+    "40",
+    "45"
+   ],
+   "answer": 2,
+   "explanation": "직선은 a=15−6+1=10개, 반직선은 b=30−12+6=24개이므로 a+b=34이다.",
+   "choiceExplanations": [
+    "반직선을 두 점의 짝(15개)으로만 세어 방향을 구분하지 않은 값(10+15)이에요. 반직선 PQ와 반직선 QP는 서로 다르므로 순서를 구분해서 세어야 해요.",
+    "정답. 직선은 a=15−6+1=10개, 반직선은 b=30−12+6=24개이므로 a+b=34이다.",
+    "직선도 두 점의 짝마다 따로 세어 15개로 본 값(15+24)이에요. 한 직선 위의 네 점은 직선을 하나만 만들어요.",
+    "반직선을 순서가 있는 짝 30개로 세고 한 직선 위에서 같은 반직선을 합치지 않은 값(10+30)이에요. 한 직선 위의 네 점에서는 12개가 아니라 6개의 반직선만 생겨요.",
+    "직선 15개와 반직선 30개로, 네 점이 한 직선 위에 있다는 조건을 쓰지 않고 센 값(15+30)이에요."
+   ],
+   "detail": "두 점을 고르는 방법은 15가지인데 한 직선 위의 네 점으로 고른 6가지는 모두 같은 직선이므로 서로 다른 직선은 a=15−6+1=10개예요(교과서 p.143, 서로 다른 두 점을 지나는 직선은 오직 하나). 반직선은 시작점과 지나는 점을 순서대로 고르는 방법이 6×5=30가지이고, 한 직선 위의 네 점끼리는 12가지가 있지만 시작점과 뻗는 방향이 같은 것을 합치면 6개뿐이라 b=30−12+6=24개예요.\n따라서 a+b=10+24=34예요.",
+   "tip": "직선은 한 직선 위의 점 짝을 1개로 합치고, 반직선은 '시작점+방향'이 같은 것을 합친다.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "직선·반직선",
+     "text": "서로 다른 두 점을 지나는 직선은 오직 하나이고, 반직선 AB는 점 A에서 시작하여 점 B의 방향으로 한없이 뻗은 선이다."
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 228\" width=\"270\" height=\"228\" font-family=\"sans-serif\"><circle cx=\"30.0\" cy=\"150.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"95.0\" cy=\"130.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"160.0\" cy=\"110.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"225.0\" cy=\"90.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"100.0\" cy=\"40.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"160.0\" cy=\"195.0\" r=\"2.8\" fill=\"#222\"/><text x=\"18.0\" y=\"167.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">P</text><text x=\"95.0\" y=\"153.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">Q</text><text x=\"160.0\" y=\"133.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">R</text><text x=\"237.0\" y=\"107.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">S</text><text x=\"100.0\" y=\"35.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">T</text><text x=\"160.0\" y=\"218.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">U</text></svg>",
+    "caption": "여섯 개의 점"
+   }
+  },
+  {
+   "id": "u5-Q14-b",
+   "slot": "Q14",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 5,
+   "concept": "점이 정하는 직선·반직선의 개수",
+   "source": "교과서 p.143",
+   "question": "평면 위의 여섯 점 T, V, W, X, Y, Z 중 다섯 점 V, W, X, Y, Z는 한 직선 위에 있고 점 T는 그 직선 위에 있지 않다. 이 점들 중 두 점을 이용하여 만들 수 있는 서로 다른 반직선의 개수에서 서로 다른 직선의 개수를 뺀 값은?",
+   "choices": [
+    "3",
+    "9",
+    "12",
+    "14",
+    "24"
+   ],
+   "answer": 3,
+   "explanation": "직선은 6개, 반직선은 8+5+5=18개이므로 18−6=12이다.",
+   "choiceExplanations": [
+    "직선을 두 점의 짝 15개로 세어 18−15를 계산한 값이에요. 한 직선 위의 다섯 점은 직선을 하나만 만들어서 직선은 6개예요.",
+    "한 직선 위의 점마다 반직선을 1개씩만 세어 반직선을 15개로 본 값(15−6)이에요. 가운데 세 점에서는 양쪽으로 뻗는 반직선이 2개씩 생겨요.",
+    "정답. 직선은 6개, 반직선은 8+5+5=18개이므로 18−6=12이다.",
+    "한 직선 위의 다섯 점이 모두 양쪽으로 반직선을 2개씩 만든다고 보아 반직선을 20개로 센 값(20−6)이에요. 양 끝의 점은 바깥쪽으로 뻗는 선 위에 다른 점이 없어서 반직선이 1개씩이에요.",
+    "반직선을 순서가 있는 짝 30개로만 세고 한 직선 위에서 같은 반직선을 합치지 않은 값(30−6)이에요."
+   ],
+   "detail": "서로 다른 직선은 다섯 점을 지나는 직선 1개와 점 T를 다섯 점 각각과 이은 직선 5개로 모두 6개예요(교과서 p.143). 반직선은 직선 위의 다섯 점에서 양 끝의 점은 1개씩, 가운데 세 점은 2개씩이라 8개이고, 점 T에서 다섯 점으로 뻗는 것 5개와 다섯 점에서 점 T로 뻗는 것 5개를 더해 18개예요.\n따라서 18−6=12예요.",
+   "tip": "한 직선 위의 점에서는 반직선이 양 끝 점 1개씩, 나머지 점 2개씩 생긴다.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "직선·반직선",
+     "text": "서로 다른 두 점을 지나는 직선은 오직 하나이고, 반직선 AB는 점 A에서 시작하여 점 B의 방향으로 한없이 뻗은 선이다."
+    }
+   ],
+   "fixedOrder": true,
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 270 205\" width=\"270\" height=\"205\" font-family=\"sans-serif\"><circle cx=\"25.0\" cy=\"160.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"75.0\" cy=\"145.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"125.0\" cy=\"130.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"175.0\" cy=\"115.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"225.0\" cy=\"100.0\" r=\"2.8\" fill=\"#222\"/><circle cx=\"110.0\" cy=\"50.0\" r=\"2.8\" fill=\"#222\"/><text x=\"15.0\" y=\"179.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">V</text><text x=\"75.0\" y=\"168.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">W</text><text x=\"125.0\" y=\"153.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">X</text><text x=\"175.0\" y=\"138.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">Y</text><text x=\"237.0\" y=\"117.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">Z</text><text x=\"110.0\" y=\"45.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">T</text></svg>",
+    "caption": "여섯 개의 점"
+   }
+  },
+  {
+   "id": "u5-Q15-a",
+   "slot": "Q15",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 5,
+   "concept": "삼각형의 대변과 변의 길이",
+   "source": "교과서 p.161",
+   "question": "삼각형 ABC에서 ∠A의 대변의 길이는 8 cm, ∠B의 대변의 길이는 17 cm이다. ∠C의 대변의 길이가 자연수일 때, ∠C의 대변의 길이가 될 수 있는 값은 모두 몇 개인가?",
+   "choices": [
+    "7개",
+    "8개",
+    "13개",
+    "14개",
+    "15개"
+   ],
+   "answer": 5,
+   "explanation": "∠C의 대변의 길이 c는 10 이상 24 이하의 자연수이므로 15개이다.",
+   "choiceExplanations": [
+    "∠C의 대변이 가장 긴 변인 경우(18 cm 이상 24 cm 이하)만 센 값이에요. 가장 긴 변이 17 cm인 경우도 있어요.",
+    "∠C의 대변이 17 cm 이하인 경우(10 cm 이상 17 cm 이하)만 센 값이에요. ∠C의 대변이 가장 긴 변이 되는 경우도 세어야 해요.",
+    "가능한 값의 양 끝인 10과 24를 제외하고 11부터 23까지만 센 값이에요. 10 cm와 24 cm도 삼각형이 돼요.",
+    "가능한 값의 양 끝의 차 24−10=14를 개수로 쓴 값이에요. 10부터 24까지는 양 끝을 포함하여 15개예요.",
+    "정답. ∠C의 대변의 길이 c는 10 이상 24 이하의 자연수이므로 15개이다."
+   ],
+   "detail": "삼각형에서 가장 긴 변의 길이는 나머지 두 변의 길이의 합보다 작아요(교과서 p.161). ∠C의 대변 c가 가장 긴 변이면 17<c<8+17이므로 c=18, 19, …, 24의 7개예요. c가 가장 긴 변이 아니면 가장 긴 변은 17 cm이므로 17<8+c, 즉 c>9이고 c≤17이어서 c=10, 11, …, 17의 8개예요.\n따라서 가능한 값은 모두 7+8=15개(10 cm부터 24 cm까지)예요.",
+   "tip": "'가장 긴 변이 누구인가'로 경우를 나누어 각각 변의 길이 조건을 쓴다.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "대변과 대각",
+     "text": "삼각형 ABC에서 변 BC와 마주 보는 ∠A를 변 BC의 대각, ∠A와 마주 보는 변 BC를 ∠A의 대변이라 한다."
+    },
+    {
+     "kind": "text",
+     "title": "삼각형의 변의 길이",
+     "text": "삼각형에서 가장 긴 변의 길이는 나머지 두 변의 길이의 합보다 작다."
+    }
+   ],
+   "fixedOrder": true
+  },
+  {
+   "id": "u5-Q15-b",
+   "slot": "Q15",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 5,
+   "concept": "삼각형의 대변과 변의 길이",
+   "source": "교과서 p.161",
+   "question": "삼각형 ABC에서 ∠B의 대변의 길이는 6 cm, ∠C의 대변의 길이는 15 cm이다. ∠A의 대변의 길이가 짝수인 자연수일 때, ∠A의 대변의 길이가 될 수 있는 값을 모두 더하면?",
+   "choices": [
+    "36",
+    "54",
+    "70",
+    "80",
+    "90"
+   ],
+   "answer": 5,
+   "explanation": "∠A의 대변의 길이 a는 10 이상 20 이하의 자연수이고 짝수이므로 10, 12, 14, 16, 18, 20이며 합은 90이다.",
+   "choiceExplanations": [
+    "∠A의 대변이 15 cm 이하인 경우(10, 12, 14)만 더한 값이에요. ∠A의 대변이 가장 긴 변이 되는 경우도 더해야 해요.",
+    "∠A의 대변이 가장 긴 변인 경우(16, 18, 20)만 더한 값이에요. 가장 긴 변이 15 cm인 경우의 10, 12, 14도 더해야 해요.",
+    "20 cm 미만으로 잘못 읽어 20 cm를 빼고 더한 값이에요. 6+15=21보다 작으면 되므로 20 cm도 가능해요.",
+    "∠A의 대변이 10 cm보다 커야 한다고 잘못 보아 10 cm를 빼고 더한 값이에요. 15−6=9보다 큰 자연수 중 짝수는 10부터 가능해요.",
+    "정답. ∠A의 대변의 길이 a는 10 이상 20 이하의 자연수이고 짝수이므로 10, 12, 14, 16, 18, 20이며 합은 90이다."
+   ],
+   "detail": "삼각형에서 가장 긴 변의 길이는 나머지 두 변의 길이의 합보다 작아요(교과서 p.161). ∠A의 대변 a가 가장 긴 변이면 15<a<6+15이고, 가장 긴 변이 15 cm이면 15<6+a, 즉 a>9예요. 합치면 9<a<21이므로 짝수인 a는 10, 12, 14, 16, 18, 20이에요.\n따라서 모두 더하면 10+12+14+16+18+20=90이에요.",
+   "tip": "두 변이 주어지면 나머지 변은 '두 변의 차보다 크고 합보다 작다'.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "대변과 대각",
+     "text": "삼각형 ABC에서 변 BC와 마주 보는 ∠A를 변 BC의 대각, ∠A와 마주 보는 변 BC를 ∠A의 대변이라 한다."
+    },
+    {
+     "kind": "text",
+     "title": "삼각형의 변의 길이",
+     "text": "삼각형에서 가장 긴 변의 길이는 나머지 두 변의 길이의 합보다 작다."
+    }
+   ],
+   "fixedOrder": true
+  },
+  {
    "id": "u5-P23s01-a",
    "slot": "P23s01",
    "type": "essay",

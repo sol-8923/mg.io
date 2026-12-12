@@ -1574,6 +1574,635 @@
      "text": "각 계급은 '이상 ~ 미만'으로 나타내므로 계급의 왼쪽 끝 값은 그 계급에 포함되고 오른쪽 끝 값은 다음 계급에 속해요."
     }
    ]
+  },
+  {
+   "id": "u8-Q18-a",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "자료를 바꿀 때의 대푯값 〈보기〉",
+   "source": "교과서 p.242–243",
+   "question": "학생 7명이 한 달 동안 한 봉사 활동 시간(시간)을 조사했더니 3, 5, 5, 6, 8, 9, 27이었다. 이 자료에 대한 〈보기〉의 설명 중 옳은 것만을 있는 대로 고른 것은?",
+   "choices": [
+    "ㄱ, ㄷ, ㄹ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄴ, ㄷ, ㄹ",
+    "ㄱ, ㄴ",
+    "ㄷ"
+   ],
+   "answer": 2,
+   "explanation": "ㄱ, ㄴ, ㄹ이 옳아요. ㄷ은 9를 더해도 평균은 9로 그대로지만 변량이 8개가 되어 가운데 두 값 6과 8의 평균인 중앙값이 6에서 7로 변하므로 틀려요. 27을 15로 바꾸면 평균만 작아지고(ㄱ), 5를 더하면 최빈값은 5 그대로 중앙값만 5.5로 변하고(ㄴ), 3과 27을 빼도 가운데 값은 6 그대로예요(ㄹ).",
+   "choiceExplanations": [
+    "ㄱ과 ㄹ은 옳지만 ㄷ이 옳지 않아요. 9를 더하면 총합 72를 8로 나눈 평균은 그대로 9지만, 변량이 8개가 되어 가운데 두 값 6과 8의 평균 7이 새 중앙값이 되므로 중앙값은 변해요. 5를 더하는 ㄴ(최빈값은 5 그대로, 중앙값은 5.5)이 옳은데 빠졌어요.",
+    "정답. ㄱ, ㄴ, ㄹ이 옳아요. ㄷ은 9를 더해도 평균은 9로 그대로지만 변량이 8개가 되어 가운데 두 값 6과 8의 평균인 중앙값이 6에서 7로 변하므로 틀려요. 27을 15로 바꾸면 평균만 작아지고(ㄱ), 5를 더하면 최빈값은 5 그대로 중앙값만 5.5로 변하고(ㄴ), 3과 27을 빼도 가운데 값은 6 그대로예요(ㄹ).",
+    "ㄴ과 ㄹ은 옳지만 ㄷ이 옳지 않아요(평균은 9로 그대로지만 중앙값이 7로 변해요). 또 27을 15로 바꾸는 ㄱ이 빠졌어요. 총합이 51이 되어 평균은 약 7.3으로 작아지고, 크기순에서 가운데 값은 그대로 6이라 ㄱ도 옳아요.",
+    "ㄱ과 ㄴ은 옳지만 ㄹ도 옳아요. 3과 27을 빼면 5, 5, 6, 8, 9가 남고 가운데 값은 여전히 6이라 중앙값이 변하지 않아요. 가장 작은 값과 큰 값을 빼면 가운데가 바뀔 것이라고 어림하지 말고 남은 자료를 직접 나열해 봐야 해요.",
+    "ㄷ만 고르면 ㄱ, ㄴ, ㄹ이 모두 빠져요. ㄷ은 평균만 그대로이고 중앙값이 6에서 7로 변하므로 옳지 않아요. 반대로 ㄱ(평균 감소·중앙값 그대로), ㄴ(최빈값 그대로·중앙값 변화), ㄹ(중앙값 그대로)은 계산해 보면 모두 옳아요."
+   ],
+   "detail": "먼저 원래 자료의 대푯값을 구해요. 변량이 7개이므로 가운데 4번째 값 6이 중앙값이고, 평균은 63÷7=9, 최빈값은 두 번 나타나는 5예요. ㄱ은 27을 15로 바꾸면 총합이 51이 되어 평균이 약 7.3으로 작아지고, 크기순 가운데 값은 그대로 6이에요. ㄴ은 5를 더하면 5가 세 번이 되어 최빈값은 그대로 5이고, 변량이 8개(짝수)가 되어 가운데 두 값 5와 6의 평균 5.5가 중앙값이 돼요. ㄷ은 9를 더하면 평균은 72÷8=9로 그대로지만 가운데 두 값 6과 8의 평균 7이 중앙값이 되어 변해요. ㄹ은 3과 27을 빼면 5, 5, 6, 8, 9가 남아 가운데 값 6이 그대로예요. [교과서 p.242–243]\n확인: 옳은 것은 ㄱ, ㄴ, ㄹ이에요.",
+   "tip": "값을 바꾸거나 더하거나 뺀 뒤에는 자료를 크기순으로 다시 나열해서 대푯값을 새로 구해요. 변량의 개수가 홀수에서 짝수로 바뀌면 중앙값은 가운데 두 값의 평균이에요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "중앙값과 변량의 개수",
+     "text": "변량의 개수가 홀수이면 크기순으로 나열한 가운데 값, 짝수이면 가운데 두 값의 평균이 중앙값이에요. 평균은 (자료의 값의 총합)÷(자료의 개수), 최빈값은 가장 많이 나타나는 값이에요."
+    }
+   ],
+   "passageTitle": "〈보기〉",
+   "passage": "ㄱ. 가장 큰 값 27을 15로 바꾸면 평균은 작아지지만 중앙값은 변하지 않는다.\nㄴ. 자료에 5를 하나 더 추가하면 최빈값은 변하지 않지만 중앙값은 변한다.\nㄷ. 자료에 평균과 같은 값 9를 하나 더 추가하면 평균과 중앙값이 모두 변하지 않는다.\nㄹ. 가장 작은 값 3과 가장 큰 값 27을 모두 제외해도 중앙값은 변하지 않는다.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u8-Q18-b",
+   "slot": "Q18",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "자료를 바꿀 때의 대푯값 〈보기〉",
+   "source": "교과서 p.242–243",
+   "question": "학생 8명이 훌라후프를 돌린 횟수(회)를 조사했더니 12, 14, 14, 15, 17, 17, 20, 31이었다. 이 자료에 대한 〈보기〉의 설명 중 옳은 것만을 있는 대로 고른 것은?",
+   "choices": [
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄷ, ㄹ",
+    "ㄱ, ㄹ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "answer": 4,
+   "explanation": "ㄱ, ㄹ이 옳아요. ㄴ은 12를 빼면 변량이 7개가 되어 가운데 값이 17이 되므로 중앙값이 16에서 변해 틀려요. ㄷ은 31을 41로 바꿔도 가운데 두 값 15와 17이 그대로라 중앙값이 16 그대로이므로 틀려요. 17을 더하면 최빈값이 17 하나뿐이 되고(ㄱ), 16을 더하면 중앙값은 16 그대로이고 평균은 17.5에서 약 17.3으로 작아져요(ㄹ).",
+   "choiceExplanations": [
+    "ㄱ은 옳지만 ㄴ이 옳지 않고 ㄹ이 빠졌어요. 12를 빼면 14, 14, 15, 17, 17, 20, 31의 7개가 되어 가운데 4번째 값 17이 중앙값이므로 16에서 변해요. 반대로 16을 더하는 ㄹ은 가운데 5번째 값이 16이라 중앙값이 그대로이고 평균은 156÷9로 약 17.3이 되어 작아져요.",
+    "ㄴ과 ㄷ이 모두 옳지 않아요. 12를 빼면 중앙값이 16에서 17로 변하고, 31을 41로 바꿔도 크기순의 가운데 두 값 15와 17은 그대로라 중앙값은 16 그대로예요(평균만 18.75로 커져요). 옳은 ㄱ과 ㄹ은 모두 빠졌어요.",
+    "ㄹ은 옳지만 ㄷ이 옳지 않아요. 31을 41로 바꾸면 총합이 150이 되어 평균은 18.75로 커지지만, 가운데 두 값 15와 17은 그대로라 중앙값은 16에서 변하지 않아요. 17을 더하면 17이 세 번이 되어 최빈값이 17 하나뿐이 되는 ㄱ이 빠졌어요.",
+    "정답. ㄱ, ㄹ이 옳아요. ㄴ은 12를 빼면 변량이 7개가 되어 가운데 값이 17이 되므로 중앙값이 16에서 변해 틀려요. ㄷ은 31을 41로 바꿔도 가운데 두 값 15와 17이 그대로라 중앙값이 16 그대로이므로 틀려요. 17을 더하면 최빈값이 17 하나뿐이 되고(ㄱ), 16을 더하면 중앙값은 16 그대로이고 평균은 17.5에서 약 17.3으로 작아져요(ㄹ).",
+    "ㄱ은 옳지만 ㄴ과 ㄷ은 옳지 않아요. 12를 빼면 중앙값이 16에서 17로 변하고, 31을 41로 바꿔도 중앙값은 16 그대로예요. 16을 더해도 중앙값이 그대로이고 평균이 작아진다는 ㄹ이 옳은데 빠졌어요."
+   ],
+   "detail": "원래 자료의 대푯값은 평균 140÷8=17.5, 중앙값 (15+17)÷2=16, 최빈값 14와 17이에요. ㄱ은 17을 더하면 17이 세 번 나타나 최빈값이 17 하나뿐이 되므로 옳아요. ㄴ은 12를 빼면 변량이 7개가 되어 가운데 4번째 값 17이 중앙값이 되므로 16에서 변해 옳지 않아요. ㄷ은 31을 41로 바꾸면 총합이 150이 되어 평균이 18.75로 커지지만, 가운데 두 값 15와 17이 그대로라 중앙값은 16 그대로이므로 옳지 않아요. ㄹ은 16을 더하면 변량이 9개가 되어 가운데 5번째 값 16이 중앙값이라 그대로이고, 평균은 156÷9로 약 17.3이 되어 작아지므로 옳아요. [교과서 p.242–243]\n확인: 옳은 것은 ㄱ, ㄹ이에요.",
+   "tip": "최빈값이 두 개인 자료는 값을 하나 더하면 하나뿐이 될 수 있어요. 가운데 값과 같은 값을 더하면 중앙값은 그대로이지만 평균은 달라질 수 있어요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "최빈값은 하나가 아닐 수 있어요",
+     "text": "자료에서 가장 많이 나타나는 값이 최빈값이고, 평균과 중앙값과 달리 자료에 따라 두 개 이상일 수 있어요. 값을 하나 더하면 가장 많이 나타나는 값이 바뀔 수 있어요."
+    }
+   ],
+   "passageTitle": "〈보기〉",
+   "passage": "ㄱ. 자료에 17을 하나 더 추가하면 최빈값은 17 하나뿐이다.\nㄴ. 가장 작은 값 12를 제외해도 중앙값은 변하지 않는다.\nㄷ. 가장 큰 값 31을 41로 바꾸면 평균과 중앙값이 모두 커진다.\nㄹ. 자료에 중앙값과 같은 값 16을 하나 더 추가하면 중앙값은 변하지 않고 평균은 작아진다.",
+   "fixedOrder": true
+  },
+  {
+   "id": "u8-Q19-a",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "가려진 잎이 있는 줄기와 잎 그림",
+   "source": "교과서 p.242–243, 246–247",
+   "question": "다음은 학생 10명이 한 주 동안 푼 수학 문제집의 문제 수를 조사하여 나타낸 줄기와 잎 그림인데, 잎 하나가 얼룩져 ■로 보인다. 각 줄기의 잎은 작은 수부터 차례로 썼고 이 자료의 최빈값이 44개 하나뿐일 때, 이 자료의 평균은?",
+   "choices": [
+    "44.4개",
+    "44.5개",
+    "44.6개",
+    "44.3개",
+    "44개"
+   ],
+   "answer": 4,
+   "explanation": "■가 4이면 44가 세 번 나타나 최빈값이 44 하나뿐이고, 이때 총합 443을 10으로 나눈 44.3개가 평균이에요.",
+   "choiceExplanations": [
+    "■를 5로 본 값이에요. ■가 5이면 44와 47이 모두 두 번씩 나타나 최빈값이 두 개가 되어 '하나뿐'이라는 조건에 맞지 않아요. 이때의 총합은 444라 평균이 44.4가 돼요.",
+    "■를 6으로 본 값이에요. ■가 6이면 44와 47이 모두 두 번씩 나타나 최빈값이 44 하나뿐이 아니에요. 이때의 총합은 445라 평균이 44.5가 돼요.",
+    "■를 7로 본 값이에요. ■가 7이면 47이 세 번 나타나 최빈값이 47이 되어 최빈값이 44라는 조건에 어긋나요. 이때의 총합은 446이라 평균이 44.6이 돼요.",
+    "정답. ■가 4이면 44가 세 번 나타나 최빈값이 44 하나뿐이고, 이때 총합 443을 10으로 나눈 44.3개가 평균이에요.",
+    "평균이 아니라 44를 답한 값이에요. 44는 이 자료의 최빈값이고 중앙값도 (44+44)÷2=44라서 평균과 같다고 착각하기 쉬워요. 평균은 총합을 변량의 개수로 나눈 값이에요."
+   ],
+   "detail": "잎이 작은 수부터 차례로 적혀 있으므로 4 줄기의 ■는 4 이상 7 이하예요. 44가 이미 두 번 나타나 있으므로 ■가 4이면 44가 세 번으로 최빈값이 44 하나뿐이에요. ■가 5나 6이면 47도 두 번이 되어 최빈값이 44와 47 두 개가 되고, ■가 7이면 47이 세 번으로 최빈값이 47이 되어 조건에 맞지 않아요. 따라서 ■=4이고 자료는 32, 38, 41, 44, 44, 44, 47, 47, 50, 56이에요. [교과서 p.242–243, 246–247]\n확인: 변량이 10개이고 총합이 443이므로 평균은 443÷10=44.3(개)이에요.",
+   "tip": "가려진 잎은 이웃한 잎으로 범위를 좁힌 뒤, 주어진 조건(최빈값·중앙값)이 성립하는 값을 하나씩 대입해 확인해요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "줄기와 잎 그림에서 변량 읽기",
+     "text": "줄기와 잎 그림에서 변량은 줄기와 잎을 이어 읽은 값이에요((3|2는 32개)). 중복되는 변량은 중복된 횟수만큼 잎을 적어요. 최빈값은 가장 많이 나타나는 값이고 자료에 따라 두 개 이상일 수 있어요."
+    },
+    {
+     "kind": "table",
+     "title": "■에 들어갈 수에 따른 최빈값(잎은 4 이상 7 이하)",
+     "head": [
+      "■",
+      "4 줄기의 값",
+      "최빈값"
+     ],
+     "rows": [
+      [
+       "4",
+       "41, 44, 44, 44, 47, 47",
+       "44"
+      ],
+      [
+       "5",
+       "41, 44, 44, 45, 47, 47",
+       "44와 47"
+      ],
+      [
+       "6",
+       "41, 44, 44, 46, 47, 47",
+       "44와 47"
+      ],
+      [
+       "7",
+       "41, 44, 44, 47, 47, 47",
+       "47"
+      ]
+     ]
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 194\" width=\"250\" height=\"194\" font-family=\"sans-serif\"><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"125\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">한 주 동안 푼 문제 수</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">줄기</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"52\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">잎</text><line x1=\"24\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#222\" stroke-width=\"1.4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">3</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"82\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">2 8</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"108\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">4</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"108\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">1 4 4 ■ 7 7</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"134\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">5</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"134\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">0 6</text><line x1=\"80\" y1=\"58\" x2=\"80\" y2=\"156\" stroke=\"#222\" stroke-width=\"1.4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"125\" y=\"184\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">(3|2는 32개)</text></svg>",
+    "caption": "한 주 동안 푼 문제 수의 줄기와 잎 그림(잎 하나가 가려짐)"
+   }
+  },
+  {
+   "id": "u8-Q19-b",
+   "slot": "Q19",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "가려진 잎이 있는 줄기와 잎 그림",
+   "source": "교과서 p.242–243, 246–247",
+   "question": "다음은 어느 반 학생 12명의 영어 말하기 점수를 조사하여 나타낸 줄기와 잎 그림인데, 잎 하나가 가려져 ■로 보인다. 각 줄기의 잎은 작은 수부터 차례로 썼고 이 자료의 중앙값이 74.5점일 때, 이 자료의 평균은?",
+   "choices": [
+    "73.25점",
+    "73점",
+    "72.75점",
+    "72.5점",
+    "74.5점"
+   ],
+   "answer": 1,
+   "explanation": "가운데 두 값 72와 7■의 평균이 74.5이므로 ■=7이고, 총합 879를 12로 나눈 73.25점이 평균이에요.",
+   "choiceExplanations": [
+    "정답. 가운데 두 값 72와 7■의 평균이 74.5이므로 ■=7이고, 총합 879를 12로 나눈 73.25점이 평균이에요.",
+    "중앙값 74.5에서 소수 부분을 버리고 ■를 4로 본 값이에요. 가운데 두 값은 6번째 값 72와 7번째 값 7■이고 (72+7■)÷2=74.5여야 하므로 7■는 77이에요. ■를 4로 보면 총합이 876이 돼요.",
+    "가운데 값을 7■와 오른쪽 이웃 78의 평균으로 잘못 잡아 7■를 71로 구한 값이에요. 12개의 가운데 두 값은 6번째 72와 7번째 7■라서 7■는 71이 아니라 77이에요. 7■를 71로 보면 총합이 873이 돼요.",
+    "가운데 두 값을 7■와 81(다음 줄기의 첫 값)로 잘못 짝지어 7■를 68로 구한 값이에요. 68은 줄기 7의 변량이 될 수 없고 가운데 두 값은 72와 7■예요. 7■를 68로 보면 총합이 870이 돼요.",
+    "평균이 아니라 문제에 주어진 중앙값 74.5를 그대로 답한 값이에요. 평균은 모든 변량의 총합을 변량의 개수로 나눈 값이라 따로 구해야 해요."
+   ],
+   "detail": "변량이 12개(짝수)이므로 6번째와 7번째 값의 평균이 중앙값이에요. 크기순으로 5번째까지는 55, 59, 61, 63, 64이고 6번째 값은 72이므로, 7번째 값 7■는 (72+7■)÷2=74.5에서 77이에요. 즉 ■=7이고 이는 잎이 2, ■, 8 순이라는 조건(2 이상 8 이하)에도 맞아요. 총합이 55+59+61+63+64+72+77+78+81+82+88+99=879이므로 평균은 879÷12=73.25(점)이에요. [교과서 p.242–243, 246–247]\n확인: 변량이 12개이고 총합이 879이므로 평균은 73.25점이에요.",
+   "tip": "변량의 개수가 짝수이면 가운데 두 값을 먼저 찾고, 가려진 값은 그 두 값의 평균이 중앙값과 같아지도록 정해요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "변량이 짝수 개일 때의 중앙값",
+     "text": "변량의 개수가 짝수이면 크기순으로 나열했을 때 가운데 위치한 두 값의 평균이 중앙값이에요. 변량이 12개이면 6번째와 7번째 값의 평균이에요."
+    },
+    {
+     "kind": "table",
+     "title": "■에 들어갈 수에 따른 중앙값(잎은 2 이상 8 이하)",
+     "head": [
+      "■",
+      "6번째 값",
+      "7번째 값",
+      "중앙값"
+     ],
+     "rows": [
+      [
+       "5",
+       "72",
+       "75",
+       "73.5"
+      ],
+      [
+       "6",
+       "72",
+       "76",
+       "74"
+      ],
+      [
+       "7",
+       "72",
+       "77",
+       "74.5"
+      ],
+      [
+       "8",
+       "72",
+       "78",
+       "75"
+      ]
+     ]
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 246\" width=\"250\" height=\"246\" font-family=\"sans-serif\"><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"125\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">영어 말하기 점수</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">줄기</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"52\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">잎</text><line x1=\"24\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#222\" stroke-width=\"1.4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">5</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"82\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">5 9</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"108\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">6</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"108\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">1 3 4</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"134\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">7</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"134\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">2 ■ 8</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">8</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"160\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">1 2 8</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"186\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">9</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"186\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">9</text><line x1=\"80\" y1=\"58\" x2=\"80\" y2=\"208\" stroke=\"#222\" stroke-width=\"1.4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"125\" y=\"236\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">(5|5는 55점)</text></svg>",
+    "caption": "영어 말하기 점수의 줄기와 잎 그림(잎 하나가 가려짐)"
+   }
+  },
+  {
+   "id": "u8-Q20-a",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "두 집단을 합친 상대도수",
+   "source": "교과서 p.255–256, 258",
+   "question": "다음은 A반과 B반 학생들의 과학 수행평가 점수를 조사하여 나타낸 도수분포다각형이다. 두 반의 학생 전체에서 점수가 70점 이상인 학생은 전체의 몇 %인가?",
+   "choices": [
+    "78 %",
+    "75 %",
+    "80 %",
+    "70 %",
+    "39 %"
+   ],
+   "answer": 1,
+   "explanation": "70점 이상인 학생은 A반 14+12+6=32명, B반 3+3+1=7명이고 전체는 40+10=50명이므로 39÷50×100=78(%)예요.",
+   "choiceExplanations": [
+    "정답. 70점 이상인 학생은 A반 14+12+6=32명, B반 3+3+1=7명이고 전체는 40+10=50명이므로 39÷50×100=78(%)예요.",
+    "A반의 비율 80 %와 B반의 비율 70 %를 평균 낸 값이에요. 두 반의 학생 수가 다르므로 비율끼리 평균 내면 안 되고, 70점 이상인 학생 수를 합친 뒤 합친 전체 학생 수로 나눠야 해요.",
+    "A반만의 비율 32÷40을 구한 값이에요. 두 반의 학생 전체를 기준으로 해야 하므로 B반의 7명과 B반의 전체 학생 10명도 함께 계산해야 해요.",
+    "B반만의 비율 7÷10을 구한 값이에요. 두 반의 학생 전체를 기준으로 해야 하므로 A반의 32명과 A반의 전체 학생 40명도 함께 계산해야 해요.",
+    "70점 이상인 학생 수 39명(32+7)을 전체 학생 수 50으로 나누지 않고 그대로 %로 쓴 값이에요. 비율은 (해당 도수의 합)÷(도수의 총합)으로 구해요."
+   ],
+   "detail": "도수분포다각형에서 점의 높이가 그 계급의 도수예요. A반의 도수는 2, 6, 14, 12, 6명이라 전체가 40명이고, B반의 도수는 1, 2, 3, 3, 1명이라 전체가 10명이에요. 70점 이상은 70 이상 80 미만, 80 이상 90 미만, 90 이상 100 미만 계급이므로 A반 14+12+6=32명, B반 3+3+1=7명이에요. 두 반 전체의 학생은 40+10=50명이므로 상대도수는 39÷50=0.78, 즉 78 %예요. [교과서 p.255–256, 258]\n확인: 두 반을 합친 도수의 총합은 50이고 70점 이상은 39명이에요.",
+   "tip": "두 집단을 합칠 때는 도수를 먼저 더하고 합친 도수의 총합으로 나눠요. 비율끼리 평균 내면 학생 수가 다른 두 집단에서는 틀려요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "계급별 도수(그래프에서 읽은 값)",
+     "head": [
+      "점수(점)",
+      "A반(명)",
+      "B반(명)",
+      "합(명)"
+     ],
+     "rows": [
+      [
+       "50 이상 ~ 60 미만",
+       "2",
+       "1",
+       "3"
+      ],
+      [
+       "60 이상 ~ 70 미만",
+       "6",
+       "2",
+       "8"
+      ],
+      [
+       "70 이상 ~ 80 미만",
+       "14",
+       "3",
+       "17"
+      ],
+      [
+       "80 이상 ~ 90 미만",
+       "12",
+       "3",
+       "15"
+      ],
+      [
+       "90 이상 ~ 100 미만",
+       "6",
+       "1",
+       "7"
+      ],
+      [
+       "합계",
+       "40",
+       "10",
+       "50"
+      ]
+     ]
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 444 340\" width=\"444\" height=\"340\" font-family=\"sans-serif\"><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"215\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">과학 수행평가 점수</text><line x1=\"50\" y1=\"296\" x2=\"380\" y2=\"296\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"300\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"50\" y1=\"279\" x2=\"380\" y2=\"279\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"262\" x2=\"380\" y2=\"262\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"266\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"50\" y1=\"245\" x2=\"380\" y2=\"245\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"228\" x2=\"380\" y2=\"228\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"232\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"50\" y1=\"211\" x2=\"380\" y2=\"211\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"194\" x2=\"380\" y2=\"194\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"198\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"50\" y1=\"177\" x2=\"380\" y2=\"177\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"160\" x2=\"380\" y2=\"160\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"164\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"50\" y1=\"143\" x2=\"380\" y2=\"143\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"126\" x2=\"380\" y2=\"126\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"130\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">10</text><line x1=\"50\" y1=\"109\" x2=\"380\" y2=\"109\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"92\" x2=\"380\" y2=\"92\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"96\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">12</text><line x1=\"50\" y1=\"75\" x2=\"380\" y2=\"75\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"58\" x2=\"380\" y2=\"58\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"62\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">14</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"42\" y=\"46\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">(명)</text><line x1=\"50\" y1=\"296\" x2=\"394\" y2=\"296\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"54\" x2=\"50\" y2=\"296\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"296\" x2=\"50\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"50\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">40</text><line x1=\"97.1429\" y1=\"296\" x2=\"97.1429\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"97.1429\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">50</text><line x1=\"144.2857\" y1=\"296\" x2=\"144.2857\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"144.2857\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">60</text><line x1=\"191.4286\" y1=\"296\" x2=\"191.4286\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"191.4286\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">70</text><line x1=\"238.5714\" y1=\"296\" x2=\"238.5714\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"238.5714\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">80</text><line x1=\"285.7143\" y1=\"296\" x2=\"285.7143\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"285.7143\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">90</text><line x1=\"332.8571\" y1=\"296\" x2=\"332.8571\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"332.8571\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">100</text><line x1=\"380\" y1=\"296\" x2=\"380\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"380\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">110</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"402\" y=\"314\" font-size=\"12\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">(점)</text><polyline points=\"73.5714,296 120.7143,262 167.8571,194 215,58 262.1429,92 309.2857,194 356.4286,296\" fill=\"none\" stroke=\"#1f5fa8\" stroke-width=\"2.2\"/><circle cx=\"73.5714\" cy=\"296\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"120.7143\" cy=\"262\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"167.8571\" cy=\"194\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"215\" cy=\"58\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"262.1429\" cy=\"92\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"309.2857\" cy=\"194\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"356.4286\" cy=\"296\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"120\" y1=\"38\" x2=\"146\" y2=\"38\" stroke=\"#1f5fa8\" stroke-width=\"2.4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"152\" y=\"42\" font-size=\"13\" text-anchor=\"start\" fill=\"#1f5fa8\" font-weight=\"700\" font-family=\"sans-serif\">A반</text><polyline points=\"73.5714,296 120.7143,279 167.8571,262 215,245 262.1429,245 309.2857,279 356.4286,296\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><circle cx=\"73.5714\" cy=\"296\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"120.7143\" cy=\"279\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"167.8571\" cy=\"262\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"215\" cy=\"245\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"262.1429\" cy=\"245\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"309.2857\" cy=\"279\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"356.4286\" cy=\"296\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"230\" y1=\"38\" x2=\"256\" y2=\"38\" stroke=\"#c2410c\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"262\" y=\"42\" font-size=\"13\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"700\" font-family=\"sans-serif\">B반</text></svg>",
+    "caption": "두 반의 과학 수행평가 점수의 도수분포다각형"
+   }
+  },
+  {
+   "id": "u8-Q20-b",
+   "slot": "Q20",
+   "type": "mc",
+   "difficulty": "상",
+   "points": 6,
+   "concept": "두 집단을 합친 상대도수",
+   "source": "교과서 p.255–256, 258",
+   "question": "다음은 A반과 B반 학생들이 하루 동안 마신 물의 양을 조사하여 나타낸 도수분포다각형이다. 두 반의 학생 전체에서 도수가 가장 큰 계급의 상대도수는?",
+   "choices": [
+    "0.22",
+    "0.25",
+    "0.425",
+    "0.6",
+    "0.26"
+   ],
+   "answer": 5,
+   "explanation": "두 반을 합친 도수는 6, 10, 13, 10, 11명이고 전체는 50명이므로 도수가 가장 큰 계급 6컵 이상 8컵 미만의 상대도수는 13÷50=0.26이에요.",
+   "choiceExplanations": [
+    "A반에서 도수가 가장 큰 계급(10컵 이상 12컵 미만)의 합친 도수 11을 전체 50으로 나눈 값이에요. 두 반을 합친 도수가 가장 큰 계급은 6컵 이상 8컵 미만(7+6=13명)이에요.",
+    "A반만의 상대도수 10÷40을 구한 값이에요. 두 반 학생 전체를 기준으로 도수를 합치면 도수가 가장 큰 계급이 달라져요.",
+    "A반의 가장 큰 상대도수 0.25와 B반의 가장 큰 상대도수 0.6을 평균 낸 값이에요. 두 집단의 학생 수가 다르므로 상대도수끼리 평균 내지 않고 도수를 합쳐서 구해야 해요.",
+    "B반만의 상대도수 6÷10을 구한 값이에요. 두 반의 학생 전체를 기준으로 도수를 합친 뒤 구해야 해요.",
+    "정답. 두 반을 합친 도수는 6, 10, 13, 10, 11명이고 전체는 50명이므로 도수가 가장 큰 계급 6컵 이상 8컵 미만의 상대도수는 13÷50=0.26이에요."
+   ],
+   "detail": "A반의 도수는 5, 9, 7, 9, 10명이라 전체가 40명이고, B반의 도수는 1, 1, 6, 1, 1명이라 전체가 10명이에요. 두 반의 학생을 합치면 계급별 도수가 6, 10, 13, 10, 11명이 되고 도수의 총합은 50명이에요. 이 중 도수가 가장 큰 계급은 6컵 이상 8컵 미만의 13명이고, 상대도수는 (그 계급의 도수)÷(도수의 총합)이므로 13÷50=0.26이에요. A반만 보면 도수가 가장 큰 계급이 10컵 이상 12컵 미만이라 합친 결과와 달라요. [교과서 p.255–256, 258]\n확인: 합친 도수의 총합은 50이고 가장 큰 도수는 13이에요.",
+   "tip": "합친 자료에서는 계급별 도수를 먼저 더한 뒤 도수가 가장 큰 계급을 다시 찾아요. 한 집단에서 도수가 가장 큰 계급이 합친 자료에서도 가장 큰 것은 아니에요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "계급별 도수(그래프에서 읽은 값)",
+     "head": [
+      "물의 양(컵)",
+      "A반(명)",
+      "B반(명)",
+      "합(명)"
+     ],
+     "rows": [
+      [
+       "2 이상 ~ 4 미만",
+       "5",
+       "1",
+       "6"
+      ],
+      [
+       "4 이상 ~ 6 미만",
+       "9",
+       "1",
+       "10"
+      ],
+      [
+       "6 이상 ~ 8 미만",
+       "7",
+       "6",
+       "13"
+      ],
+      [
+       "8 이상 ~ 10 미만",
+       "9",
+       "1",
+       "10"
+      ],
+      [
+       "10 이상 ~ 12 미만",
+       "10",
+       "1",
+       "11"
+      ],
+      [
+       "합계",
+       "40",
+       "10",
+       "50"
+      ]
+     ]
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 444 340\" width=\"444\" height=\"340\" font-family=\"sans-serif\"><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"215\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">하루에 마신 물의 양</text><line x1=\"50\" y1=\"296\" x2=\"380\" y2=\"296\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"300\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"50\" y1=\"279\" x2=\"380\" y2=\"279\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"262\" x2=\"380\" y2=\"262\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"266\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"50\" y1=\"245\" x2=\"380\" y2=\"245\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"228\" x2=\"380\" y2=\"228\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"232\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"50\" y1=\"211\" x2=\"380\" y2=\"211\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"194\" x2=\"380\" y2=\"194\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"198\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"50\" y1=\"177\" x2=\"380\" y2=\"177\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"160\" x2=\"380\" y2=\"160\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"164\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"50\" y1=\"143\" x2=\"380\" y2=\"143\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"126\" x2=\"380\" y2=\"126\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"130\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">10</text><line x1=\"50\" y1=\"109\" x2=\"380\" y2=\"109\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"92\" x2=\"380\" y2=\"92\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"96\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">12</text><line x1=\"50\" y1=\"75\" x2=\"380\" y2=\"75\" stroke=\"#eceef3\" stroke-width=\"1\"/><line x1=\"50\" y1=\"58\" x2=\"380\" y2=\"58\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"43\" y=\"62\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">14</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"42\" y=\"46\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">(명)</text><line x1=\"50\" y1=\"296\" x2=\"394\" y2=\"296\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"54\" x2=\"50\" y2=\"296\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"50\" y1=\"296\" x2=\"50\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"50\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"97.1429\" y1=\"296\" x2=\"97.1429\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"97.1429\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"144.2857\" y1=\"296\" x2=\"144.2857\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"144.2857\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"191.4286\" y1=\"296\" x2=\"191.4286\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"191.4286\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"238.5714\" y1=\"296\" x2=\"238.5714\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"238.5714\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"285.7143\" y1=\"296\" x2=\"285.7143\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"285.7143\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">10</text><line x1=\"332.8571\" y1=\"296\" x2=\"332.8571\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"332.8571\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">12</text><line x1=\"380\" y1=\"296\" x2=\"380\" y2=\"300\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"380\" y=\"314\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">14</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"402\" y=\"314\" font-size=\"12\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">(컵)</text><polyline points=\"73.5714,296 120.7143,211 167.8571,143 215,177 262.1429,143 309.2857,126 356.4286,296\" fill=\"none\" stroke=\"#1f5fa8\" stroke-width=\"2.2\"/><circle cx=\"73.5714\" cy=\"296\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"120.7143\" cy=\"211\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"167.8571\" cy=\"143\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"215\" cy=\"177\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"262.1429\" cy=\"143\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"309.2857\" cy=\"126\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"356.4286\" cy=\"296\" r=\"3.4\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"120\" y1=\"38\" x2=\"146\" y2=\"38\" stroke=\"#1f5fa8\" stroke-width=\"2.4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"152\" y=\"42\" font-size=\"13\" text-anchor=\"start\" fill=\"#1f5fa8\" font-weight=\"700\" font-family=\"sans-serif\">A반</text><polyline points=\"73.5714,296 120.7143,279 167.8571,279 215,194 262.1429,279 309.2857,279 356.4286,296\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><circle cx=\"73.5714\" cy=\"296\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"120.7143\" cy=\"279\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"167.8571\" cy=\"279\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"215\" cy=\"194\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"262.1429\" cy=\"279\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"309.2857\" cy=\"279\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"356.4286\" cy=\"296\" r=\"3.4\" fill=\"#c2410c\" stroke=\"#fff\" stroke-width=\"1\"/><line x1=\"230\" y1=\"38\" x2=\"256\" y2=\"38\" stroke=\"#c2410c\" stroke-width=\"2.4\" stroke-dasharray=\"6 4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"262\" y=\"42\" font-size=\"13\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"700\" font-family=\"sans-serif\">B반</text></svg>",
+    "caption": "두 반이 하루에 마신 물의 양의 도수분포다각형"
+   }
+  },
+  {
+   "id": "u8-Q21-a",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 5,
+   "concept": "자료 정리 방법별로 알 수 있는 정보",
+   "source": "교과서 p.246, 251",
+   "question": "다음은 학생 20명의 수학 수행평가 점수를 조사하여 나타낸 줄기와 잎 그림이다. 이 자료를 계급의 크기가 5점인 도수분포표(50점 이상 55점 미만, 55점 이상 60점 미만, …)로 나타낼 때, 줄기와 잎 그림으로는 알 수 있지만 도수분포표만으로는 알 수 없는 것은?",
+   "choices": [
+    "점수가 70점 이상인 학생은 13명이다.",
+    "도수가 가장 큰 계급은 75점 이상 80점 미만이다.",
+    "점수가 83점 이상인 학생은 6명이다.",
+    "점수가 60점 이상 75점 미만인 학생은 6명이다.",
+    "점수가 55점 미만인 학생은 전체의 5 %이다."
+   ],
+   "answer": 3,
+   "explanation": "83점은 80 이상 85 미만 계급의 안쪽에 놓여 이 계급의 도수 2를 둘로 나눌 수 없어 도수분포표만으로는 알 수 없고, 줄기와 잎 그림에서 84, 86, 88, 89, 91, 93의 6명을 세어 알 수 있어요.",
+   "choiceExplanations": [
+    "도수분포표로도 알 수 있어요. 70 이상 75 미만 2명, 75 이상 80 미만 4명, 80 이상 85 미만 2명, 85 이상 90 미만 3명, 90 이상 95 미만 2명의 도수를 모두 더하면 13명이에요.",
+    "도수분포표로도 알 수 있어요. 75 이상 80 미만 계급의 도수 4가 다른 계급의 도수(1~3)보다 커서 도수가 가장 큰 계급이에요.",
+    "정답. 83점은 80 이상 85 미만 계급의 안쪽에 놓여 이 계급의 도수 2를 둘로 나눌 수 없어 도수분포표만으로는 알 수 없고, 줄기와 잎 그림에서 84, 86, 88, 89, 91, 93의 6명을 세어 알 수 있어요.",
+    "도수분포표로도 알 수 있어요. 60과 75는 모두 계급의 경계라서 60 이상 65 미만, 65 이상 70 미만, 70 이상 75 미만 계급의 도수 2+2+2=6명을 더하면 돼요.",
+    "도수분포표로도 알 수 있어요. 55점 미만은 50 이상 55 미만 계급 하나뿐이고 도수가 1이라 1÷20×100=5(%)예요."
+   ],
+   "detail": "줄기와 잎 그림은 원래의 변량을 정확히 알 수 있지만, 도수분포표는 각 계급에 속하는 자료의 수만 알려 주어 계급 안의 정확한 값을 알 수 없어요. 계급의 크기가 5점이면 경계는 50, 55, 60, …처럼 5의 배수이므로 70점 이상·60점 이상 75점 미만·55점 미만처럼 경계에 맞는 조건은 계급의 도수를 더해 구할 수 있어요. 반면 83점은 80 이상 85 미만 계급의 안쪽에 있어, 이 계급의 학생 2명(81점, 84점) 중 몇 명이 83점 이상인지는 도수분포표로 알 수 없어요. [교과서 p.246, 251]\n확인: 줄기와 잎 그림에서 83점 이상인 학생은 84, 86, 88, 89, 91, 93점의 6명이에요.",
+   "tip": "조건의 경계가 계급의 경계와 같은지 먼저 확인해요. 경계가 계급 안쪽을 가르면 도수분포표로는 알 수 없고 줄기와 잎 그림으로만 알 수 있어요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "줄기와 잎 그림과 도수분포표의 비교",
+     "head": [
+      "구분",
+      "줄기와 잎 그림",
+      "도수분포표"
+     ],
+     "rows": [
+      [
+       "원래의 변량",
+       "정확히 알 수 있어요",
+       "알 수 없어요(계급만 알 수 있어요)"
+      ],
+      [
+       "각 계급의 도수",
+       "잎을 세어 알 수 있어요",
+       "바로 알 수 있어요"
+      ]
+     ]
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 246\" width=\"250\" height=\"246\" font-family=\"sans-serif\"><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"125\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">수학 수행평가 점수</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"52\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">줄기</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"52\" font-size=\"14\" text-anchor=\"start\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">잎</text><line x1=\"24\" y1=\"58\" x2=\"238\" y2=\"58\" stroke=\"#222\" stroke-width=\"1.4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"82\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">5</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"82\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">2 6 9</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"108\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">6</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"108\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">1 4 5 8</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"134\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">7</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"134\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">0 3 6 6 8 9</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"160\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">8</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"160\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">1 4 6 8 9</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"186\" font-size=\"15\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">9</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"90\" y=\"186\" font-size=\"15\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">1 3</text><line x1=\"80\" y1=\"58\" x2=\"80\" y2=\"208\" stroke=\"#222\" stroke-width=\"1.4\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"125\" y=\"236\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">(5|2는 52점)</text></svg>",
+    "caption": "수학 수행평가 점수의 줄기와 잎 그림"
+   }
+  },
+  {
+   "id": "u8-Q21-b",
+   "slot": "Q21",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 5,
+   "concept": "자료 정리 방법별로 알 수 있는 정보",
+   "source": "교과서 p.251, 255",
+   "question": "다음은 학생 25명이 한 달 동안 읽은 책의 쪽수를 조사하여 나타낸 도수분포다각형이다. 이 그래프만으로는 알 수 없는 것은?",
+   "choices": [
+    "계급의 개수는 5이다.",
+    "가장 많이 읽은 학생이 읽은 쪽수는 562쪽이다.",
+    "읽은 쪽수가 400쪽 이상인 학생은 9명이다.",
+    "도수가 가장 큰 계급은 300쪽 이상 400쪽 미만이다.",
+    "읽은 쪽수가 300쪽 미만인 학생은 전체의 28 %이다."
+   ],
+   "answer": 2,
+   "explanation": "도수분포다각형은 각 계급의 도수만 알려 주므로, 500 이상 600 미만 계급 안에서 가장 많이 읽은 학생이 정확히 몇 쪽을 읽었는지는 알 수 없어요.",
+   "choiceExplanations": [
+    "그래프로 알 수 있어요. 양 끝의 도수가 0인 점은 그래프를 만들려고 더한 것이라 계급의 개수에는 세지 않고, 100 이상 200 미만부터 500 이상 600 미만까지 5개예요.",
+    "정답. 도수분포다각형은 각 계급의 도수만 알려 주므로, 500 이상 600 미만 계급 안에서 가장 많이 읽은 학생이 정확히 몇 쪽을 읽었는지는 알 수 없어요.",
+    "그래프로 알 수 있어요. 400 이상 500 미만 계급의 도수 6과 500 이상 600 미만 계급의 도수 3을 더하면 9명이에요.",
+    "그래프로 알 수 있어요. 점의 높이가 가장 높은 계급(도수 9)이 300 이상 400 미만이에요.",
+    "그래프로 알 수 있어요. 300쪽 미만은 100~200쪽 2명과 200~300쪽 5명이라 7명이고, 전체 25명 중 7÷25×100=28(%)예요."
+   ],
+   "detail": "도수분포다각형은 히스토그램의 각 직사각형 윗변의 중앙에 점을 찍어 선분으로 연결한 그래프라서 점의 높이로 각 계급의 도수를 알 수 있어요. 계급의 개수, 계급의 경계에 맞는 인원과 비율, 도수가 가장 큰 계급은 도수를 읽어 구할 수 있어요. 하지만 각 계급에 속하는 자료의 정확한 값은 알 수 없으므로 가장 많이 읽은 학생의 쪽수는 500쪽 이상 600쪽 미만이라는 것만 알 수 있어요. [교과서 p.251, 255]\n확인: 그래프의 점은 계급별 도수 2, 5, 9, 6, 3명을 나타내요.",
+   "tip": "그래프나 표는 계급별 도수만 알려 줘요. 정확한 값을 묻는 말은 그래프로 알 수 없는 경우가 많아요.",
+   "refs": [
+    {
+     "kind": "text",
+     "title": "도수분포다각형으로 알 수 있는 것",
+     "text": "점의 높이가 각 계급의 도수이고, 도수의 합이 자료의 수예요. 각 계급에 속하는 자료의 정확한 값은 알 수 없어요."
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 508 270\" width=\"508\" height=\"270\" font-family=\"sans-serif\"><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"248\" y=\"16\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">한 달 동안 읽은 책의 쪽수</text><line x1=\"58\" y1=\"230\" x2=\"438\" y2=\"230\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"234\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"58\" y1=\"211\" x2=\"438\" y2=\"211\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"215\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">1</text><line x1=\"58\" y1=\"192\" x2=\"438\" y2=\"192\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"196\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"58\" y1=\"173\" x2=\"438\" y2=\"173\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"177\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">3</text><line x1=\"58\" y1=\"154\" x2=\"438\" y2=\"154\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"158\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"58\" y1=\"135\" x2=\"438\" y2=\"135\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"139\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">5</text><line x1=\"58\" y1=\"116\" x2=\"438\" y2=\"116\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"120\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"58\" y1=\"97\" x2=\"438\" y2=\"97\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"101\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">7</text><line x1=\"58\" y1=\"78\" x2=\"438\" y2=\"78\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"82\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"58\" y1=\"59\" x2=\"438\" y2=\"59\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"63\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">9</text><line x1=\"58\" y1=\"40\" x2=\"438\" y2=\"40\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">10</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"50\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">(명)</text><line x1=\"58\" y1=\"230\" x2=\"452\" y2=\"230\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"58\" y1=\"36\" x2=\"58\" y2=\"230\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"58\" y1=\"230\" x2=\"58\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"112.2857\" y1=\"230\" x2=\"112.2857\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"112.2857\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">100</text><line x1=\"166.5714\" y1=\"230\" x2=\"166.5714\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"166.5714\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">200</text><line x1=\"220.8571\" y1=\"230\" x2=\"220.8571\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"220.8571\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">300</text><line x1=\"275.1429\" y1=\"230\" x2=\"275.1429\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"275.1429\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">400</text><line x1=\"329.4286\" y1=\"230\" x2=\"329.4286\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"329.4286\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">500</text><line x1=\"383.7143\" y1=\"230\" x2=\"383.7143\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"383.7143\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">600</text><line x1=\"438\" y1=\"230\" x2=\"438\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"438\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">700</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"460\" y=\"248\" font-size=\"12\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">(쪽)</text><polyline points=\"85.1429,230 139.4286,192 193.7143,135 248,59 302.2857,116 356.5714,173 410.8571,230\" fill=\"none\" stroke=\"#1f5fa8\" stroke-width=\"2\"/><circle cx=\"85.1429\" cy=\"230\" r=\"3.2\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"139.4286\" cy=\"192\" r=\"3.2\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"193.7143\" cy=\"135\" r=\"3.2\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"248\" cy=\"59\" r=\"3.2\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"302.2857\" cy=\"116\" r=\"3.2\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"356.5714\" cy=\"173\" r=\"3.2\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"410.8571\" cy=\"230\" r=\"3.2\" fill=\"#1f5fa8\" stroke=\"#fff\" stroke-width=\"1\"/></svg>",
+    "caption": "한 달 동안 읽은 책의 쪽수의 도수분포다각형"
+   }
+  },
+  {
+   "id": "u8-Q22-a",
+   "slot": "Q22",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 5,
+   "concept": "도수분포표·히스토그램에서 중앙값이 속하는 계급",
+   "source": "교과서 p.242, 250–251, 257",
+   "question": "다음은 학생 31명의 하루 영상 시청 시간을 조사하여 나타낸 도수분포표이다. 자료를 작은 값부터 크기순으로 나열했을 때 가운데 위치한 값(중앙값)이 속하는 계급의 계급값은?",
+   "choices": [
+    "25분",
+    "35분",
+    "45분",
+    "30분",
+    "15.5분"
+   ],
+   "answer": 2,
+   "explanation": "변량이 31개이므로 크기순 16번째 값이 중앙값이에요. 누적도수가 3, 7, 15, 20, …이므로 16번째 값은 30 이상 40 미만 계급에 있고 계급값은 (30+40)÷2=35(분)이에요.",
+   "choiceExplanations": [
+    "도수가 가장 큰 계급(20 이상 30 미만)의 계급값이에요. 중앙값은 도수가 가장 큰 계급이 아니라 16번째 값이 속하는 계급이에요. 31÷2=15.5를 15로 내려 세면 15번째 값이 속한 이 계급이 되는데, 누적도수 15 다음인 16번째 값은 다음 계급에 있어요.",
+    "정답. 변량이 31개이므로 크기순 16번째 값이 중앙값이에요. 누적도수가 3, 7, 15, 20, …이므로 16번째 값은 30 이상 40 미만 계급에 있고 계급값은 (30+40)÷2=35(분)이에요.",
+    "누적도수를 구하다 가운데 값이 놓인 계급을 지나쳐 한 계급 더 센 값이에요. 누적도수는 3, 7, 15, 20, 27, 31로 늘어나고 16번째 값은 20에 처음 닿는 계급(30 이상 40 미만) 안에 있어요.",
+    "여섯 계급의 계급값 5, 15, 25, 35, 45, 55의 평균 30을 구한 값이에요. 계급의 가운데에 놓인 값이 아니라 크기순으로 나열한 자료의 가운데 값이 속하는 계급을 찾아야 해요.",
+    "도수의 총합 31의 절반 15.5를 그대로 답한 값이에요. 15.5는 몇 번째 값인지를 정할 때 쓰는 수이고, 구하는 것은 그 값이 속하는 계급의 계급값이에요."
+   ],
+   "detail": "변량이 31개(홀수)이므로 크기순으로 나열했을 때 가운데 16번째 값이 중앙값이에요. 작은 계급부터 도수를 차례로 더하면 3, 7, 15, 20, 27, 31명이에요. 15번째 값까지는 20 이상 30 미만 계급에 있고 16번째 값은 누적도수가 20이 되는 30 이상 40 미만 계급에 있어요. 따라서 이 계급의 계급값은 (30+40)÷2=35(분)이에요. [교과서 p.242, 250–251, 257]\n확인: 도수의 총합이 31이므로 가운데 값은 16번째이고 누적도수 20이 16 이상인 첫 계급이에요.",
+   "tip": "도수의 총합이 홀수이면 (총합+1)÷2번째 값이 중앙값이에요. 작은 계급부터 도수를 더해 그 번호에 처음 닿는 계급을 찾아요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "도수의 누적(작은 계급부터)",
+     "head": [
+      "시청 시간(분)",
+      "도수(명)",
+      "누적도수(명)"
+     ],
+     "rows": [
+      [
+       "0 이상 ~ 10 미만",
+       "3",
+       "3"
+      ],
+      [
+       "10 이상 ~ 20 미만",
+       "4",
+       "7"
+      ],
+      [
+       "20 이상 ~ 30 미만",
+       "8",
+       "15"
+      ],
+      [
+       "30 이상 ~ 40 미만",
+       "5",
+       "20"
+      ],
+      [
+       "40 이상 ~ 50 미만",
+       "7",
+       "27"
+      ],
+      [
+       "50 이상 ~ 60 미만",
+       "4",
+       "31"
+      ]
+     ]
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 264 240\" width=\"264\" height=\"240\" font-family=\"sans-serif\"><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"132\" y=\"18\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">하루 영상 시청 시간</text><rect x=\"2\" y=\"28\" width=\"260\" height=\"26\" fill=\"#fde8d3\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"82\" y=\"45.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">시청 시간(분)</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"212\" y=\"45.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">학생 수(명)</text><rect x=\"2\" y=\"54\" width=\"260\" height=\"26\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"82\" y=\"71.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">0 이상 ~ 10 미만</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"212\" y=\"71.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">3</text><rect x=\"2\" y=\"80\" width=\"260\" height=\"26\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"82\" y=\"97.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">10 이상 ~ 20 미만</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"212\" y=\"97.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">4</text><rect x=\"2\" y=\"106\" width=\"260\" height=\"26\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"82\" y=\"123.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">20 이상 ~ 30 미만</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"212\" y=\"123.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">8</text><rect x=\"2\" y=\"132\" width=\"260\" height=\"26\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"82\" y=\"149.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">30 이상 ~ 40 미만</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"212\" y=\"149.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">5</text><rect x=\"2\" y=\"158\" width=\"260\" height=\"26\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"82\" y=\"175.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">40 이상 ~ 50 미만</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"212\" y=\"175.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">7</text><rect x=\"2\" y=\"184\" width=\"260\" height=\"26\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"82\" y=\"201.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">50 이상 ~ 60 미만</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"212\" y=\"201.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">4</text><rect x=\"2\" y=\"210\" width=\"260\" height=\"26\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"82\" y=\"227.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">합계</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"212\" y=\"227.68\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">31</text><line x1=\"162\" y1=\"28\" x2=\"162\" y2=\"236\" stroke=\"#222\" stroke-width=\"1.2\"/></svg>",
+    "caption": "하루 영상 시청 시간의 도수분포표"
+   }
+  },
+  {
+   "id": "u8-Q22-b",
+   "slot": "Q22",
+   "type": "mc",
+   "difficulty": "중",
+   "points": 5,
+   "concept": "도수분포표·히스토그램에서 중앙값이 속하는 계급",
+   "source": "교과서 p.242, 254, 257",
+   "question": "다음은 학생 40명이 한 달 동안 도서관을 방문한 횟수를 조사하여 나타낸 히스토그램이다. 자료를 작은 값부터 크기순으로 나열했을 때 가운데 위치한 두 값의 평균(중앙값)이 속하는 계급의 상대도수는? (단, 가운데 위치한 두 값은 같은 계급에 속한다.)",
+   "choices": [
+    "0.25",
+    "0.1",
+    "0.2",
+    "0.175",
+    "0.5"
+   ],
+   "answer": 3,
+   "explanation": "변량이 40개이므로 가운데 두 값은 20번째와 21번째 값이에요. 누적도수가 5, 15, 19, 27, …이므로 두 값은 모두 6회 이상 8회 미만 계급에 있고 그 도수 8명으로 구한 상대도수는 8÷40=0.2예요.",
+   "choiceExplanations": [
+    "도수가 가장 큰 계급(2회 이상 4회 미만)의 상대도수 10÷40이에요. 중앙값은 도수가 가장 큰 계급이 아니라 크기순으로 20번째와 21번째 값이 속하는 계급에서 찾아요.",
+    "누적도수 19에서 멈춘 계급(4회 이상 6회 미만)의 상대도수 4÷40이에요. 19번째 값까지가 이 계급이고 20번째와 21번째 값은 그 다음 계급에 있어요.",
+    "정답. 변량이 40개이므로 가운데 두 값은 20번째와 21번째 값이에요. 누적도수가 5, 15, 19, 27, …이므로 두 값은 모두 6회 이상 8회 미만 계급에 있고 그 도수 8명으로 구한 상대도수는 8÷40=0.2예요.",
+    "누적도수를 구하다 가운데 값이 놓인 계급을 지나쳐 한 계급 더 센 값(7÷40)이에요. 누적도수는 5, 15, 19, 27, …이라 20번째와 21번째 값은 27에 처음 닿는 계급에 있어요.",
+    "도수의 총합 40의 절반 20을 도수로 보고 20÷40을 구한 값이에요. 20은 몇 번째 값인지를 알려 주는 수이고, 구하는 것은 그 값이 속하는 계급의 도수를 총합으로 나눈 값이에요."
+   ],
+   "detail": "변량이 40개(짝수)이므로 크기순으로 나열했을 때 가운데 두 값은 20번째와 21번째 값이에요. 히스토그램에서 작은 계급부터 도수를 더하면 5, 15, 19, 27, 34, 40명이에요. 19번째 값까지는 4회 이상 6회 미만 계급이고, 20번째와 21번째 값은 누적도수가 27이 되는 6회 이상 8회 미만 계급에 모두 들어 있어요. 따라서 이 계급의 도수는 직사각형의 세로 길이인 8명이고, 상대도수는 8÷40=0.2예요. [교과서 p.242, 254, 257]\n확인: 도수의 총합이 40이므로 가운데 두 값은 20번째와 21번째이고 누적도수 27이 21 이상인 첫 계급이에요.",
+   "tip": "도수의 총합이 짝수이면 (총합÷2)번째와 그 다음 번째 값을 함께 살펴봐요. 두 값이 같은 계급에 있는지 누적도수로 확인해요.",
+   "refs": [
+    {
+     "kind": "table",
+     "title": "도수의 누적(작은 계급부터)",
+     "head": [
+      "방문 횟수(회)",
+      "도수(명)",
+      "누적도수(명)"
+     ],
+     "rows": [
+      [
+       "0 이상 ~ 2 미만",
+       "5",
+       "5"
+      ],
+      [
+       "2 이상 ~ 4 미만",
+       "10",
+       "15"
+      ],
+      [
+       "4 이상 ~ 6 미만",
+       "4",
+       "19"
+      ],
+      [
+       "6 이상 ~ 8 미만",
+       "8",
+       "27"
+      ],
+      [
+       "8 이상 ~ 10 미만",
+       "7",
+       "34"
+      ],
+      [
+       "10 이상 ~ 12 미만",
+       "6",
+       "40"
+      ]
+     ]
+    }
+   ],
+   "figure": {
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 464 270\" width=\"464\" height=\"270\" font-family=\"sans-serif\"><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"226\" y=\"16\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"700\" font-family=\"sans-serif\">한 달 동안 도서관을 방문한 횟수</text><line x1=\"58\" y1=\"230\" x2=\"394\" y2=\"230\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"234\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"58\" y1=\"214.1667\" x2=\"394\" y2=\"214.1667\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"218.1667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">1</text><line x1=\"58\" y1=\"198.3333\" x2=\"394\" y2=\"198.3333\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"202.3333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"58\" y1=\"182.5\" x2=\"394\" y2=\"182.5\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"186.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">3</text><line x1=\"58\" y1=\"166.6667\" x2=\"394\" y2=\"166.6667\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"170.6667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"58\" y1=\"150.8333\" x2=\"394\" y2=\"150.8333\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"154.8333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">5</text><line x1=\"58\" y1=\"135\" x2=\"394\" y2=\"135\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"139\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"58\" y1=\"119.1667\" x2=\"394\" y2=\"119.1667\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"123.1667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">7</text><line x1=\"58\" y1=\"103.3333\" x2=\"394\" y2=\"103.3333\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"107.3333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"58\" y1=\"87.5\" x2=\"394\" y2=\"87.5\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"91.5\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">9</text><line x1=\"58\" y1=\"71.6667\" x2=\"394\" y2=\"71.6667\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"75.6667\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">10</text><line x1=\"58\" y1=\"55.8333\" x2=\"394\" y2=\"55.8333\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"59.8333\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">11</text><line x1=\"58\" y1=\"40\" x2=\"394\" y2=\"40\" stroke=\"#d9dde6\" stroke-width=\"1\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"51\" y=\"44\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">12</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"50\" y=\"28\" font-size=\"12\" text-anchor=\"end\" fill=\"#222\" font-family=\"sans-serif\">(명)</text><rect x=\"58\" y=\"150.8333\" width=\"56\" height=\"79.1667\" fill=\"#f3c9a0\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><rect x=\"114\" y=\"71.6667\" width=\"56\" height=\"158.3333\" fill=\"#f3c9a0\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><rect x=\"170\" y=\"166.6667\" width=\"56\" height=\"63.3333\" fill=\"#f3c9a0\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><rect x=\"226\" y=\"103.3333\" width=\"56\" height=\"126.6667\" fill=\"#f3c9a0\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><rect x=\"282\" y=\"119.1667\" width=\"56\" height=\"110.8333\" fill=\"#f3c9a0\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><rect x=\"338\" y=\"135\" width=\"56\" height=\"95\" fill=\"#f3c9a0\" stroke=\"#c2410c\" stroke-width=\"1.4\"/><line x1=\"58\" y1=\"230\" x2=\"408\" y2=\"230\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"58\" y1=\"36\" x2=\"58\" y2=\"230\" stroke=\"#222\" stroke-width=\"1.6\"/><line x1=\"58\" y1=\"230\" x2=\"58\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"58\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">0</text><line x1=\"114\" y1=\"230\" x2=\"114\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"114\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">2</text><line x1=\"170\" y1=\"230\" x2=\"170\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"170\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">4</text><line x1=\"226\" y1=\"230\" x2=\"226\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"226\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">6</text><line x1=\"282\" y1=\"230\" x2=\"282\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"282\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">8</text><line x1=\"338\" y1=\"230\" x2=\"338\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"338\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">10</text><line x1=\"394\" y1=\"230\" x2=\"394\" y2=\"234\" stroke=\"#222\" stroke-width=\"1.2\"/><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"394\" y=\"248\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-family=\"sans-serif\">12</text><text stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\" x=\"416\" y=\"248\" font-size=\"12\" text-anchor=\"start\" fill=\"#222\" font-family=\"sans-serif\">(회)</text></svg>",
+    "caption": "한 달 동안 도서관을 방문한 횟수의 히스토그램"
+   }
   }
  ]
 }
