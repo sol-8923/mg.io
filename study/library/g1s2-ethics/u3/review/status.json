@@ -1,1 +1,1 @@
-{"verdict": "PASS", "round": 4, "date": "2026-11-17", "note": "형식·종합·오답풀이 R3, 내용 R4 통과. 기출 2024-기말-18 폐기(교과서 근거 없음).", "revision": "B4"}
+{"verdict": "PASS", "round": 4, "date": "2026-11-17", "note": "형식·종합·오답풀이 R3, 내용 R4 통과. 기출 2024-기말-18 폐기(교과서 근거 없음).", "revision": "B4", "supplement": {"date": "2026-12-12", "rounds": 4, "addedSlots": ["Q17", "Q18", "Q19", "Q20", "Q21"], "addedQuestions": 10, "reviewers": ["content", "explanation", "overall"]}}

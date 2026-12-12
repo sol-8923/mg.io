@@ -1,1 +1,1 @@
-{"verdict": "PASS", "round": 2, "date": "2026-11-17", "note": "R2 4개 만장일치. 통과 후 해설 문구 1건만 직접 수정.", "revision": "B4"}
+{"verdict": "PASS", "round": 2, "date": "2026-11-17", "note": "R2 4개 만장일치. 통과 후 해설 문구 1건만 직접 수정.", "revision": "B4", "supplement": {"date": "2026-12-12", "rounds": 4, "addedSlots": ["Q17", "Q18", "Q19", "Q20", "Q21"], "addedQuestions": 10, "reviewers": ["content", "explanation", "overall"]}}
